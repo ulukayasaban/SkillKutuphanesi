@@ -8,7 +8,7 @@
 | [Akil Disi Youtube Kanali](#akil-disi-youtube-kanali) | `~/Documents/Akil Disi Youtube Kanali` | 19 (+9 bağ, 0 donmuş) | claude | tam | 2026-11-25 |
 | [Etsy-Arif](#etsy-arif) | `~/Documents/Etsy-Arif` | 27 | claude | kisa | 2026-11-12 |
 | [Etsy-Yeni](#etsy-yeni) | `~/Documents/Etsy-Yeni` | 31 | — | tam | 2026-11-05 |
-| [IstatistikYoutube](#istatistikyoutube) | `~/Documents/IstatistikYoutube` | 25 (+3 bağ, 0 donmuş) | claude | tam | 2026-11-24 |
+| [IstatistikYoutube](#istatistikyoutube) | `~/Documents/IstatistikYoutube` | 26 (+3 bağ, 0 donmuş) | claude | tam | 2026-11-27 |
 
 ## Akil Disi Youtube Kanali
 
@@ -127,6 +127,7 @@ Profil: — · Roller: etsy-coordinator, etsy-research, etsy-product-rights, ets
 | `motion-design` | lottiefiles/motion-design-skill | `d77a9fc` | — | 2026-10-15'ten beri bu sürüm kullanılıyor (edit-026); 2026-11-07'de kütüphaneden kurulup güncellemesi izlenmeye başlandı. |
 | `motion-doctrine` | heygen-com/hyperframes | `ab66e5b` | — |  |
 | `openmontage` | yerel/kendi | `92683f1` | — |  |
+| `real-sound` | Leonxlnx/earshot | `7a7f7c5` | — |  |
 | `scientific-critical-thinking` | K-Dense-AI/scientific-agent-skills | `5f2bc03` | — |  |
 | `seam-craft` | heygen-com/hyperframes | `f8309b3` | — |  |
 | `statistical-analysis` | anthropics/knowledge-work-plugins | `33d3dea` | — |  |
