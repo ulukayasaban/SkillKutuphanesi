@@ -8,7 +8,7 @@
 | [Akil Disi Youtube Kanali](#akil-disi-youtube-kanali) | `~/Documents/Akil Disi Youtube Kanali` | 19 (+9 bağ, 0 donmuş) | claude | tam | 2026-11-25 |
 | [Etsy-Arif](#etsy-arif) | `~/Documents/Etsy-Arif` | 27 | claude | kisa | 2026-11-12 |
 | [Etsy-Yeni](#etsy-yeni) | `~/Documents/Etsy-Yeni` | 31 | — | tam | 2026-11-05 |
-| [IstatistikYoutube](#istatistikyoutube) | `~/Documents/IstatistikYoutube` | 26 (+3 bağ, 0 donmuş) | claude | tam | 2026-11-27 |
+| [IstatistikYoutube](#istatistikyoutube) | `~/Documents/IstatistikYoutube` | 28 (+3 bağ, 0 donmuş) | claude | tam | 2026-11-28 |
 
 ## Akil Disi Youtube Kanali
 
@@ -124,6 +124,7 @@ Profil: — · Roller: etsy-coordinator, etsy-research, etsy-product-rights, ets
 | `gsap-timeline` | greensock/gsap-skills | `aed9cfd` | — |  |
 | `huashu-art-motion` | nexu-io/open-design | `12d970e` | — |  |
 | `humanizer` | blader/humanizer | `a32f244` | — |  |
+| `ig-audit` | Jakeschincariol/instagram-agent-skill | `d03c56b` | — |  |
 | `motion-design` | lottiefiles/motion-design-skill | `d77a9fc` | — | 2026-10-15'ten beri bu sürüm kullanılıyor (edit-026); 2026-11-07'de kütüphaneden kurulup güncellemesi izlenmeye başlandı. |
 | `motion-doctrine` | heygen-com/hyperframes | `ab66e5b` | — |  |
 | `openmontage` | yerel/kendi | `92683f1` | — |  |
@@ -138,6 +139,7 @@ Profil: — · Roller: etsy-coordinator, etsy-research, etsy-product-rights, ets
 | `yt-retention` | Jakeschincariol/youtube-agent-skill | `a2feb21` | — |  |
 | `yt-script` | Jakeschincariol/youtube-agent-skill | `a2feb21` | — |  |
 | `yt-seo` | Jakeschincariol/youtube-agent-skill | `a2feb21` | — |  |
+| `yt-viral` | Jakeschincariol/youtube-agent-skill | `a2feb21` | — |  |
 
 Programla gelen (bağ): `hyperframes` (hyperframes), `hyperframes-cli` (hyperframes), `nlm-skill` (nlm)
 
