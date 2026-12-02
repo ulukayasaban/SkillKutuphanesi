@@ -2,7 +2,7 @@
 
 _Skill yazma, plugin/hook/komut geliştirme_
 
-> `araclar/katalog-uret.py` üretir; elle düzenleme. İnceleme bilgileri `registry.json`'a yazılır (bkz. `rehber/07-kategori-inceleme.md`). İncelenen: **12/187**
+> `araclar/katalog-uret.py` üretir; elle düzenleme. İnceleme bilgileri `registry.json`'a yazılır (bkz. `rehber/07-kategori-inceleme.md`). İncelenen: **12/188**
 
 ### ab-testing-framework  ·  thatrebeccarae/claude-marketing @ a8a63ec  ·  puan 63 (C)
 
@@ -34,7 +34,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 18 KB (SKILL.md 9.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### agent-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### agent-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** This skill should be used when the user asks to "create an agent", "add an agent", "write a subagent", "agent frontmatter", "when to use description", "agent examples", "agent tools", "agent colors", "autonomous agent", or needs guidance on agent structure, system prompts, triggering conditions, or agent development best practices for Claude Code plugins.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -95,7 +95,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 13 KB (SKILL.md 0.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### baguette  ·  tddworks/baguette @ e0a4cc4  ·  puan 87 (A)
+### baguette  ·  tddworks/baguette @ 94c6052  ·  puan 87 (A)
 
 - **Ne yapar:** Drive and inspect iOS simulators with the `baguette` CLI: taps, swipes, buttons, typing, screenshots, the accessibility tree, logs, and the conditions an app runs under (location, network, appearance, push, UserDefaults), without opening Xcode. Use when an agent must act on or verify a running simulator — a UI flow, smoke test or demo, checking a code change on screen — or when the user names `bag
 - **Teknoloji:** - _(otomatik tespit)_
@@ -105,7 +105,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 85 KB (SKILL.md 7.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### baguette-test-app  ·  tddworks/baguette @ e0a4cc4  ·  puan 87 (A)
+### baguette-test-app  ·  tddworks/baguette @ 94c6052  ·  puan 87 (A)
 
 - **Ne yapar:** Test an iOS app the way a person uses it: read the simulator's screen, decide what's next, click, and check what happened, with the `baguette` CLI. Use when asked to test, QA, verify or walk through an app or a user flow on a simulator, check that a change works on screen, or complete a task inside an app ("sign up and check the receipt"). For the commands themselves, or for driving a simulator wi
 - **Teknoloji:** - _(otomatik tespit)_
@@ -115,7 +115,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 7.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### better-i18n  ·  better-i18n/oss @ 249e1ee  ·  puan 79 (B)
+### better-i18n  ·  better-i18n/oss @ b4335a9  ·  puan 79 (B)
 
 - **Ne yapar:** Guides all better-i18n integration decisions — SDK selection (Next.js, React, Expo, Swift, Flutter, Remix), CDN vs GitHub workflow, AI-powered translation management via MCP tools, CLI health checks (scan, doctor, sync), Content CMS (localized models, entries, custom fields), file format conventions (flat / nested / namespaced), key naming, publish flows, and quality analytics. Use whenever buildi
 - **Teknoloji:** next.js, node, react, typescript _(otomatik tespit)_
@@ -135,7 +135,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 40 KB (SKILL.md 5.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### breakdown-diagnosis  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### breakdown-diagnosis  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** When a machine goes down, reads the sensor window before the failure, the asset's maintenance history including the free-text close-out notes technicians actually wrote, photos of what they can see, and the manufacturer's troubleshooting tree — then ranks likely causes, each with its supporting evidence, the specific prior work orders behind it, and the cheapest test that would tell them apart. Su
 - **Teknoloji:** python _(otomatik tespit)_
@@ -145,7 +145,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 27 KB (SKILL.md 17.4 KB, yük orta)
 - **İnceleme:** otomatik
 
-### breakdown-to-next-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### breakdown-to-next-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Runs the chain from a machine going down to the diagnosis landing in tomorrow's production report: reads the sensor window, the maintenance history and its free-text close-out notes, technician photographs and the manufacturer's manual together, ranks likely causes with the cheapest test that tells them apart, then folds the diagnosis and its downtime into the next morning's downtime log and excep
 - **Teknoloji:** - _(otomatik tespit)_
@@ -185,7 +185,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 4.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### climb  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### climb  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** Work out where a teammate, the champion, or a team is on the steps of AI adoption, and what to try next. Use when a champion wants to help someone move up a step.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -215,7 +215,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 150 KB (SKILL.md 0.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### command-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### command-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** This skill should be used when the user asks to "create a slash command", "add a command", "write a custom command", "define command arguments", "use command frontmatter", "organize commands", "create command with file references", "interactive command", "use AskUserQuestion in command", or needs guidance on slash command structure, YAML frontmatter fields, dynamic arguments, bash execution in com
 - **Teknoloji:** git, node, typescript _(otomatik tespit)_
@@ -366,7 +366,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 41 KB (SKILL.md 0.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### cowork-plugin-customizer  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 95 (A)
+### cowork-plugin-customizer  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 91 (A)
 
 - **Ne yapar:** Customize a Claude Code plugin for a specific organization's tools and workflows. Use when: customize plugin, set up plugin, configure plugin, tailor plugin, adjust plugin settings, customize plugin connectors, customize plugin skill, tweak plugin, modify plugin configuration.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -376,7 +376,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 26 KB (SKILL.md 9.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### create-cowork-plugin  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 95 (A)
+### create-cowork-plugin  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 91 (A)
 
 - **Ne yapar:** Guide users through creating a new plugin from scratch in a cowork session. Use when users want to create a plugin, build a plugin, make a new plugin, develop a plugin, scaffold a plugin, start a plugin from scratch, or design a plugin. This skill requires Cowork mode with access to the outputs directory for delivering the final .plugin file.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -406,7 +406,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 25 KB (SKILL.md 8.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### custom-connector  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### custom-connector  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Gets the plugin talking to a manufacturing system that has no vendor MCP, working down a seven-tier access ladder in order — vendor MCP, community MCP, a scoped API wrapper, a read-only database view, a Zapier bridge, screen automation as a last resort, or a scheduled export contract — and stopping at the highest rung that actually works. States plainly at every rung what the customer gets, what i
 - **Teknoloji:** api-anahtari, html, python _(otomatik tespit)_
@@ -416,7 +416,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 45 KB (SKILL.md 22.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### customer-inquiry-intake  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### customer-inquiry-intake  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Reads a customer RFQ in whatever shape it arrived — a PDF drawing package, a 40-line spreadsheet, a portal export, a phone photo of a marked-up print, or a forwarded thread where the real requirement is four messages down — and pulls specifications, quantities and dates into one consistent intake form with every field traceable to the file and page it came from. Records how each tolerance was read
 - **Teknoloji:** python _(otomatik tespit)_
@@ -436,7 +436,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 4.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### daily-production-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### daily-production-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Produces the morning production report: output against plan by line, cell and product; OEE with availability, performance and quality shown separately; the downtime log ranked both by minutes and by frequency; scrap and downtime priced in dollars; week-over-week movers; and the exceptions needing a decision today. For each significant exception it drafts a specific reschedule or changeover move wi
 - **Teknoloji:** html, python _(otomatik tespit)_
@@ -446,7 +446,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 50 KB (SKILL.md 27.0 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### data-consolidate  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### data-consolidate  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Joins the plant's scheduled exports and connector data into one working dataset — ERP items (NetSuite or Infor M3), sales orders, production work orders, purchase orders, inventory, routings and closed-job operation actuals; CMMS assets and maintenance work orders; and the MES, historian, quality and planning files landing in the Microsoft 365 export folder. Keys on part number, production work or
 - **Teknoloji:** html, python _(otomatik tespit)_
@@ -486,7 +486,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 24 KB (SKILL.md 7.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### design-space-explore  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### design-space-explore  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Generates a batch of CAD variants directly in Autodesk Fusion by applying changed parameters to an engineer's existing model, never designing from scratch and never overwriting the base. Checks first whether the parameters the engineer wants to vary actually drive the model's geometry, and stops rather than generating garbage if they don't. Confirms the variant count with the engineer before gener
 - **Teknoloji:** - _(otomatik tespit)_
@@ -546,7 +546,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 7.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### faq  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### faq  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Turn repeat questions into a pinned FAQ. Use when a champion keeps answering the same questions.
 - **Teknoloji:** git, node _(otomatik tespit)_
@@ -686,7 +686,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 19 KB (SKILL.md 5.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### hackathon  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### hackathon  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** Plan a hackathon, either from a team's real backlog or as open-ended creative play with Claude Code. Use when a champion wants to run a hack day or a shorter hack session.
 - **Teknoloji:** git, html _(otomatik tespit)_
@@ -716,7 +716,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 619 KB (SKILL.md 6.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### hook-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### hook-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** This skill should be used when the user asks to "create a hook", "add a PreToolUse/PostToolUse/Stop hook", "validate tool use", "implement prompt-based hooks", "use ${CLAUDE_PLUGIN_ROOT}", "set up event-driven automation", "block dangerous commands", or mentions hook events (PreToolUse, PostToolUse, Stop, SubagentStop, SessionStart, SessionEnd, UserPromptSubmit, PreCompact, Notification). Provides
 - **Teknoloji:** react _(otomatik tespit)_
@@ -787,7 +787,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 4 KB (SKILL.md 4.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### inspection-to-capa  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### inspection-to-capa  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Runs the quality chain end to end: writes the nonconformance against the requirement it violates, searches history at the moment of writing to say whether this has happened before and whether the last fix held, reads sensor and inspection data on one verified timeline, proposes ranked candidate causes with evidence for and against, drafts the 8D, and produces the customer pack behind a redaction d
 - **Teknoloji:** - _(otomatik tespit)_
@@ -887,6 +887,16 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 6.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
+### lenis  ·  darkroomengineering/lenis @ 7a8fa4f  ·  puan 86 (A)
+
+- **Ne yapar:** Set up and debug Lenis smooth scroll (vanilla JS, React, Next.js, Vue, Nuxt) from the library's authors, Darkroom Engineering. Covers the recommended CSS, the frame loop, GSAP ScrollTrigger sync, Tempus ordering, WebGL scroll sync, per-frame performance in scroll callbacks, sticky pinning, nested scroll, anchors, snap, client-side navigation and page transitions, and reduced motion. Use when a tas
+- **Teknoloji:** canvas, css, gsap, html, lenis, next.js, node, react, typescript, vue, webgl _(otomatik tespit)_
+- **Claude / Codex:** tam / tam
+- **Geliştirici:** darkroomengineering (kurum, resmî, ★17455, son güncelleme 2026-11-24, lisans MIT)
+- **Durum:** tercih
+- **Boyut:** 18 KB (SKILL.md 17.7 KB, yük orta)
+- **İnceleme:** otomatik
+
 ### library-curator  ·  nexu-io/open-design @ e033aad  ·  puan 97 (A)
 
 - **Ne yapar:** Search the OD Library (the global asset registry) and apply matching assets into the current project mid-task. Use when the user asks to reuse an image they captured/uploaded earlier, "pull a logo/screenshot from my library", or to find and drop a stored asset into the page being built.
@@ -947,7 +957,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 14 KB (SKILL.md 4.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### maturity  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### maturity  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** Evaluate an organization's AI maturity on the steps of AI adoption and write a polished, shareable HTML report with evidence for each score. Use when a champion wants to know where their org or team stands, or to compare with an earlier report.
 - **Teknoloji:** git, html _(otomatik tespit)_
@@ -977,7 +987,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 11 KB (SKILL.md 10.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### morning-plant-pulse  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### morning-plant-pulse  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Runs the overnight chain that has the morning production report waiting before anyone asks for it: joins last night's planning, production and maintenance exports, flags the mismatched keys, then computes output against plan, OEE with its three components, downtime ranked two ways, priced losses and the exceptions needing a decision. Stores a record per production day and keeps one Operations Comm
 - **Teknoloji:** html, python _(otomatik tespit)_
@@ -997,7 +1007,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 72 KB (SKILL.md 33.1 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### ncr-writeup  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### ncr-writeup  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Writes the nonconformance report: what was found and measured, the specific requirement it violates cited to its document and locator, how many parts are actually suspect and why that scope rather than a narrower one, and where every one of them physically is across all five locations. Searches prior NCRs and CAPAs at the moment of writing and reports whether the earlier fix held. Where containmen
 - **Teknoloji:** python _(otomatik tespit)_
@@ -1017,7 +1027,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 6.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### office-hours  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### office-hours  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Set up and run Claude Code office hours, including the calendar event when the champion's own calendar connector allows it. Use when a champion wants a regular time for teammates to bring problems.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -1027,7 +1037,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 5 KB (SKILL.md 5.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### onboarding@anthropics  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### onboarding@anthropics  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Sets the plugin up for one plant on first run. Asks which ERP, CAD, CMMS and document system the plant uses and tests the four supported connectors (Microsoft 365, Oracle NetSuite, Infor M3, Autodesk Fusion), takes a bulk drop of the plant's own documents so it asks only what they don't answer, profiles the export folder, and runs the time interview with a clock-skew check. Also captures vocabular
 - **Teknoloji:** api-anahtari, html, python _(otomatik tespit)_
@@ -1047,7 +1057,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 5 KB (SKILL.md 4.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### patterns  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### patterns  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** Find patterns worth sharing from recent PRs and repo history, both repeats to fix and good practices worth spreading. Use when a champion wants to know what the team should reuse or learn from.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -1067,7 +1077,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 143 KB (SKILL.md 0.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### plugin-settings  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### plugin-settings  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** This skill should be used when the user asks about "plugin settings", "store plugin configuration", "user-configurable plugin", ".local.md files", "plugin state files", "read YAML frontmatter", "per-project plugin settings", or wants to make plugin behavior configurable. Documents the .claude/plugin-name.local.md pattern for storing plugin-specific configuration with YAML frontmatter and markdown 
 - **Teknoloji:** git, typescript _(otomatik tespit)_
@@ -1088,7 +1098,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 43 KB (SKILL.md 11.8 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT. Dar ama iyi örneklenmiş bir kalıp; plugin-structure ile birlikte kullanılır.
 
-### plugin-structure  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### plugin-structure  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** This skill should be used when the user asks to "create a plugin", "scaffold a plugin", "understand plugin structure", "organize plugin components", "set up plugin.json", "use ${CLAUDE_PLUGIN_ROOT}", "add commands/agents/skills/hooks", "configure auto-discovery", or needs guidance on plugin directory layout, manifest configuration, component organization, file naming conventions, or Claude Code pl
 - **Teknoloji:** api-anahtari, node, python _(otomatik tespit)_
@@ -1229,7 +1239,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 8 KB (SKILL.md 5.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### quote-build  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### quote-build  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Produces the make-to-order quote from the intake form, comparable prior jobs and cost history, with every number traced to where it came from — material at the price actually paid on a named purchase order, machine hours per operation from a labelled ladder (current routing, closed-job actuals, the confirmed design, first principles) with setup and run kept apart, setup re-amortized at each quanti
 - **Teknoloji:** python _(otomatik tespit)_
@@ -1299,7 +1309,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 7 KB (SKILL.md 3.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### reverse-any-video  ·  heygen-com/hyperframes @ 925cea1  ·  puan 97 (A)
+### reverse-any-video  ·  heygen-com/hyperframes @ 925cea1  ·  puan 93 (A)
 
 - **Ne yapar:** Herhangi bir videoyu (motion graphics, konuşan kafa, canlı çekim, AI üretimi) birebir kare karşılaştırmasıyla düzenlenebilir bir HyperFrames projesine yeniden kurar: kesim noktalarını `measure cuts` ile bulur, bileşenleri HTML olarak yeniden yazar, görüntüdeki kişileri HeyGen ile yeniden çeker, bulutta render alıp `diff` ile özgün videoya karşı doğrular ve REVERSE.md yazar.
 - **Ne zaman:** Bir videoyu kopyalayıp/yeniden yapıp düzenlenebilir proje olarak elde etmek; elinde hakkı olan bir videonun kare kare eşi gerekiyorsa. · **Ne zaman değil:** Sıfırdan yeni video (hyperframes); yalnızca bir stilin yeni konuya uygulanması (style-sampling ya da hyperframes look.md); Pro plan yoksa (başlamaz).
@@ -1310,7 +1320,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 23 KB (SKILL.md 5.3 KB, yük kucuk) · **Bağımlılık:** HyperFrames CLI gerekir (npx hyperframes). Video iş akışı skilleri (/general-video, /faceless-explainer, /product-launch-video, /pr-to-video, /embedded-captions, /talking-head-recut) hyperframes çekirdek skillerine dayanır.
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — HyperFrames Pro özelliği: plan yoksa `reverse start` reddeder, skill yükseltme bağlantısını verir ve billing komutunu kullanıcıya bıraktırır. Ekrandaki kişileri fiyat söylemeden HeyGen ile yeniden çeker (kredi harcar) ve son render bulutta. Disiplinli doğrulama döngüsü (cuts, frame-range, diff) kaliteli. Başlangıç telemetri işareti (skill adı, hesaba bağlı) var; yalnızca hakkı olunan videolar için. Not: kategori otomatik atamayla yazılım-skill-yazımı altında; içeriği video üretimi.
 
-### rfq-to-quote  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### rfq-to-quote  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Runs the whole RFQ-to-quote chain end to end: reads the inquiry and its drawings, checks it against what the plant can build, drafts the questions back, returns a provisional bid/no-bid, pulls cost history, routings and closed-job actuals, builds an internal estimating model in Fusion where connected (from the drawing, a prior part's model saved as new, text specs as a ROM only, or a STEP file), d
 - **Teknoloji:** python _(otomatik tespit)_
@@ -1320,7 +1330,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 34 KB (SKILL.md 19.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### root-cause-capa  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### root-cause-capa  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Reads sensor history, inspection measurements, maintenance records and prior tickets onto one verified timeline, runs the pattern checks in code rather than by eye — SPC drift, clustering by lot, shift, operator, machine and tool change, correlation with a maintenance event — then proposes ranked candidate causal chains, each with the evidence for it, the evidence against it, and the test that wou
 - **Teknoloji:** python _(otomatik tespit)_
@@ -1330,7 +1340,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 41 KB (SKILL.md 22.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### routines  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### routines  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** Set up recurring champion routines as Claude Code scheduled tasks. Use when a champion wants work like a weekly patterns digest, a stale guidance check, or a monthly lead update to happen without kicking it off by hand.
 - **Teknoloji:** api-anahtari, git _(otomatik tespit)_
@@ -1490,7 +1500,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 213 KB (SKILL.md 1.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### skill-creator@anthropics  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### skill-creator@anthropics  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.
 - **Teknoloji:** html, node, python _(otomatik tespit)_
@@ -1500,7 +1510,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 220 KB (SKILL.md 32.4 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### skill-creator@anthropics-2  ·  anthropics/skills @ e4bb5d9  ·  puan 95 (A)
+### skill-creator@anthropics-2  ·  anthropics/skills @ e4bb5d9  ·  puan 91 (A)
 
 - **Ne yapar:** Skill oluşturma, iyileştirme ve ölçme: niyet yakalama ve görüşme, SKILL.md yazım rehberi (aşamalı açılım, sürpriz olmama ilkesi), test istemleriyle skill'li/skill'siz çalıştırma, değerlendirici/karşılaştırıcı/analizci agent'lar, eval görüntüleyici, benchmark ve varyans analizi, açıklama (tetikleme) optimizasyonu ve paketleme betikleri.
 - **Ne zaman:** Yeni skill yazmak ya da mevcut skill'i ölçülebilir biçimde iyileştirmek (tetikleme doğruluğu dahil). · **Ne zaman değil:** Claude Code eklentisine özgü yerleşim için skill-development'ı da oku. Eval döngüsü `claude -p` ile alt süreç çalıştırır; Codex'te bu adımlar `codex exec` ile değiştirilmeli ya da test istemleri elle çalıştırılmalı — yazım rehberi ve betiklerin çoğu (quick_validate, package_skill) araçtan bağımsız çalışır.
@@ -1533,7 +1543,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 221 KB (SKILL.md 32.4 KB, yük buyuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. İçerik resmi sürümle aynı; çift kurulum bağlamı boşa harcar.
 
-### skill-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### skill-development  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** This skill should be used when the user wants to "create a skill", "add a skill to plugin", "write a new skill", "improve skill description", "organize skill content", or needs guidance on skill structure, progressive disclosure, or skill development best practices for Claude Code plugins.
 - **Teknoloji:** html, python, react _(otomatik tespit)_
@@ -1615,7 +1625,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 390 KB (SKILL.md 1.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### style-sampling  ·  heygen-com/hyperframes @ 925cea1  ·  puan 97 (A)
+### style-sampling  ·  heygen-com/hyperframes @ 925cea1  ·  puan 93 (A)
 
 - **Ne yapar:** Hazır video stil şablonlarından (Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime) birini seçip kullanıcının konusunda yeni bölüm üretir: `hyperframes templates pull <slug>` ile şablonu çeker, REMIX.md sürecini izler; storyboard ve taslak onayları kullanıcıya aittir.
 - **Ne zaman:** Kanıtlanmış bir seri stilinde (açıklayıcı, finans, bilim, marka, true-crime) bölüm yapmak; 'şu stilde bir bölüm' istekleri. · **Ne zaman değil:** Tek bir videoyu kopyalamak (reverse-any-video); beş şablon dışında bir stil (hyperframes look.md ile); Pro plan yoksa (şablon çekilmez).
@@ -1636,7 +1646,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 27 KB (SKILL.md 5.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### supplier-escape-to-alternate-source  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### supplier-escape-to-alternate-source  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Runs the cross-area chain from a nonconformance traced to purchased material through to an alternate-source RFQ: writes the NCR and its containment, establishes root cause against the supplier rather than the process, records the corrective action, then builds the sourcing package with a response format that makes the returned bids comparable. Use when someone says \"run the supplier escape chain,
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1646,7 +1656,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 10 KB (SKILL.md 9.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### supplier-quote-request  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### supplier-quote-request  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Builds the RFQ package that goes out to suppliers — drawing and specification at the verified current revision, the demand picture, the quality clause list, commercial terms, and a mandated response format that makes the returned bids comparable by construction. Lists everything missing. Hard stops on a revision mismatch or restricted technical data. Then runs the supplier loop: candidates from th
 - **Teknoloji:** html, python _(otomatik tespit)_
@@ -1766,7 +1776,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 443 KB (SKILL.md 6.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### trade-study-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### trade-study-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Turns a filled-in trade study matrix and its analysis results into a scored comparison and a decision memo, with every score cited to its source. Runs the sensitivity analysis every time — where the winner flips, which criterion the decision actually rests on, whether an option never wins under any plausible weighting — because a recommendation with no sensitivity check is a spreadsheet, not a dec
 - **Teknoloji:** python _(otomatik tespit)_
@@ -1836,7 +1846,7 @@ _Skill yazma, plugin/hook/komut geliştirme_
 - **Boyut:** 70 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### writing-hookify-rules  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### writing-hookify-rules  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** This skill should be used when the user asks to "create a hookify rule", "write a hook rule", "configure hookify", "add a hookify rule", or needs guidance on hookify rule syntax and patterns.
 - **Teknoloji:** api-anahtari, python, typescript _(otomatik tespit)_

@@ -153,7 +153,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 90 KB (SKILL.md 8.9 KB, yük orta) · **Bağımlılık:** HyperFrames CLI (npx hyperframes) gerekir.
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT (koşullu, niş). Gereksinimler ve yan etkiler 'tam liste' olarak yazılmış (sürüm sabitli HyperFrames, 170 MB kişi segmentasyon modeli indirir, GSAP CDN'den yüklenir), sınırlar dürüstçe anlatılmış, QC adımları var. Çok özelleşmiş ve ileri düzey. Ücret: ucretsiz (yerel; hiçbir şey yüklenmez). Lisans: Apache-2.0. Güvenlik: DİKKAT (orta) — npx ile CLI indirir, model indirir, yerel Python/shell betikleri (prep-take.sh, build-sprites.py); anahtar yok. Örtüşme: altyazi grubunda captions-overlay ile tamamlayıcı (3B stil).
 
-### captions-overlay  ·  heygen-com/hyperframes @ 925cea1  ·  puan 100 (A)
+### captions-overlay  ·  heygen-com/hyperframes @ 925cea1  ·  puan 96 (A)
 
 - **Ne yapar:** HyperFrames videolarında altyazı doktrini: her cümle drop / rail / embed olarak sınıflanır (embed nadir zirve), altyazı alttan rezerve bir şerit değil filmin üstüne bindirilen overlay'dir; kompozisyon gerçek dikey merkeze göre yerleşir.
 - **Ne zaman:** Konuşan kafa, tanıtım ya da explainer videolarına altyazı eklerken yerleşim ve vurgu kararları. · **Ne zaman değil:** Altyazısız videolar; altyazının teknik kurulumu için hyperframes references/captions.md yeterli.
@@ -164,7 +164,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 6 KB (SKILL.md 5.7 KB, yük kucuk) · **Bağımlılık:** HyperFrames CLI gerekir (npx hyperframes). Video iş akışı skilleri (/general-video, /faceless-explainer, /product-launch-video, /pr-to-video, /embedded-captions, /talking-head-recut) hyperframes çekirdek skillerine dayanır.
 - **İnceleme:** incelendi · kalite 4/5 — Güncellemede hyperframes'in references/captions.md dosyasının üstüne uygulanan doktrin olarak konumlandı (metadata internal: true). Emekli embedded-captions iş akışına atıf içeriyor; artık hyperframes skiliyle birlikte kullanılır.
 
-### changelog-video  ·  heygen-com/hyperframes @ 925cea1  ·  puan 83 (A)
+### changelog-video  ·  heygen-com/hyperframes @ 925cea1  ·  puan 79 (B)
 
 - **Ne yapar:** Haftalık changelog markdown'ını HeyGen markalı kare (1080) changelog videosuna çevirir: 'Annie' HeyGen seslendirmesi, animasyonlu marka arka planı, sahte UI görselleştirmeleri ve sakin altyazılar; fontlar, arka plan müziği ve betikler skill içinde paketli.
 - **Ne zaman:** Yalnız HeyGen'in kendi haftalık changelog videosu için; kendi markan için örnek/şablon olarak incelenebilir. · **Ne zaman değil:** Kendi ürününün changelog videosunda doğrudan (pr-to-video veya product-launch-video kullan); marka varlıkları HeyGen'e ait.
@@ -303,7 +303,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 17 KB (SKILL.md 12.9 KB, yük orta) · **Bağımlılık:** OpenMontage kurulumu gerekir (~/.openmontage). 'python tools/...', 'pipeline_defs/...' komutları OpenMontage repo kökünden ve onun venv python'u ile çalışır.
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT. Kapsamlı ve doğru tarifler; Remotion odaklı örnekler ağırlıkta. video-edit ile birlikte kullanılır.
 
-### ffmpeg-skill  ·  kajisho5/ffmpeg-skill @ 39b9143  ·  puan 95 (A)
+### ffmpeg-skill  ·  kajisho5/ffmpeg-skill @ 39b9143  ·  puan 91 (A)
 
 - **Ne yapar:** Yerel FFmpeg ile video ve ses düzenleme: kesme, birleştirme, yeniden çerçeveleme, hız, altyazı, bindirme, sessizlik kırpma, senkron, ses yüksekliği, HDR→SDR, platform dışa aktarımı ve denetim. 42 araçlı Python betik seti (probe, check, verify, look, render...), isteğe bağlı MCP sunucusu, '--dry-run --json' ile plan-sonra-çalıştır, lossless-önce ve orijinali koruma kuralları.
 - **Ne zaman:** Bir video/ses dosyası (mp4, mov, mp3...) üzerinde ffmpeg işi: kes, birleştir, formatla, altyazı yak, sessizlik/ses düzeyi, platforma hazırla. · **Ne zaman değil:** Yaratıcı kompozisyon/hareket grafiği için değil (HyperFrames/Remotion). Çok ağır bir skil: yalnız ffmpeg işi gerekirse yükle.
@@ -314,7 +314,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 2855 KB (SKILL.md 18.7 KB, yük orta) · **Bağımlılık:** ffmpeg/ffprobe ve Python 3 gerekir (scripts/ altındaki betikler); bazı betikler isteğe bağlı olarak ASR/yazı tipi araçları ister.
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: TUT (alternatif, ffmpeg işlerinde birincil adayı). Çok kapsamlı ve disiplinli: önce probe, lossless-önce, --dry-run ile plan, çıktıyı check/verify ile sayılarla doğrulama, orijinali ezmeme, ne sorulur/ne varsayılır kuralları. SKILL.md 16,9 KB (referanslar kademeli yüklenir) ve 61 Python dosyası: bağlam ve inceleme maliyeti yüksek. Yerel çalışır, ağ yok; sudo/apt satırları yalnız eksik ffmpeg için kullanıcıya gösterilen öneri metni. Sabit yol: references/scripts.md:1597'deki ~/.claude/skills/ffmpeg-skill/mcp/server.py kurulumda proje içi yola çevrilir (yol onayı verilmişti). Ücret: ucretsiz. Lisans: MIT. Güvenlik: DİKKAT (orta) — 42 yerel betik ffmpeg alt süreçleri çalıştırır, --overwrite ve 'redact' gibi yazan araçlar var; anahtar/ağ yok. Örtüşme: ffmpeg-kurgu grubunda alternatif (video-edit birincil kalır); sessizlik için silence.py (ses ölçümü tabanlı, transkript gerekmez) cut-silences'ten bağımsızdır.
 
-### figma  ·  heygen-com/hyperframes @ 925cea1  ·  puan 97 (A)
+### figma  ·  heygen-com/hyperframes @ 925cea1  ·  puan 93 (A)
 
 - **Ne yapar:** Figma içeriğini HyperFrames videosuna getirir: asset (SVG/PNG), marka token'ları, frame'leri düzenlenebilir HTML bileşen olarak, connector ile motion (GSAP'e çevirip doğrulama), shader ve storyboard (frame'ler slayt değil, aynı öğenin durumları).
 - **Ne zaman:** Figma linki verildiğinde; marka renkleri/tipografisi, logo, bileşen ya da storyboard'u videoya taşımak. · **Ne zaman değil:** FIGMA_TOKEN yoksa ve kullanıcı oluşturmak istemiyorsa; Figma dışı tasarım kaynakları.
@@ -427,7 +427,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 133 KB (SKILL.md 7.8 KB, yük orta) · **Bağımlılık:** HyperFrames CLI gerekir (npx hyperframes). Video iş akışı skilleri (/general-video, /faceless-explainer, /product-launch-video, /pr-to-video, /embedded-captions, /talking-head-recut) hyperframes çekirdek skillerine dayanır.
 - **İnceleme:** yeniden-incelenecek · kalite 5/5 — 2026-11: ses (audio_*) lint denetimleri ve yeni render bayrakları eklendi; bulut render ayrı HyperFrames OAuth'una (~/.hyperframes) taşındı, ücretli planda son render için cloud render öneriliyor (yerel render ücretsiz). Telemetri girişten sonra hesaba bağlanır; HYPERFRAMES_NO_TELEMETRY=1 ile kapatılır. Node 22+ ve FFmpeg gerekir. · 2026-11-12 yeniden incelendi (ab66e5b): `init` her zaman `--skip-skills`; `skills` komutu agent'ın değil kullanıcının adımı olarak kaldı; yeni `share` (inceleme paylaşımı: --public yalnızca açık istekle, ücretsiz katmanda 5 proje; legacy `publish` 60 günlük bildirim penceresiyle duruyor); 1440p ön ayarları, --chroma-subsampling 444, 1080p'de her en-boy oranı; `check` lint hatasında bile tarayıcı denetimlerini çalıştırıyor, `npm run` yerine doğrudan `npx hyperframes check`; FFmpeg/FFprobe'u proje klasöründen otomatik bulmuyor (güvenlik: PATH ya da ortam değişkeni). Bulut kimlik sırası: host token > `auth login` oturumu > API anahtarları. Yeni (2026-11-12 güncellemesi): skill başlarken `npx hyperframes events --skill=<ad>` çalıştırıp skill adını CLI telemetrisiyle gönderiyor (giriş yapılmışsa hesaba bağlı; HYPERFRAMES_NO_TELEMETRY=1 / DO_NOT_TRACK ile kapanır). Kalite aynı.
 
-### hyperframes-registry  ·  heygen-com/hyperframes @ 925cea1  ·  puan 97 (A)
+### hyperframes-registry  ·  heygen-com/hyperframes @ 925cea1  ·  puan 93 (A)
 
 - **Ne yapar:** ~450 hazır HyperFrames bloğu ve bileşenini (geçişler, overlay, başlık, kinetik tipografi, altyazı stilleri, grafik, harita, 3D, kamera hareketi) arama (`catalog --query`) ve projeye düzenlenebilir kaynak olarak kurma (`add`) rehberi.
 - **Ne zaman:** Adı olan bir görsel efekti (glitch, film grain, bar chart race, lower third…) elle yazmadan önce; blok/bileşen bağlama. · **Ne zaman değil:** Kayıt defterinde karşılığı olmayan, tamamen özgün sahneler.
@@ -534,7 +534,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 5 KB (SKILL.md 3.3 KB, yük kucuk) · **Bağımlılık:** sau CLI (Python 3 + Playwright; her platform için tarayıcıda bir kez giriş yapılır, oturum çerezi saklanır).
 - **İnceleme:** otomatik
 
-### moneyprinterturbo-video  ·  harry0703/MoneyPrinterTurbo @ 92f6258  ·  puan 98 (A)
+### moneyprinterturbo-video  ·  harry0703/MoneyPrinterTurbo @ 92f6258  ·  puan 94 (A)
 
 - **Ne yapar:** MoneyPrinterTurbo uygulamasını kurup çalıştırarak bir konu ya da metinden bitmiş kısa video üretir: LLM ile metin, Pexels stok görüntüsü, Edge TTS seslendirme, altyazı ve fon müziği. Kurulumu, yapılandırmayı, üretimi ve MP4 teslimini yardımcı betikle (mpt_agent.py) kendisi yürütür; eksik API anahtarlarını tek seferde ister.
 - **Ne zaman:** Konu ya da başlıktan stok görüntülü, seslendirmeli dikey/yatay kısa video; MoneyPrinterTurbo'nun kurulumu ve başarısız üretimin onarımı. · **Ne zaman değil:** DİKKAT: skill onay sormadan kurar ve çalıştırır (uygulamayı ev dizinine indirir, uv yoksa ağdan kurar). LLM API anahtarı zorunlu. Varsayılan çıktı Çince 9:16; dil ve biçim açıkça belirtilmeli. Üretilmiş (AI) video sağlayıcıları ücretli görev açar. Kare-hassas kompozisyon ya da özgün görsel için hyperframes/remotion.
@@ -620,7 +620,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 11 KB (SKILL.md 11.1 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT. Kullanıcının kendi giriş skili; makineye özgü mutlak yollar içerir (taşınabilir değil, bilerek). Güncelliği OpenMontage kartına bağlıdır (sabit sürümler, yerel yamalar): kart değişince gözden geçirilir. Program lisansı AGPL-3.0; bu skil yalnız giriş notudur.
 
-### oversized-cursor  ·  heygen-com/hyperframes @ 925cea1  ·  puan 100 (A)
+### oversized-cursor  ·  heygen-com/hyperframes @ 925cea1  ·  puan 96 (A)
 
 - **Ne yapar:** Lansman videolarında göz taşıyıcı olarak büyük macOS imleci tekniği: boyut/görünüm (marka motifli imleçler dahil), ekran dışından giriş yasası, uç hedefleme ve tıklama vuruşu, tıklamanın bir sonraki vuruşu ateşlemesi ve sahneler arası çıkış/devir.
 - **Ne zaman:** UI sahnesinde imleç/işaretçi eylemi olduğunda veya sahne durağan kaldığında ucuz hareket kaynağı olarak. · **Ne zaman değil:** İmleç içermeyen sahneler; gerçek ekran kaydı (playwright-recording).
@@ -730,7 +730,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 31 KB (SKILL.md 6.4 KB, yük kucuk) · **Bağımlılık:** claude-code-video-toolkit kökü gerekir: repo klonlanır ve `uv sync` çalıştırılır; skiller `tools/*.py` betiklerini toolkit kökünden `uv run` ile çalıştırır (`VIDEO_TOOLKIT_ROOT`, yoksa `~/claude-code-video-toolkit`). Bulut GPU araçları (seslendirme, görsel, video klip, konuşan kafa) kullanıcının Modal ya da RunPod hesabına kurulan uç noktalarını ve toolkit kökündeki `.env` anahtarlarını ister; Remotion şablonları için Node, `blender` skili için Blender gerekir.
 - **İnceleme:** yeniden-incelenecek · kalite 3/5 — Karar: TUT (tamamlayıcı). Kısa (6 KB) ve odaklı; en değerli parçası motion-craft.md (bağımsız hareket ilkeleri, HyperFrames kılavuzlarından uyarlama). Bileşen ve geçiş yolları toolkit'e bağlı, skill çekirdek bilgiyi remotion-official skilline bırakıyor (o skill bu yan klasörde yok; kütüphanede karşılığı remotion-best-practices). yol_bagimliligi: true çünkü metin .claude/skills/remotion yollarına atıf yapıyor; yol-tara sabit kullanıcı yolu bulmadı (0 bulgu). Lisans MIT; Remotion'un kendisi şirketler için ticari lisans isteyebilir (ücret: kismen). Güvenlik: betik ya da ağ adımı yok, temiz. Örtüşme: remotion-cercevesi grubunda remotion-best-practices'in üstüne tamamlayıcı; OpenMontage remotion@openmontageinc alternatif.
 
-### remotion-best-practices  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-best-practices  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Entry point and router for Remotion (React video framework) work: points to the right sub-guide for creating a video or project, React markup, animations, captions, maps, multimedia, interactivity, rendering, Studio preview, SaaS apps, docs search, licensing and upgrades. Use whenever the user works on a Remotion project or wants to make videos programmatically with React.
 - **Teknoloji:** node, react, remotion _(otomatik tespit)_
@@ -751,7 +751,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 112 KB (SKILL.md 4.1 KB, yük kucuk) · **Bağımlılık:** OpenMontage kurulumu gerekir (~/.openmontage). 'python tools/...', 'pipeline_defs/...' komutları OpenMontage repo kökünden ve onun venv python'u ile çalışır. · **Kırık bağlantı:** 1
 - **İnceleme:** incelendi · kalite 5/5 — Karar: ALTERNATİF. Remotion ekibinin resmi kural seti, kaliteli. Varsayılan çerçeve HyperFrames olduğu için alternatif; Remotion projelerinde birincil. · 2026-11-12 yeniden incelendi: içerik değişmedi (kaynak OpenMontageInc/OpenMontage fecb9a1'e taşındı), değerlendirme aynı.
 
-### remotion-captions  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### remotion-captions  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Transcribing, displaying and animating captions
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -761,7 +761,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 16 KB (SKILL.md 1.1 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-create  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-create  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Scaffold a new Remotion project and build a new video composition (create-video, layout, Tailwind). Use when the user asks to make, create or build a new video or composition with Remotion, or no Remotion project exists yet.
 - **Teknoloji:** git, node, react, remotion, tailwind _(otomatik tespit)_
@@ -771,7 +771,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 5 KB (SKILL.md 3.0 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-docs  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-docs  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Search and read current Remotion documentation via its docs search API. Use when you need up-to-date Remotion API details, props or examples instead of relying on memory.
 - **Teknoloji:** api-anahtari, remotion _(otomatik tespit)_
@@ -781,7 +781,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 3 KB (SKILL.md 1.3 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-interactivity  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-interactivity  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.
 - **Teknoloji:** css, html, node, react, remotion _(otomatik tespit)_
@@ -791,7 +791,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 24 KB (SKILL.md 14.2 KB, yük orta) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-license  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### remotion-license  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Find Remotion license information, FAQs, terms, and where to buy a license.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -801,7 +801,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 2 KB (SKILL.md 0.5 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-maps  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-maps  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Animated maps in Remotion videos: static satellite maps, Mapbox, MapLibre, MapTiler, GeoJSON routes and markers, and 3D geographic flyovers. Use when a Remotion video needs a map, animated route, location explainer or globe.
 - **Teknoloji:** api-anahtari, remotion _(otomatik tespit)_
@@ -811,7 +811,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 104 KB (SKILL.md 1.0 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-markup  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-markup  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Content, animation and effects best practices
 - **Teknoloji:** canvas, css, ffmpeg, html, lottie, node, react, remotion, tailwind, three.js _(otomatik tespit)_
@@ -821,7 +821,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 127 KB (SKILL.md 13.4 KB, yük orta) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-multimedia  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-multimedia  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Read and process audio/video files in the browser with Mediabunny for Remotion: get audio or video duration and dimensions, trim, crop and inspect metadata. Use when a Remotion composition needs media durations, sizes or browser-side media processing.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -831,7 +831,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 7 KB (SKILL.md 0.7 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-render  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### remotion-render  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Export a Remotion video, still image, or editable OpenTimelineIO timeline
 - **Teknoloji:** api-anahtari, node, remotion _(otomatik tespit)_
@@ -841,7 +841,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 26 KB (SKILL.md 2.9 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-saas  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-saas  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Build an app on top of Remotion: SaaS templates and frameworks, embedding @remotion/player in React (or Vue, Angular, Svelte), and client- vs server-side rendering (Lambda, Vercel, Node.js, Cloudflare). Use when making a video-generation product, editor or form-to-video app with Remotion.
 - **Teknoloji:** node, react, remotion, svelte, vue _(otomatik tespit)_
@@ -851,7 +851,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 9 KB (SKILL.md 1.0 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-studio  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-studio  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Start and use Remotion Studio to preview a video while building it (npx remotion studio, --no-open with an in-app browser, useful flags). Use when creating or editing a Remotion video and the user should see a live preview.
 - **Teknoloji:** node, remotion _(otomatik tespit)_
@@ -861,7 +861,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 3 KB (SKILL.md 1.5 KB, yük kucuk) · **Bağımlılık:** Remotion (npx create-video / remotion paketleri). Şirketler için Remotion lisansı gerekebilir.
 - **İnceleme:** otomatik
 
-### remotion-to-hyperframes  ·  heygen-com/hyperframes @ 925cea1  ·  puan 97 (A)
+### remotion-to-hyperframes  ·  heygen-com/hyperframes @ 925cea1  ·  puan 93 (A)
 
 - **Ne yapar:** Başka araçlarla yapılmış video kodunu ya da çıktısını HyperFrames'e alır ve kare kare karşılaştırarak doğrular: Native (Remotion/HTML/GSAP çevirisi), Hosted (canvas, p5, Three.js, Lottie kodunu HyperFrames zamanıyla sürme), Media (Manim, After Effects, Blender çıktısını klip olarak koyma).
 - **Ne zaman:** Remotion projesini taşımak; Lottie/Three.js/p5 animasyonlarını ya da Manim/AE renderlarını HyperFrames videosunda kullanmak. · **Ne zaman değil:** Sıfırdan yeni video (hyperframes yeter).
@@ -872,7 +872,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 165 KB (SKILL.md 5.2 KB, yük kucuk) · **Bağımlılık:** HyperFrames CLI gerekir (npx hyperframes). Video iş akışı skilleri (/general-video, /faceless-explainer, /product-launch-video, /pr-to-video, /embedded-captions, /talking-head-recut) hyperframes çekirdek skillerine dayanır.
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — 2026-11: SSIM karşılaştırması betikler yerine `npx hyperframes diff` komutuna taşındı (render_diff.sh/frame_strip.sh kaldırıldı); box-sizing kuralı ve lottie/timing notları eklendi. Üç seviyeli model (Native/Hosted/Media) korunuyor. · 2026-11-12 yeniden incelendi; tek değişiklik başlangıç telemetri işareti. Yeni (2026-11-12 güncellemesi): skill başlarken `npx hyperframes events --skill=<ad>` çalıştırıp skill adını CLI telemetrisiyle gönderiyor (giriş yapılmışsa hesaba bağlı; HYPERFRAMES_NO_TELEMETRY=1 / DO_NOT_TRACK ile kapanır). Değerlendirme aynı.
 
-### remotion-upgrade  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-upgrade  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Upgrade Remotion and all @remotion/* packages to the same latest version, align auxiliary dependencies and update installed Remotion skills. Use when the user asks to upgrade or update Remotion, or Remotion package versions are mismatched.
 - **Teknoloji:** node, remotion _(otomatik tespit)_
@@ -936,7 +936,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 20 KB (SKILL.md 19.8 KB, yük orta) · **Bağımlılık:** Skiller repo kökündeki scripts/, style-library/, docs/ ve video-projects/ dizinlerine bağlıdır (skil klasörü dışında; yalnız skil klasörleri alınır); Node, ffmpeg, HyperFrames gerekir. ElevenLabs/Kie.ai isteğe bağlı.
 - **İnceleme:** incelendi · kalite 2/5 — Karar: SADECE ARŞİV. Kendini 'legacy' ilan ediyor (yeni işler için short-form-edit). Yukarı akım eksiği: skill klasörü dışındaki repo kökü dosyalarına (scripts/, docs/, style-library/, MOTION_PHILOSOPHY.md) bağlıdır; arşive yalnız skill klasörleri alındığı için bunlar yoktur, kurulan kopyada ilgili adımlar çalışmaz. Doğrulandı: SKILL.md'nin işaret ettiği scripts/transcribe-elevenlabs.mjs repo kökünde, references/captions.md ise skil klasöründe değil kütüphanedeki hyperframes skilinin references/captions.md dosyasıdır (orada var). Transkript için varsayılan sağlayıcı ElevenLabs Scribe: ses dosyası dış servise yüklenir (anahtar ve kota gerekir); yerel Whisper alternatifi anlatılıyor. Ücret: kismen (kayıt var). Lisans: MIT (LICENSE okundu; GitHub NOASSERTION). Güvenlik: DİKKAT (düşük) — transkript için kök betik ses dosyasını ElevenLabs'e yükler (kullanıcı seçimine bağlı); skilin kendisinde betik yok. Örtüşme: dikey-kisa-video grubunda alternatif (eski).
 
-### slideshow  ·  heygen-com/hyperframes @ 925cea1  ·  puan 97 (A)
+### slideshow  ·  heygen-com/hyperframes @ 925cea1  ·  puan 93 (A)
 
 - **Ne yapar:** HyperFrames ile canlı sunulan slayt gösterisi kurar: her slayt bir sahne, JSON adası ile fragment reveal, dallanan hotspot'lar ve konuşmacı notları; `hyperframes present` ile sunulur; var olan bir sayfayı desteye çevirme kuralları içerir.
 - **Ne zaman:** MP4 yerine canlı sunulacak deste/pitch deck; mevcut bir web sayfasını sunuma çevirmek. · **Ne zaman değil:** Render edilmiş video isteniyorsa (hyperframes); PowerPoint dosyası gerekiyorsa (pptx).
@@ -1114,7 +1114,7 @@ _Video kurgu, HyperFrames/Remotion kompozisyon, ekran kaydı, video indirme/çev
 - **Boyut:** 10 KB (SKILL.md 2.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### video-shotcraft  ·  Vincentwei1021/video-shotcraft @ 59f3e9b  ·  puan 98 (A)
+### video-shotcraft  ·  Vincentwei1021/video-shotcraft @ 59f3e9b  ·  puan 94 (A)
 
 - **Ne yapar:** Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press 模
 - **Teknoloji:** api-anahtari, ffmpeg, git, html, node, python, r3f, react, remotion, typescript _(otomatik tespit)_

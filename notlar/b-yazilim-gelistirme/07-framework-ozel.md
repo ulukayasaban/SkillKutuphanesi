@@ -15,7 +15,7 @@ _Belirli framework/araç rehberleri (Next.js, Playwright CLI, Claude Code plugin
 - **Boyut:** 4 KB (SKILL.md 4.2 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 2/5 — Karar: SADECE ARŞİV / opsiyonel. Doğru ama temel komut tablosu; 'sed -i' gibi macOS/GNU farkı olan komutlarda uyarı yok. Araç rehberi olarak 07-framework-ozel'e taşındı.
 
-### cardputer-buddy  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### cardputer-buddy  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 99 (A)
 
 - **Ne yapar:** Iterate on the Cardputer-Adv MicroPython app bundle (Claude Buddy, Snake, Hello) after the device is already provisioned via m5-onboard. Use when the user wants to add a new app, push a single changed .py without re-flashing, watch device serial logs, or run a one-shot REPL command. Trigger on "add an app", "push to the cardputer", "tail the device", "run on the device", or follow-up work after /m
 - **Teknoloji:** python _(otomatik tespit)_
@@ -25,7 +25,7 @@ _Belirli framework/araç rehberleri (Next.js, Playwright CLI, Claude Code plugin
 - **Boyut:** 2 KB (SKILL.md 1.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### m5-onboard  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### m5-onboard  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** End-to-end onboarding for a freshly-plugged-in M5Stack ESP32 device (Cardputer, Cardputer-Adv, Core, CoreS3, Stick) — detect on USB, flash UIFlow 2.0 firmware, and install the Claude Buddy MicroPython app bundle. Use whenever the user plugs in or wants to flash/provision/reset an M5Stack or ESP32 board, or says "m5-onboard go".
 - **Teknoloji:** git, python _(otomatik tespit)_
@@ -112,7 +112,7 @@ _Belirli framework/araç rehberleri (Next.js, Playwright CLI, Claude Code plugin
 - **Boyut:** 111 KB (SKILL.md 10.3 KB, yük orta)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Kurallar özgün kaynaktan geliyor ve denetim betiği bir artı, ama kural sayısı özgünden geride (58/65) ve tek dosyalarda toplu (her dosya 250-350 satır). 07-framework-ozel'e taşındı.
 
-### playwright-cli  ·  microsoft/playwright @ 0492267  ·  puan 97 (A)
+### playwright-cli  ·  microsoft/playwright @ 0492267  ·  puan 93 (A)
 
 - **Ne yapar:** Microsoft'un playwright-cli aracıyla tarayıcı otomasyonu: aç/git, snapshot'taki ref'lerle tıklama/yazma/doldurma/sürükleme/yükleme, metin arama, eval, sekmeler, depolama durumu, emülasyon, ağ (istek taklidi), DevTools, izleme (trace), video kaydı, oturum yönetimi ve Playwright test üretimi; ayrıntılar ek başvuru dosyalarında.
 - **Ne zaman:** Agent'ın gerçek tarayıcıda sayfayla etkileşmesi, akış doğrulaması, ekran görüntüsü/trace/video alması veya Playwright testleri üretip çalıştırması gerektiğinde. · **Ne zaman değil:** Playwright MCP sunucusu zaten kullanılıyorsa (aynı iş); playwright-cli kurulmamışsa.

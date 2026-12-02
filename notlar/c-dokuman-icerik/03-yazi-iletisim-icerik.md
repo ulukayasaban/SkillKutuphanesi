@@ -189,7 +189,7 @@ _Yazı, iletişim, pazarlama/içerik, kariyer_
 - **Boyut:** 15 KB (SKILL.md 6.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### internal-comms  ·  anthropics/skills @ e4bb5d9  ·  puan 90 (A)
+### internal-comms  ·  anthropics/skills @ e4bb5d9  ·  puan 86 (A)
 
 - **Ne yapar:** Şirket içi iletişim metinleri yazar: 3P güncellemeleri (Progress/Plans/Problems), şirket bülteni, SSS cevapları, durum raporu, liderlik ve proje güncellemesi, olay raporu. Türüne göre examples/ altındaki yönerge dosyasını yükler.
 - **Ne zaman:** Haftalık durum güncellemesi, yönetime rapor, olay sonrası bilgilendirme, bülten. · **Ne zaman değil:** Dışa dönük pazarlama metni ya da uzun teknik doküman için.

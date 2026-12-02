@@ -363,10 +363,9 @@
     },
     {
       "repo": "darkroomengineering/lenis",
-      "tur": "referans",
-      "bolum": "not",
-      "tur_gerekce": "T6: skilsiz tasarım teknolojisi kaynağı (arşivde 0 skil).",
-      "alt_tur": "tasarim_teknolojisi"
+      "tur": "urun-skil",
+      "bolum": "arsiv",
+      "tur_gerekce": "T3/urun-skil: skills/lenis/SKILL.md eklendi."
     },
     {
       "repo": "airbnb/lottie-web",
@@ -518,8 +517,11 @@
       "repo": "nevertoday/350-layout-compositions",
       "tur": "referans",
       "bolum": "not",
-      "tur_gerekce": "T6: skilsiz tasarım teknolojisi kaynağı, arşivde skil bulunmuyor.",
-      "alt_tur": "tasarim_teknolojisi"
+      "tur_gerekce": "T6: skilsiz tasarım teknolojisi kaynağı; .claude/skills/verify-layout-site/ yalnızca bu reponun kendi sitesini doğrulama skilli.",
+      "alt_tur": "tasarim_teknolojisi",
+      "haric": [
+        "^\\.claude/skills/verify-layout-site/"
+      ]
     },
     {
       "repo": "zhuyansen/awesome-claude-video-skills",
@@ -940,7 +942,8 @@
         "^\\.agents/skills/"
       ],
       "haric": [
-        "^\\.agents/skills/rea-"
+        "^\\.agents/skills/rea-",
+        "^\\.cursor-plugin/"
       ],
       "bagimlilik": "REA aracı (repo) kurulu olmalı.",
       "not": "Kullanıcının 2026-10-24 sonrası yıldızları; 'yapımıza uygun ekle' onayıyla 2026-10-31'de eklendi. 'Yapay Zeka araçları' listesinde. reverse-engineer-anything kullanıcıya yönelik; rea-* skilleri repo katkı süreci (hariç).",
@@ -2353,6 +2356,9 @@
       "dahil": [
         "^skills/"
       ],
+      "haric": [
+        "^disabled-skills/"
+      ],
       "tur_gerekce": "29 aktif bağımsız SKILL.md (skills/; 5 disabled-skills/ hariç tutuldu)",
       "eklendi": "2026-11-24",
       "onay": {
@@ -2368,6 +2374,9 @@
       "bolum": "arsiv",
       "dahil": [
         "^skills/"
+      ],
+      "haric": [
+        "^\\.claude/skills/baguette-implement-feature/"
       ],
       "tur_gerekce": "Asıl işi yazılım (iOS simülatör CLI) olan kaynak, kullanıcıları için 2 skil içeriyor (.claude/skills/baguette-implement-feature repo-ici olduğu için hariç)",
       "eklendi": "2026-11-24",
@@ -2445,6 +2454,9 @@
       "bolum": "arsiv",
       "dahil": [
         "^skill/"
+      ],
+      "haric": [
+        "^apps/landing/"
       ],
       "tur_gerekce": "React/Expo/Flutter i18n SDK ürün skili (skill/, MIT)",
       "eklendi": "2026-11-24",

@@ -24,7 +24,7 @@ _Word, Excel, PowerPoint, PDF üretme/düzenleme_
 - **Boyut:** 10 KB (SKILL.md 4.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### docx  ·  anthropics/skills @ e4bb5d9  ·  puan 98 (A)
+### docx  ·  anthropics/skills @ e4bb5d9  ·  puan 94 (A)
 
 - **Ne yapar:** Word (.docx/.dotx) belgelerini oluşturur, okur ve düzenler. Yeni belge için docx-js (npm), mevcut belge için unzip → XML düzenleme → zip akışı kullanır; run birleştirme, XSD doğrulama, izlenen değişiklik (redline) ve yorum ekleme betikleri içerir. Çıktıyı LibreOffice ile PDF'e çevirip görsel olarak kontrol ettirir.
 - **Ne zaman:** Rapor, mektup, sözleşme, şablon gibi teslimatın Word dosyası olduğu her iş; mevcut .docx üzerinde izlenen değişiklik veya yorum. · **Ne zaman değil:** Teslimat PDF (pdf), Google Docs ya da Markdown/HTML ise; içerik yazımı/yapılandırma için doc-coauthoring.
@@ -35,7 +35,7 @@ _Word, Excel, PowerPoint, PDF üretme/düzenleme_
 - **Boyut:** 1139 KB (SKILL.md 7.3 KB, yük kucuk)
 - **İnceleme:** yeniden-incelenecek · kalite 5/5 — Karar: TUT (birincil). Anthropic'in güncel sürümü: kısa SKILL.md (6.7 KB), net görev tablosu, docx-js tuzakları, merge_runs/validate/comment betikleri ve render ile doğrulama. ComposioHQ kopyası bunun eski anlık görüntüsü; bu yüzden birincil bu.
 
-### pdf  ·  anthropics/skills @ e4bb5d9  ·  puan 89 (A)
+### pdf  ·  anthropics/skills @ e4bb5d9  ·  puan 85 (A)
 
 - **Ne yapar:** PDF okuma, metin/tablo çıkarma, birleştirme, bölme, döndürme, filigran, form doldurma, şifreleme ve OCR işlerini Python (pypdf, pdfplumber, reportlab) ve CLI araçlarıyla yapar. Form doldurma için ayrı forms.md, ileri kullanım için reference.md içerir.
 - **Ne zaman:** Girdi ya da çıktı PDF olduğunda: rapor PDF'i üretmek, PDF'ten veri çekmek, form doldurmak, sayfa işlemleri. · **Ne zaman değil:** Teslimat düzenlenebilir Word/Excel/PowerPoint ise (docx/xlsx/pptx); HTML'den tasarımlı PDF gerekiyorsa önce HTML üretip tarayıcıyla dönüştürmek daha iyi olabilir.
@@ -46,7 +46,7 @@ _Word, Excel, PowerPoint, PDF üretme/düzenleme_
 - **Boyut:** 67 KB (SKILL.md 7.9 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: TUT (birincil). Kapsamlı ve pratik kod örnekleri; form doldurma betikleri iyi. Diğer ofis skillerine göre daha az 'doğrula' disiplini var. ComposioHQ sürümü neredeyse aynı (39 satır fark) ama eski; birincil bu.
 
-### pptx  ·  anthropics/skills @ e4bb5d9  ·  puan 95 (A)
+### pptx  ·  anthropics/skills @ e4bb5d9  ·  puan 91 (A)
 
 - **Ne yapar:** PowerPoint (.pptx/.potx) sunumlarını oluşturur, okur ve düzenler. Yeni deste için pptxgenjs, şablon/düzenleme için XML akışı kullanır; slayt kopyalama, temizlik, küçük resim ızgarası ve doğrulama betikleri içerir. Renk paleti, tipografi, yerleşim önerileri ve zorunlu içerik/görsel QA adımları vardır.
 - **Ne zaman:** Sunum, pitch deck, eğitim slaytı üretimi; mevcut desteyi ya da kurumsal şablonu düzenleme; .pptx'ten metin çıkarma. · **Ne zaman değil:** Web tabanlı/HTML slayt (slides, reveal.js) ya da video istenirse; sadece içerik/metin taslağı gerekiyorsa.
@@ -67,7 +67,7 @@ _Word, Excel, PowerPoint, PDF üretme/düzenleme_
 - **Boyut:** 11 KB (SKILL.md 2.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### view-pdf  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### view-pdf  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 98 (A)
 
 - **Ne yapar:** Interactive PDF viewer. Use when the user wants to open, show, or view a PDF and collaborate on it visually — annotate, highlight, stamp, fill form fields, place signature/initials, or review markup together. Not for summarization or text extraction (use native Read instead).
 - **Teknoloji:** - _(otomatik tespit)_
@@ -77,7 +77,7 @@ _Word, Excel, PowerPoint, PDF üretme/düzenleme_
 - **Boyut:** 6 KB (SKILL.md 6.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### xlsx  ·  anthropics/skills @ e4bb5d9  ·  puan 97 (A)
+### xlsx  ·  anthropics/skills @ e4bb5d9  ·  puan 93 (A)
 
 - **Ne yapar:** Excel/CSV/TSV dosyalarını openpyxl ve pandas ile oluşturur, okur, düzenler ve temizler. Formül kullanımını zorunlu tutar, LibreOffice ile yeniden hesaplatıp hata raporlayan recalc.py içerir; finansal model renk ve sayı biçimi kuralları tanımlar.
 - **Ne zaman:** Teslimatın elektronik tablo olduğu işler: finansal model, veri temizleme, formüllü tablo, format dönüştürme. · **Ne zaman değil:** Teslimat Word/HTML rapor, bağımsız Python betiği, veritabanı hattı ya da Google Sheets API entegrasyonu ise.

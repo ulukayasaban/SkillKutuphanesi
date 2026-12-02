@@ -79,7 +79,7 @@
 | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) | hardikpandya | kisi |  | 19184 | 2 | 2026-03-17 | MIT | 1 |
 | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | greensock | kurum | ✅ | 19013 | 4 | 2026-07-29 | MIT | 8 |
 | [liabru/matter-js](https://github.com/liabru/matter-js) | liabru | kisi |  | 18673 | 25 | 2026-09-30 | MIT | 0 |
-| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | darkroomengineering | kurum | ✅ | 17455 | 40 | 2026-11-24 | MIT | 0 |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | darkroomengineering | kurum | ✅ | 17455 | 40 | 2026-11-24 | MIT | 1 |
 | [dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) | dreammis | kisi |  | 16938 | 42 | 2026-11-23 | MIT | 18 |
 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | AgriciDaniel | kisi |  | 16736 | 11 | 2026-10-25 | MIT | 15 |
 | [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) | Fei-Away | kisi |  | 15462 | 23 | 2026-10-15 | MIT | 0 |

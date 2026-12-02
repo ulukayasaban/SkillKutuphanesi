@@ -4,8 +4,8 @@
 
 - **Kaynak repo:** https://github.com/tddworks/baguette
 - **Repo içindeki yol:** `skills/baguette`
-- **Commit:** `e0a4cc4b5c04f90f55bdf63d44114aafd7611cf7`
+- **Commit:** `94c60528c2679166e2a489b8b1f45cb42c8cf223`
 - **Lisans:** Apache-2.0
 - **Geliştirici:** tddworks (kurum)
-- **Arşive alınma:** 2026-11-24
+- **Arşive alınma:** 2026-12-02
 - **Durum:** tercih

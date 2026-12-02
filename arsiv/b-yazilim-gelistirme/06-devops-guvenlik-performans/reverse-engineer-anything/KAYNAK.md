@@ -4,9 +4,9 @@
 
 - **Kaynak repo:** https://github.com/morluto/rea
 - **Repo içindeki yol:** `.agents/skills/reverse-engineer-anything`
-- **Commit:** `82cd526a8115445e04c5edd3c8c5054ee4a17f4e`
+- **Commit:** `55d86facac584f9884ee10f06b0ba6dd69883fd0`
 - **Lisans:** MIT
 - **Geliştirici:** morluto (kisi)
-- **Arşive alınma:** 2026-11-22
+- **Arşive alınma:** 2026-12-02
 - **Durum:** tercih
 - **Bağımlılık:** REA aracı (repo) kurulu olmalı.
