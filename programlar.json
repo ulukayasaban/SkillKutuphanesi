@@ -618,7 +618,7 @@
         "simdi": "Kapatan anahtar olmadığı için korunma bu komutların hiç çalıştırılmamasıyla sağlanır (asla listesi). Genel skill klasörleri 2026-11-12'de boşaltıldı (K-40); beklenmeyen girdi için genel-bekci.py."
       },
       "skilleri": ["nlm-skill"],
-      "skill_koku": "~/.local/share/uv/tools/notebooklm-mcp-cli/lib/python3.12/site-packages/notebooklm_tools",
+      "skill_koku": "~/.local/share/uv/tools/notebooklm-mcp-cli/lib/python3.13/site-packages/notebooklm_tools",
       "skill_klasorleri": {"nlm-skill": "data"},
       "guncelleme_adimlari": [
         "program-denetim.py yeni sürümü ('YENİ SÜRÜM VAR') ya da kartın eskidiğini ('KART ESKİ') gösterir; 'KART ESKİ' ise önce sebebi bulunur, güncelleme yapılmaz",
