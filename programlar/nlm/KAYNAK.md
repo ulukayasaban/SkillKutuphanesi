@@ -4,7 +4,7 @@
 |---|---|
 | Repo | https://github.com/jacob-bd/gemini-notebook-mcp-cli |
 | Paket | PyPI `notebooklm-mcp-cli` (komutlar `nlm`, `notebooklm-mcp`) |
-| Kayıtlı sürüm | 0.16.6 (2026-11-25 güncellendi, önceki 0.16.5; `site-packages/notebooklm_mcp_cli-0.16.6.dist-info/METADATA` içindeki `Version:` satırından okunur) |
+| Kayıtlı sürüm | 0.16.10 (2026-12-02 güncellendi, önceki 0.16.6; `site-packages/notebooklm_mcp_cli-0.16.10.dist-info/METADATA` içindeki `Version:` satırından okunur) |
 | Lisans | MIT |
 | Kayıt tarihi | 2026-11-12 (son güncelleme 2026-11-25) |
 | Kurulu yer | `~/.local/share/uv/tools/notebooklm-mcp-cli` (uv tool, Python 3.12; komutlar `~/.local/bin/nlm` ve `~/.local/bin/notebooklm-mcp`) |
