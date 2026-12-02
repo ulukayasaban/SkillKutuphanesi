@@ -14,7 +14,7 @@ _Tarayıcı testi, görsel QA, erişilebilirlik, React kod sağlığı_
 - **Boyut:** 9 KB (SKILL.md 8.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### browser-testing-with-devtools  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### browser-testing-with-devtools  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Chrome DevTools MCP ile ajana canlı tarayıcı gözü kazandırır: ekran görüntüsü, DOM, konsol, ağ istekleri, performans izi (LCP/CLS/INP), hesaplanmış stiller ve erişilebilirlik ağacı. UI/ağ/performans hata ayıklama akışları, test planı şablonu ve tarayıcı içeriğini güvenilmez veri sayan güvenlik sınırları içerir.
 - **Ne zaman:** Çalışan sayfada konsol hatası, ağ sorunu, performans veya erişilebilirlik ağacı doğrulaması gerektiğinde (özellikle gerçek tarayıcı verisiyle). · **Ne zaman değil:** chrome-devtools MCP sunucusu kurulu değilse çalışmaz; yalnız backend/CLI işlerinde değil. Betikli, yeniden çalıştırılabilir E2E testi için webapp-testing / Playwright.
@@ -45,7 +45,7 @@ _Tarayıcı testi, görsel QA, erişilebilirlik, React kod sağlığı_
 - **Boyut:** 3 KB (SKILL.md 2.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### playwright-component-testing  ·  microsoft/playwright @ 0492267  ·  puan 98 (A)
+### playwright-component-testing  ·  microsoft/playwright @ 0492267  ·  puan 94 (A)
 
 - **Ne yapar:** Playwright ile React/Vue bileşenlerini 'hikâye galerisi' sayfası üzerinden, dahili `mount` fixture'ı ve düz Playwright testleriyle izole test etme kurulumu. Galeri sözleşmesi, tiplendirme, Vite entegrasyonu ve eski `@playwright/experimental-ct-react/-vue`'dan geçiş rehberi içerir.
 - **Ne zaman:** Bileşenleri tarayıcıda ayrı ayrı (props, olay, görsel regresyon) test etmek veya experimental-ct'den geçmek için. · **Ne zaman değil:** Salt E2E akışları için değil (webapp-testing / playwright-cli); Playwright'sız projelerde ve React/Vue dışı çatılarda hazır şablon yok.
@@ -56,7 +56,7 @@ _Tarayıcı testi, görsel QA, erişilebilirlik, React kod sağlığı_
 - **Boyut:** 38 KB (SKILL.md 10.2 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT (opsiyonel). Resmî Microsoft skill'i; kavram (hikâye + galeri + mount fixture) net ve geçiş yolu belgeli. Dikkat: galeri sayfasını (`references/gallery-spec.md`'ye göre) projede kendin yazman gerekir, hazır şablon yok; yeni bir Playwright sürümünü varsayar (mount fixture/`reuseContext`), eski sürümde çalışmayabilir. Next.js/webpack'te ayrı Vite sunucusu ekler (devDependency). 10.2 KB + 5 referans.
 
-### playwright-trace  ·  microsoft/playwright @ 0492267  ·  puan 100 (A)
+### playwright-trace  ·  microsoft/playwright @ 0492267  ·  puan 96 (A)
 
 - **Ne yapar:** Playwright trace (.zip) dosyalarını komut satırından inceler: eylem listesi, ağ istekleri, konsol, hatalar, DOM/erişilebilirlik anlık görüntüleri ve ekran görüntüleri; tarayıcı açmadan başarısız testi adım adım teşhis ettirir.
 - **Ne zaman:** Başarısız bir Playwright testinin trace.zip'ini ajanla çözümlerken. · **Ne zaman değil:** Trace üretmek veya test yazmak için değil; trace yoksa işe yaramaz.
@@ -89,7 +89,7 @@ _Tarayıcı testi, görsel QA, erişilebilirlik, React kod sağlığı_
 - **İnceleme:** otomatik
 - **Not:** Vercel'in resmî kaynağı (OpenMontage kopyalarının güncel aslı).
 
-### webapp-testing  ·  anthropics/skills @ e4bb5d9  ·  puan 90 (A)
+### webapp-testing  ·  anthropics/skills @ e4bb5d9  ·  puan 86 (A)
 
 - **Ne yapar:** Yerel web uygulamalarını Python Playwright betikleriyle test etme araç seti: statik/dinamik karar ağacı, `with_server.py` ile bir veya birden fazla sunucunun yaşam döngüsü yönetimi, 'önce keşfet, sonra eyle' deseni ve networkidle beklemesi. Konsol günlüğü, öğe keşfi ve statik HTML otomasyonu için örnek betikler içerir.
 - **Ne zaman:** Çalışan yerel uygulamada UI davranışını doğrulamak, ekran görüntüsü almak ve tarayıcı günlüklerini görmek için. · **Ne zaman değil:** MCP tabanlı canlı denetim (browser-testing-with-devtools) veya Node tarafı Playwright test koşucusu istiyorsan değil; erişilebilirlik denetimi yapmaz.

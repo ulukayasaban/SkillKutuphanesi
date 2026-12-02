@@ -46,7 +46,7 @@ _Design token, tema, marka kimliği, banner/logo_
 - **Boyut:** 68 KB (SKILL.md 12.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### brand-guidelines  ·  anthropics/skills @ e4bb5d9  ·  puan 74 (B)
+### brand-guidelines  ·  anthropics/skills @ e4bb5d9  ·  puan 70 (B)
 
 - **Ne yapar:** Anthropic'in kurumsal renk (koyu #141413, açık #faf9f5, turuncu/mavi/yeşil vurgu) ve tipografi (Poppins başlık, Lora gövde) kurallarını sunum ve belgelere uygulayan kısa skill. python-pptx RGBColor ile renk uygular, yazı tipi yoksa Arial/Georgia'ya düşer.
 - **Ne zaman:** Yalnızca Anthropic markalı sunum/belge üretirken veya tek bir markanın kuralının skill'e nasıl yazıldığına örnek olarak. · **Ne zaman değil:** Kullanıcının kendi markası için değil: renk ve yazı tipleri Anthropic'e sabit. Genel marka rehberi için brand, hazır tema için theme-factory kullan.
@@ -142,7 +142,7 @@ _Design token, tema, marka kimliği, banner/logo_
 - **Boyut:** 7 KB (SKILL.md 6.8 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: TUT. Kısa ilke özeti, v3→v4 farkları faydalı; kod örneği derinliği sınırlı. Konu itibarıyla tasarım sistemi kategorisine taşındı (tailwind-design-system ile birlikte değerlendirilmeli).
 
-### theme-factory  ·  anthropics/skills @ e4bb5d9  ·  puan 82 (A)
+### theme-factory  ·  anthropics/skills @ e4bb5d9  ·  puan 78 (B)
 
 - **Ne yapar:** 10 hazır renk+yazı tipi temasıyla (Ocean Depths, Midnight Galaxy, Tech Innovation vb.) slayt, belge, rapor veya HTML sayfasını tek seferde stillendirir; tema önizleme PDF'i sunar, seçim sonrası ilgili `themes/*.md` dosyasındaki hex ve yazı tiplerini uygular, uygun tema yoksa yenisini üretir.
 - **Ne zaman:** Hızlı, tutarlı görünüm gerektiren sunum/belge/landing için hazır palet+font çifti seçerken; marka rehberi yokken. · **Ne zaman değil:** Markanın kurallı renkleri varsa (brand/design-system önce). Kod tabanında token sistemi kurmak için değil.

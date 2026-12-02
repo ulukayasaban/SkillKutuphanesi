@@ -26,7 +26,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 3 KB (SKILL.md 2.5 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 2/5 — Karar: ALTERNATİF. En sığ olanlardan (2.5 KB): ders kitabı özeti, uygulanabilir yönerge yok; threejs-* skill'leri 3D tarafında çok daha somut. Dikkat: SKILL.md `game-development/3d-games/SKILL.md` ile birebir aynı (diff doğrulandı); game-development kurulursa zaten gelir, ayrıca kurmak gereksiz.
 
-### adopt  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### adopt  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Brownfield audit — do existing artifacts actually work? Numbered migration plan. Unlike /project-stage-detect, checks compliance not existence.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -36,7 +36,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 30 KB (SKILL.md 4.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### architecture-decision  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### architecture-decision  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Create an ADR documenting a technical decision: context, alternatives considered, consequences.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -46,7 +46,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 47 KB (SKILL.md 6.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### architecture-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### architecture-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Traceability matrix mapping GDD requirements to ADRs. Finds gaps, cross-ADR conflicts, engine compatibility. PASS/CONCERNS/NOT ASSESSED/FAIL.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -56,7 +56,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 53 KB (SKILL.md 6.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### art-bible  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 89 (A)
+### art-bible  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 85 (A)
 
 - **Ne yapar:** Author the Art Bible — visual identity gating asset production. Run before /map-systems.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -66,7 +66,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 32 KB (SKILL.md 25.1 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### asset-audit  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 97 (A)
+### asset-audit  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 93 (A)
 
 - **Ne yapar:** Audit assets against naming conventions, file size budgets, format standards. Finds orphaned assets, missing references.
 - **Teknoloji:** webgl _(otomatik tespit)_
@@ -76,7 +76,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 8 KB (SKILL.md 8.0 KB, yük orta)
 - **İnceleme:** otomatik
 
-### asset-spec  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### asset-spec  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Per-asset visual specs plus AI generation prompts from GDDs and character profiles. After the art bible.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -86,7 +86,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 20 KB (SKILL.md 20.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### balance-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### balance-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Find balance outliers, broken progressions, degenerate strategies, economy imbalances in formulas and data. 'Check game balance'.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -96,7 +96,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 9 KB (SKILL.md 9.0 KB, yük orta)
 - **İnceleme:** otomatik
 
-### brainstorm  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### brainstorm  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Guides the user through finding and choosing a game concept. Use when the user wants game ideas, a new concept, a game jam idea, or to explore other directions, including dropping the current idea and starting over.
 - **Teknoloji:** html _(otomatik tespit)_
@@ -106,7 +106,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 20 KB (SKILL.md 7.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### bug-report  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### bug-report  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Structured bug report from a description, or analyze code for potential bugs. Reproduction steps, severity.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -116,7 +116,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 10 KB (SKILL.md 10.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### bug-triage  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### bug-triage  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Re-evaluate open bugs — priority vs severity, assign to sprints, surface systemic trends. Run when the count grows.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -126,7 +126,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 9 KB (SKILL.md 9.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### changelog  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### changelog  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Old name of /write-changelog. Prints one line, then runs /write-changelog.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -136,7 +136,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### code-review@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### code-review@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Architectural review of written code: coding standards, SOLID, testability, performance.
 - **Teknoloji:** git, webgl _(otomatik tespit)_
@@ -146,7 +146,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 17 KB (SKILL.md 13.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### consistency-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### consistency-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Scan GDDs against the entity registry for cross-document conflicts. Grep-first approach targets conflicting sections, different stats.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -156,7 +156,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 15 KB (SKILL.md 15.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### content-audit  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### content-audit  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Audit GDD content counts against what's implemented — planned vs built.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -166,7 +166,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 15 KB (SKILL.md 14.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### create-architecture  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### create-architecture  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Author the architecture blueprint before code is written. Validates decisions against the pinned engine, flags knowledge gaps.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -176,7 +176,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 33 KB (SKILL.md 7.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### create-control-manifest  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### create-control-manifest  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Builds a short list of must-do and never-do coding rules per system from accepted ADRs. Use when the user wants programmer rules or a cheat sheet from the ADRs, or needs it regenerated after ADR changes.
 - **Teknoloji:** webgl _(otomatik tespit)_
@@ -186,7 +186,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 13 KB (SKILL.md 13.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### create-epics  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### create-epics  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Turns the GDDs and architecture into epics, one per architectural module. Use when the user wants to break the game into epics or plan the work before writing stories. Not for splitting one epic into stories.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -196,7 +196,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 21 KB (SKILL.md 12.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### create-stories  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### create-stories  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Breaks one epic into implementable stories with acceptance criteria. Use when the user wants stories for an epic or the next batch of work to build. Not for turning the whole design into epics.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -206,7 +206,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 32 KB (SKILL.md 20.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### cut  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### cut  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Proposes cuts and a polish list to finish the game from its brief and what is built; the person picks each cut. A game to sell also gets a release date and a feature freeze. Use when asked what to cut, how to finish or ship it, or for a polish list.
 - **Teknoloji:** git, node _(otomatik tespit)_
@@ -216,7 +216,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 10 KB (SKILL.md 10.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### day-one-patch  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### day-one-patch  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Day-one launch patch — focused fix for known issues found after gold master. Mini-sprint with QA gate and rollback.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -226,7 +226,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 11 KB (SKILL.md 11.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### design-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 89 (A)
+### design-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 85 (A)
 
 - **Ne yapar:** Reviews one design document for completeness, internal consistency, implementability, and design standards. Before handing to programmers.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -236,7 +236,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 27 KB (SKILL.md 27.4 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### design-system@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### design-system@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Section-by-section GDD authoring for one system — walks through each required section, cross-references dependencies.
 - **Teknoloji:** webgl _(otomatik tespit)_
@@ -246,7 +246,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 79 KB (SKILL.md 9.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### dev-story  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### dev-story  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Implements one story in code with tests, following its ADRs. Use when the user says to build, implement or start working on a story. Not for checking readiness beforehand or closing the story after.
 - **Teknoloji:** git, node, playwright, webgl _(otomatik tespit)_
@@ -256,7 +256,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 38 KB (SKILL.md 21.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### estimate  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 99 (A)
+### estimate  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 95 (A)
 
 - **Ne yapar:** Estimate task effort from complexity, dependencies, velocity, risk. Structured estimate with confidence levels.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -310,7 +310,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 35 KB (SKILL.md 4.7 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: TUT. Kütüphanedeki tek oyun giriş noktası; kısa (4.7 KB) ve alt skill'leri iç içe taşıyor (10 alt klasör, byte aynı). Dikkat: içerik genel ilke tablolarından ibaret, kod/motor özelliği yok; kalite orta. Yönlendirme `game-development/web-games` gibi iç içe yollara dayanır ve alt klasörler ayrı skill olarak otomatik keşfedilmez; ajan o dosyaları açıkça okumalı. Uygun rol yok (oyun rolü tanımlı değil), role eklenmedi.
 
-### gate-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### gate-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Ready to advance between development stages? PASS/CONCERNS/NOT ASSESSED/FAIL with blockers and required artifacts. 'Can we move to production?
 - **Teknoloji:** - _(otomatik tespit)_
@@ -330,7 +330,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 160 KB (SKILL.md 23.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### help  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### help  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Old name of /next-step. Prints one line, then runs /next-step.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -340,7 +340,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### hotfix  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### hotfix  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Emergency fix bypassing normal sprint process — hotfix branch, approvals tracked, backport verified, full audit trail.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -350,7 +350,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 11 KB (SKILL.md 11.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### launch-checklist  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### launch-checklist  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Launch readiness across every department: code, content, store, marketing, community, infrastructure, legal, go/no-go sign-offs.
 - **Teknoloji:** api-anahtari _(otomatik tespit)_
@@ -360,7 +360,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 16 KB (SKILL.md 16.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### localize  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### localize  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Localization pipeline — find hardcoded strings, extract string tables, cultural review, VO, RTL, enforce string freeze.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -370,7 +370,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 21 KB (SKILL.md 20.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### map-systems  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### map-systems  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Decompose a concept into individual systems, map dependencies, prioritize design order, create the systems index.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -380,7 +380,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 22 KB (SKILL.md 22.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### milestone-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### milestone-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Milestone progress review — completeness, quality metrics, risk, go/no-go recommendation. At checkpoints or before a deadline.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -412,7 +412,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 3 KB (SKILL.md 2.7 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. 'İstemciye güvenme' ilkesini ve teknik adları doğru sıralıyor (2.7 KB); uygulama ayrıntısı yok. Dikkat: SKILL.md `game-development/multiplayer/SKILL.md` ile birebir aynı (diff doğrulandı); game-development kurulursa zaten gelir, ayrıca kurmak gereksiz.
 
-### next-step  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 97 (A)
+### next-step  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 93 (A)
 
 - **Ne yapar:** Names the one next step: make a game, change it after play, grow it, or the next studio-mode step. Use when asked what to do next, or stuck.
 - **Teknoloji:** git, html _(otomatik tespit)_
@@ -422,7 +422,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 23 KB (SKILL.md 22.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### onboard  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### onboard  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Onboarding doc for a new contributor or agent — project state, conventions, priorities relevant to the specified role.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -432,7 +432,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 5 KB (SKILL.md 5.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### patch-notes  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### patch-notes  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Player-facing patch notes from git history and changelogs. Translates developer language into player communication.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -453,7 +453,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 3 KB (SKILL.md 2.9 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Motor karşılaştırma tablosu işe yarar (2.9 KB) ancak lisans/ücret bilgisi tarih bağımlı ve eskimiş olabilir. Dikkat: SKILL.md `game-development/pc-games/SKILL.md` ile birebir aynı (diff doğrulandı); game-development kurulursa zaten gelir, ayrıca kurmak gereksiz.
 
-### perf-profile  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### perf-profile  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Performance profiling — find bottlenecks, measure against budgets, produce ranked optimization recommendations.
 - **Teknoloji:** webgl _(otomatik tespit)_
@@ -736,7 +736,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 9 KB (SKILL.md 8.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### playtest-report  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### playtest-report  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Structured playtest report template, or turn existing playtest notes into structured feedback.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -746,7 +746,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 7 KB (SKILL.md 6.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### project-settings  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### project-settings  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Shows or changes a project setting and where its value comes from. Use to check or set one.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -756,7 +756,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 22 KB (SKILL.md 21.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### project-stage-detect  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### project-stage-detect  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Analyze project state, detect stage, identify gaps, recommend next steps. 'Where are we in development?
 - **Teknoloji:** - _(otomatik tespit)_
@@ -766,7 +766,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 13 KB (SKILL.md 12.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### propagate-design-change  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### propagate-design-change  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Finds architecture decisions (ADRs) made stale by a changed GDD and walks through resolving each. Use when the user changed a number or rule in a GDD and asks which ADRs or architecture decisions are now out of date.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -776,7 +776,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 11 KB (SKILL.md 11.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### prototype@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### prototype@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Asks a few questions, writes a one-page brief, builds a playable browser game as one HTML folder it plays and screenshots; with an engine set, a throwaway engine or paper prototype. Ends on proceed, pivot or kill. Use when the user says make me a game, wants to try a game idea or mechanic, needs a quick spike, asks to change a game it made, or says they love or hate it.
 - **Teknoloji:** git, html, node, three.js _(otomatik tespit)_
@@ -786,7 +786,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 121 KB (SKILL.md 9.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### qa-plan  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### qa-plan  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** QA test plan for a sprint — classifies stories by Logic/Integration/Visual/UI, covers automated tests, manual cases, smoke scope.
 - **Teknoloji:** webgl _(otomatik tespit)_
@@ -796,7 +796,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 17 KB (SKILL.md 17.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### quick-design  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### quick-design  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Lightweight spec for small changes — tuning adjustments, minor mechanics. Embeds directly into stories; skips full GDD.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -806,7 +806,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 12 KB (SKILL.md 11.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### regression-suite  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### regression-suite  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Map test coverage to GDD critical paths, find fixed bugs lacking regression tests, flag drift from new features.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -816,7 +816,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 14 KB (SKILL.md 13.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### release-checklist  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### release-checklist  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Pre-release checklist — build verification, certification requirements, store metadata, launch readiness.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -826,7 +826,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 15 KB (SKILL.md 14.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### retrospective  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### retrospective  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Sprint or milestone retrospective from completed work, velocity, blockers. Actionable insights for the next iteration.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -836,7 +836,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 12 KB (SKILL.md 12.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### reverse-document  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 97 (A)
+### reverse-document  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 93 (A)
 
 - **Ne yapar:** Writes missing design or architecture docs, or a game's brief, from code. Use when code or prototypes have no docs.
 - **Teknoloji:** html _(otomatik tespit)_
@@ -846,7 +846,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 22 KB (SKILL.md 15.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### review-all-gdds  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### review-all-gdds  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Holistic cross-GDD review — contradictions between systems, dominant strategies, economic imbalance, cognitive overload, pillar drift.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -856,7 +856,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 39 KB (SKILL.md 7.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### scope-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 99 (A)
+### scope-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 95 (A)
 
 - **Ne yapar:** Scope creep check — current scope versus the original plan. Flags additions, quantifies bloat, recommends cuts. 'Any scope creep?' Finishing a game from its brief is /cut's.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -866,7 +866,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 7 KB (SKILL.md 6.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### security-audit@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### security-audit@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Security audit — save tampering, cheat vectors, network exploits, data exposure, input validation. Before public or multiplayer release.
 - **Teknoloji:** api-anahtari _(otomatik tespit)_
@@ -876,7 +876,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 22 KB (SKILL.md 21.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### settings  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### settings  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Old name of /project-settings. Prints one line, then runs /project-settings.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -886,7 +886,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### setup-engine  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### setup-engine  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Sets up and pins the engine version: web for a new project unless Godot, Unity or Unreal is named. Use to choose or upgrade it.
 - **Teknoloji:** node, typescript _(otomatik tespit)_
@@ -896,7 +896,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 102 KB (SKILL.md 8.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### skill-improve  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### skill-improve  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Improve a skill via a test-fix-retest loop — static checks, targeted fixes, keep or revert on score change.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -906,7 +906,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 7 KB (SKILL.md 7.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### skill-test  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 89 (A)
+### skill-test  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 85 (A)
 
 - **Ne yapar:** Validate skill files for structural compliance and behavioral correctness. Four modes: static linter, spec, category rubric, audit.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -916,7 +916,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 28 KB (SKILL.md 28.3 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### smoke-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 94 (A)
+### smoke-check  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 90 (A)
 
 - **Ne yapar:** Critical-path smoke gate before QA hand-off — runs the automated suite. A failed check means the build is not QA-ready.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -926,7 +926,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 42 KB (SKILL.md 5.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### soak-test  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### soak-test  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Soak test protocol for extended play — what to observe and log for slow leaks, fatigue, late-appearing edge cases.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -936,7 +936,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 13 KB (SKILL.md 12.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### sprint-plan  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### sprint-plan  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** New or updated sprint plan from the current milestone, completed work, and available capacity.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -946,7 +946,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 19 KB (SKILL.md 19.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### sprint-status  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 97 (A)
+### sprint-status  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 93 (A)
 
 - **Ne yapar:** Fast, concise sprint snapshot — burndown and emerging risks for situational awareness. 'How is the sprint going?
 - **Teknoloji:** - _(otomatik tespit)_
@@ -956,7 +956,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 12 KB (SKILL.md 11.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### start@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### start@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Guides a first-time user through onboarding and picks the right workflow. Use when the user is new, just cloned or installed the studio, has no idea or engine yet, asks where to begin, or wants to bring in an existing game. A request for a game itself ('make me a game where...') is /prototype's.
 - **Teknoloji:** canvas, git, html _(otomatik tespit)_
@@ -966,7 +966,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 19 KB (SKILL.md 19.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### story-done  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### story-done  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Closes a finished story: verifies each acceptance criterion, checks for design or ADR deviations and updates its status. Use when the user says a story is done, finished or ready to close.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -976,7 +976,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 39 KB (SKILL.md 22.0 KB, yük orta)
 - **İnceleme:** otomatik
 
-### story-readiness  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### story-readiness  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Checks whether a story is ready to implement: clear acceptance criteria, no open questions, valid ADR and dependencies. Use when the user asks if a story, or the sprint's stories, are ready to start or build.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -986,7 +986,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 23 KB (SKILL.md 15.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-audio  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-audio  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the audio team — audio-director, sound-designer, technical-artist, gameplay-programmer — direction through implementation.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -996,7 +996,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 17 KB (SKILL.md 17.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-combat  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-combat  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the combat team — game-designer, gameplay-programmer, ai-programmer, technical-artist, sound-designer, qa-tester — design through implement and validate.
 - **Teknoloji:** node, webgl _(otomatik tespit)_
@@ -1006,7 +1006,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 19 KB (SKILL.md 18.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-level  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-level  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the level team — level-designer, narrative-director, world-builder, art-director, systems-designer, qa-tester — for complete area creation.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1016,7 +1016,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 19 KB (SKILL.md 18.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-live-ops  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-live-ops  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the live-ops team — live-ops-designer, economy-designer, analytics-engineer, community-manager, writer — for a season or live event.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1026,7 +1026,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 17 KB (SKILL.md 16.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-narrative  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-narrative  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the narrative team — narrative-director, writer, world-builder, level-designer — for story, world lore, narrative-driven levels.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1036,7 +1036,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 18 KB (SKILL.md 17.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-polish  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-polish  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the polish team — performance-analyst, technical-artist, sound-designer, qa-tester — to optimize and harden a feature or area.
 - **Teknoloji:** webgl _(otomatik tespit)_
@@ -1046,7 +1046,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 18 KB (SKILL.md 17.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-qa  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 89 (A)
+### team-qa  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 85 (A)
 
 - **Ne yapar:** Orchestrate the QA team through a full testing cycle — qa-lead strategy and test plan, qa-tester case writing, execution, sign-off.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1056,7 +1056,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 26 KB (SKILL.md 25.5 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### team-release  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-release  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the release team — release-manager, qa-lead, devops-engineer, producer — to execute a release from candidate to deployment.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -1066,7 +1066,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 22 KB (SKILL.md 22.0 KB, yük orta)
 - **İnceleme:** otomatik
 
-### team-ui  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### team-ui  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Orchestrate the UI team through the UX pipeline — authoring, visual design, implementation, review, polish. Uses /ux-design, /ux-review, studio templates.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -1076,7 +1076,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 22 KB (SKILL.md 22.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### tech-debt@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### tech-debt@donchitos  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Track, categorize and prioritize technical debt across the codebase — scans for debt indicators, maintains a register.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1086,7 +1086,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 10 KB (SKILL.md 9.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### test-evidence-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### test-evidence-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Quality review of test files and evidence — goes beyond existence, evaluates assertion coverage. ADEQUATE/INCOMPLETE/MISSING/NOT ASSESSED per story.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1096,7 +1096,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 16 KB (SKILL.md 16.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### test-flakiness  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### test-flakiness  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Find flaky tests from CI logs — aggregates pass rates, spots intermittent failures, recommends quarantine. After multiple runs.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1106,7 +1106,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 10 KB (SKILL.md 10.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### test-helpers  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### test-helpers  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Generate engine-specific test helper libraries — assertion utilities, factory functions, mocks in the engine's test folder. Reduces boilerplate.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -1116,7 +1116,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 17 KB (SKILL.md 17.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### test-setup  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 99 (A)
+### test-setup  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 95 (A)
 
 - **Ne yapar:** Sets up the test framework and CI: tests/ directory, engine runner, GitHub Actions workflow. Use once, before the first sprint.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1126,7 +1126,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 30 KB (SKILL.md 3.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### ux-design  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### ux-design  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Section-by-section UX spec authoring for a screen, flow or HUD. Reads the player journey to provide context; also project-wide accessibility.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1136,7 +1136,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 48 KB (SKILL.md 9.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### ux-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 97 (A)
+### ux-review  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 93 (A)
 
 - **Ne yapar:** Validate a UX spec, HUD design or pattern library — accessibility, GDD alignment, readiness. APPROVED / NOT ASSESSED / NEEDS REVISION / MAJOR REVISION NEEDED.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1146,7 +1146,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 15 KB (SKILL.md 14.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### vertical-slice  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 92 (A)
+### vertical-slice  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 88 (A)
 
 - **Ne yapar:** Pre-production validation — end-to-end build to confirm the full loop is achievable before committing to Production. After GDDs, architecture, UX specs.
 - **Teknoloji:** html, python _(otomatik tespit)_
@@ -1178,7 +1178,7 @@ _Oyun geliştirme, PixiJS, 2D grafik_
 - **Boyut:** 3 KB (SKILL.md 3.0 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Web oyunu için en uygulanabilir ilke seti (3.0 KB); tarayıcı destek yüzdeleri (~%73 WebGPU) tarih bağımlı. Dikkat: SKILL.md `game-development/web-games/SKILL.md` ile birebir aynı (diff doğrulandı); game-development kurulursa zaten gelir, ayrıca kurmak gereksiz.
 
-### write-changelog  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 97 (A)
+### write-changelog  ·  Donchitos/Claude-Code-Game-Studios @ abc0de7  ·  puan 93 (A)
 
 - **Ne yapar:** Writes a changelog from git commits and sprint data. Use for an internal or player-facing one.
 - **Teknoloji:** git _(otomatik tespit)_

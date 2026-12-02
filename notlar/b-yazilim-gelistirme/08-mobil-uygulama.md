@@ -316,7 +316,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 40 KB (SKILL.md 4.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### developer-device-platform-basics  ·  google/skills @ 4bb21eb  ·  puan 98 (A)
+### developer-device-platform-basics  ·  google/skills @ 4bb21eb  ·  puan 94 (A)
 
 - **Ne yapar:** Provides guidance and instructions on managing remote devices on Developer Device Platform (DDP). Use when reserving remote Android devices, establishing connection tunnels, checking session status, or extending/cancelling leases. Don't use for iOS or local device/hardware inquiries.
 - **Teknoloji:** api-anahtari, python _(otomatik tespit)_
@@ -326,7 +326,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 29 KB (SKILL.md 10.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### developer-device-platform-device-run  ·  google/skills @ 4bb21eb  ·  puan 98 (A)
+### developer-device-platform-device-run  ·  google/skills @ 4bb21eb  ·  puan 94 (A)
 
 - **Ne yapar:** Runs automated, non-interactive jobs on remote Android devices with Developer Device Platform (DDP) Device Run using `gcloud beta device-run sessions`: native Android executables or shell scripts (for example CLI tools, custom runners, test harnesses or benchmarks) and Android instrumentation tests, on one or many devices, then waits for completion and collects per-device outputs and logs. Use whe
 - **Teknoloji:** - _(otomatik tespit)_
@@ -357,7 +357,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 298 KB (SKILL.md 27.6 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### eas-app-stores  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### eas-app-stores  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play. Supports Expo and other React Native projects, plus existing native apps. Use for eas.json setup, release pipelines, signing, app versions and build numbers, store submissions, and listing metadata. For Expo websites and API routes, use eas-hosting; for adding React Native screens to a native app, use expo
 - **Teknoloji:** api-anahtari, node, react _(otomatik tespit)_
@@ -367,7 +367,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 73 KB (SKILL.md 13.1 KB, yük orta)
 - **İnceleme:** otomatik
 
-### eas-hosting  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### eas-hosting  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Deploy Expo websites and Expo Router API routes to EAS Hosting - export the web bundle, deploy to production or PR preview URLs, manage environment secrets and custom domains, and work within the Cloudflare Workers runtime. Also covers authoring API routes (+api.ts handlers, HTTP methods, request handling, CORS). Use when deploying an Expo web app or API routes, setting up EAS Hosting, or configur
 - **Teknoloji:** api-anahtari, node, react, typescript _(otomatik tespit)_
@@ -377,7 +377,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 12 KB (SKILL.md 11.4 KB, yük orta)
 - **İnceleme:** otomatik
 
-### eas-observe  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### eas-observe  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInteractiveMarker, the useObserve hook, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, user-defined events via `Observe.logEvent`, error reporting via ObserveErrorBoundary and `Observe.repo
 - **Teknoloji:** node, react _(otomatik tespit)_
@@ -387,7 +387,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 77 KB (SKILL.md 5.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### eas-simulator  ·  expo/skills @ 88d9bd7  ·  puan 91 (A)
+### eas-simulator  ·  expo/skills @ 88d9bd7  ·  puan 87 (A)
 
 - **Ne yapar:** Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS dev
 - **Teknoloji:** api-anahtari, ffmpeg, git, node _(otomatik tespit)_
@@ -397,7 +397,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 94 KB (SKILL.md 33.8 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### eas-update  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### eas-update  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when setting up OTA updates, configuring branches/channels/runtime versions, publishing to preview/staging/production, testing updates, or debugging why an installed build still shows old code. Load for TestFlight, preview, or production updates that do not appear, including questions abou
 - **Teknoloji:** git, node _(otomatik tespit)_
@@ -407,7 +407,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 10 KB (SKILL.md 9.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### eas-update-insights  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### eas-update-insights  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel. Use when the user asks how an update is performing, whether a rollout is healthy, how many users are on the embedded build vs OTA, or wants to gate CI on update health.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -417,7 +417,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 18 KB (SKILL.md 12.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### eas-workflows  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### eas-workflows  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -467,7 +467,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 10 KB (SKILL.md 10.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-animation  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-animation  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets
 - **Teknoloji:** canvas, css, lottie, node, react _(otomatik tespit)_
@@ -477,7 +477,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 36 KB (SKILL.md 18.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-app-clip  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-app-clip  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.
 - **Teknoloji:** html, node, react, typescript _(otomatik tespit)_
@@ -487,7 +487,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 12 KB (SKILL.md 9.6 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-brownfield  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-brownfield  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Integrate Expo and React Native into an existing native iOS or Android app. Use for brownfield, embedding a React Native screen in SwiftUI/UIKit or Kotlin, or AAR/XCFramework packaging. Covers isolated and integrated approaches. For building or distributing a purely native app with EAS, use eas-app-stores.
 - **Teknoloji:** node, react _(otomatik tespit)_
@@ -497,7 +497,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 79 KB (SKILL.md 5.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-data-fetching  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-data-fetching  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Implement or debug data fetching in Expo apps. Use for fetch API calls, React Query, SWR, authenticated requests, caching, retries, offline support, loading and error states, or Expo Router data loaders (useLoaderData).
 - **Teknoloji:** api-anahtari, node, react, typescript _(otomatik tespit)_
@@ -507,7 +507,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 25 KB (SKILL.md 13.4 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-design-system  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-design-system  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Create or extend an Expo app's theme, design tokens, and reusable component conventions. Use for inconsistent styling, generic or AI-generated screens, component libraries, or audits of hardcoded colors, spacing, and fonts. Works with existing NativeWind, Tamagui, Restyle, and Unistyles systems. For platform styling and native controls, use expo-native-ui; for new app folder layouts, use expo-proj
 - **Teknoloji:** css, node, react, tailwind, typescript _(otomatik tespit)_
@@ -517,7 +517,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 36 KB (SKILL.md 18.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-dev-client  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-dev-client  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Build and distribute Expo development clients locally or via TestFlight for internal testing. For production TestFlight releases and store submission, use the eas-app-stores skill.
 - **Teknoloji:** node _(otomatik tespit)_
@@ -527,7 +527,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 6 KB (SKILL.md 5.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-dom  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-dom  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally. For the end-to-end migration of a whole web app, use the expo-web-to-native skill.
 - **Teknoloji:** canvas, css, html, node, react, typescript, webgl _(otomatik tespit)_
@@ -537,7 +537,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 11 KB (SKILL.md 10.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-examples  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-examples  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with `npx create-expo --example`.
 - **Teknoloji:** git, node, typescript _(otomatik tespit)_
@@ -547,7 +547,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 11 KB (SKILL.md 6.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-migrate-module  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-migrate-module  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while preserving its JavaScript and TypeScript contract. Use when converting or incrementally adopting @ExpoModule, @JS, @Event, @SharedObject, or @Record in an existing module. Do not use for creating a new module, general Expo SDK upgrades, or Android/Kotlin 
 - **Teknoloji:** node, typescript _(otomatik tespit)_
@@ -557,7 +557,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 66 KB (SKILL.md 12.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-module  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-module  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, lifecycle hooks, autolinking, and type system. Use when building or modifying native modules for Expo. Not for migrating an existing Swift module from the definition DSL to the Expo Modules API 2.0 macros; u
 - **Teknoloji:** node, react, typescript _(otomatik tespit)_
@@ -567,7 +567,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 33 KB (SKILL.md 6.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-native-ui  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-native-ui  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Build beautiful, native-feeling Expo screens. Covers Apple HIG styling, semantic colors, native controls, SF Symbols, media, visual effects, gradients, storage, and responsive layout. For routing and navigation, use the expo-router skill; for motion and animation, use the expo-animation skill.
 - **Teknoloji:** canvas, css, node, react, tailwind, three.js, typescript _(otomatik tespit)_
@@ -577,7 +577,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 54 KB (SKILL.md 12.4 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-overview  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-overview  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Entry point for Expo and EAS tasks. Load first when the request mentions Expo, EAS, Expo Go, or an expo-* package, or the project has an expo dependency. Identify the goal, apply shared SDK and setup rules, and select the relevant skill. Includes fully specified tasks; excludes React Native projects without Expo or EAS signals.
 - **Teknoloji:** node, react, tailwind, typescript _(otomatik tespit)_
@@ -587,7 +587,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 13 KB (SKILL.md 10.2 KB, yük orta)
 - **İnceleme:** otomatik
 
-### expo-project-structure  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-project-structure  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Folder structure for a new Expo app. Use when scaffolding or laying out a new Expo project with Expo Router, or deciding where a file should live in one. For new projects only — never restructure an existing app to match.
 - **Teknoloji:** node, typescript _(otomatik tespit)_
@@ -597,7 +597,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 7 KB (SKILL.md 6.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-router  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-router  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Navigation and routing for Expo Router. Covers file-based routes, groups and dynamic routes, folder organization, Link with previews and context menus, native Stack, page titles, modals and form sheets, NativeTabs, headers and toolbars, and header search bars.
 - **Teknoloji:** node, react, typescript _(otomatik tespit)_
@@ -607,7 +607,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 49 KB (SKILL.md 7.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-ui  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-ui  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. Default to @expo/ui for sheets (BottomSheet), pickers, sliders, toggles, menus, and grouped-form sections — do NOT reach for Reanimated, @gorhom/bottom-sheet, or RN built-in Picker/Switch; use @expo/ui instead. Fall back to RN built-ins only when @expo/ui is missing the component. NOTE: @expo/ui List ren
 - **Teknoloji:** node, react, typescript _(otomatik tespit)_
@@ -617,7 +617,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 31 KB (SKILL.md 6.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-upgrade  ·  expo/skills @ 88d9bd7  ·  puan 96 (A)
+### expo-upgrade  ·  expo/skills @ 88d9bd7  ·  puan 92 (A)
 
 - **Ne yapar:** Guidelines for upgrading Expo SDK versions and fixing dependency issues
 - **Teknoloji:** css, node, react _(otomatik tespit)_
@@ -627,7 +627,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 29 KB (SKILL.md 7.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### expo-web-to-native  ·  expo/skills @ 88d9bd7  ·  puan 94 (A)
+### expo-web-to-native  ·  expo/skills @ 88d9bd7  ·  puan 90 (A)
 
 - **Ne yapar:** Migrate an existing web React app to a native iOS/Android app with Expo. Use when the user wants to turn a website into a mobile app, port a Next.js/Vite/CRA React codebase to React Native, reuse web code on native incrementally, or asks how web idioms (the DOM, CSS, React Router, localStorage, window) map to native. This is the end-to-end migration guide; use the `expo-dom` skill for the DOM-comp
 - **Teknoloji:** css, next.js, node, react, tailwind, typescript _(otomatik tespit)_
@@ -971,7 +971,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 354 KB (SKILL.md 23.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### google-mobile-ads-android-migrate-to-next-gen  ·  google/skills @ 4bb21eb  ·  puan 95 (A)
+### google-mobile-ads-android-migrate-to-next-gen  ·  google/skills @ 4bb21eb  ·  puan 91 (A)
 
 - **Ne yapar:** Migrates Android applications from the old, legacy Google Mobile Ads (GMA) SDK (com.google.android.gms:play-services-ads) to the new GMA Next-Gen SDK (com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk). Provides comprehensive mapping tables for imports, classes, and method signatures to help determine migration steps. Use when migrating an existing Android codebase from the old, legacy GM
 - **Teknoloji:** - _(otomatik tespit)_
@@ -981,7 +981,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 39 KB (SKILL.md 38.7 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### google-mobile-ads-banner  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### google-mobile-ads-banner  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Provides instructions to implement, integrate, or configure Google Mobile Ads (GMA) banner ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up banner ads in a mobile application. Don't use for other ad formats like interstitial or rewarded ads.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -991,7 +991,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 10 KB (SKILL.md 1.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### google-mobile-ads-get-started  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### google-mobile-ads-get-started  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Provides instructions for integrating the Google Mobile Ads (GMA) SDK. Use this skill when the user wants to get started with, install, integrate, set up, or configure the SDK for AdMob or Ad Manager, GMA Next-Gen SDK or mobile ads framework in an Android, iOS, or Unity application.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1001,7 +1001,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 16 KB (SKILL.md 1.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### google-mobile-ads-interstitial  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### google-mobile-ads-interstitial  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK interstitial ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up interstitial ads. Don't use for "rewarded interstitial" ads.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1011,7 +1011,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 8 KB (SKILL.md 1.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### google-mobile-ads-rewarded  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### google-mobile-ads-rewarded  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK rewarded ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up rewarded ads. Don't use for "rewarded interstitial" ads.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1021,7 +1021,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 9 KB (SKILL.md 1.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### google-mobile-ads-validate  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### google-mobile-ads-validate  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Validates a project's Google Mobile Ads (GMA) SDK integration for iOS, Android, or Unity projects. Use when conducting a full pre-launch audit of an app that integrates GMA SDK or when validating any individual GMA SDK integration checks, such as when validating ad unit IDs and ad formats, SKAdNetwork IDs, mediation adapter SDK version compatibility, or ad preloading.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1041,7 +1041,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 5 KB (SKILL.md 4.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### ima-dai-sdk  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### ima-dai-sdk  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Integrates the Google Interactive Media Ads (IMA) Dynamic Ad Insertion (DAI) SDK into websites, web apps, mobile apps, or TV apps. Use when: - A video player needs to load and play HLS or DASH streams in web apps, Android apps, iOS apps, tvOS apps, Cast (CAF) receivers, or Roku channels. - The app needs to make use of a Google DAI livestream event asset key, or content source CMS ID, video ID for 
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1051,7 +1051,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 35 KB (SKILL.md 1.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### ima-sdk-client-side  ·  google/skills @ 4bb21eb  ·  puan 100 (A)
+### ima-sdk-client-side  ·  google/skills @ 4bb21eb  ·  puan 96 (A)
 
 - **Ne yapar:** Supports Interactive Media Ads (IMA) SDK. Use this skill for client-side ad insertion when you are requesting video ads for websites, apps, TVs or other platforms using VAST or VMAP. Do not use for Dynamic Ad Insertion (DAI), SSAI, or SGAI.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -1381,7 +1381,7 @@ _Android (Jetpack Compose, Play), Expo / React Native, iOS; mağaza yayını, mo
 - **Boyut:** 68 KB (SKILL.md 34.0 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### litert-google-tensor  ·  google/skills @ 4bb21eb  ·  puan 95 (A)
+### litert-google-tensor  ·  google/skills @ 4bb21eb  ·  puan 91 (A)
 
 - **Ne yapar:** Compiles LiteRT (.tflite) models ahead-of-time for Google Tensor TPUs (Tensor G5 on Pixel 10, Tensor G6 on Pixel 11) locally on Linux x86_64 or on Google Colab (--colab on macOS, Windows, or ARM hosts), benchmarks them on a USB-attached Pixel with LiteRT's benchmark_model (NPU latency, peak memory, TPU tile time, TPU energy, optional CPU baseline), and packages compiled models for an Android Gradl
 - **Teknoloji:** next.js, python _(otomatik tespit)_

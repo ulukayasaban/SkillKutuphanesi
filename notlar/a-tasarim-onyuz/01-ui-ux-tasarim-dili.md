@@ -4,7 +4,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 
 > `araclar/katalog-uret.py` üretir; elle düzenleme. İnceleme bilgileri `registry.json`'a yazılır (bkz. `rehber/07-kategori-inceleme.md`). İncelenen: **6/41**
 
-### accessibility-review  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### accessibility-review  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Run a WCAG 2.1 AA accessibility audit on a design or page. Trigger with "audit accessibility", "check a11y", "is this accessible?", or when reviewing a design for color contrast, keyboard navigation, touch target size, or screen reader behavior before handoff.
 - **Teknoloji:** css _(otomatik tespit)_
@@ -24,7 +24,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 13 KB (SKILL.md 13.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### design-critique  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### design-critique  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Get structured design feedback on usability, hierarchy, and consistency. Trigger with "review this design", "critique this mockup", "what do you think of this screen?", or when sharing a Figma link or screenshot for feedback at any stage from exploration to final polish.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -34,7 +34,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 4 KB (SKILL.md 3.8 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### design-dna  ·  zanwei/design-dna @ 593e39b  ·  puan 79 (B)
+### design-dna  ·  zanwei/design-dna @ 593e39b  ·  puan 75 (B)
 
 - **Ne yapar:** Tasarım DNA'sını üç boyutta çıkarır, tanımlar ve uygular: tasarım sistemi (token), tasarım stili (nitel his) ve görsel efektler (Canvas, WebGL, 3D, parçacık, shader, scroll efektleri). Referans görsel/URL'leri yapılandırılmış JSON profile çevirir ve bu profilden yeni tasarım üretir; renk ölçümü için betik içerir.
 - **Ne zaman:** Referans sitelerin/ekran görüntülerinin stilini analiz edip yeniden kullanılabilir profile çevirmek; stil aktarımı. · **Ne zaman değil:** Referans yoksa sıfırdan yön belirleme (design-taste-frontend); tek bir DESIGN.md yazımı (design-spec).
@@ -45,7 +45,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 101 KB (SKILL.md 8.2 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: TUT. Üç boyutlu şema ve fazlar net; efekt boyutu diğer skillerde yok. Çok dilli README'ler boyutu şişiriyor (709 KB).
 
-### design-handoff  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### design-handoff  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Generate developer handoff specs from a design. Use when a design is ready for engineering and needs a spec sheet covering layout, design tokens, component props, interaction states, responsive breakpoints, edge cases, and animation details.
 - **Teknoloji:** react, tailwind _(otomatik tespit)_
@@ -55,7 +55,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 4 KB (SKILL.md 3.9 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### design-system@anthropics  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### design-system@anthropics  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Audit, document, or extend your design system. Use when checking for naming inconsistencies or hardcoded values across components, writing documentation for a component's variants, states, and accessibility notes, or designing a new pattern that fits the existing system.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -66,7 +66,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **İnceleme:** otomatik
 - **Not:** Aynı ad, farklı iş: tasarım sistemi denetimi/dokümantasyonu. Token mimarisi için tercih nextlevelbuilder design-system.
 
-### design-taste-frontend  ·  Leonxlnx/taste-skill @ f6b7657  ·  puan 100 (A)
+### design-taste-frontend  ·  Leonxlnx/taste-skill @ f6b7657  ·  puan 99 (A)
 
 - **Ne yapar:** tasteskill v2: 247 seçkin galeri sitesinden damıtılmış 'anti-slop' sanat yönetimi. Betik araştırılmış 20 yönden üçünü dağıtır, seçilen yöne göre tip sistemi, palet, hero ve bölüm kompozisyonlarını verir; katı ev kuralları, gerçek tarayıcı denetçisi (inspect.mjs) ve ekran görüntüsü üzerinden bak-düzelt döngüsü uygular. Uygulama ekranları (dashboard, ayarlar, gelen kutusu) için ayrı kurallar içerir.
 - **Ne zaman:** Landing page, pazarlama sitesi, portfolyo, ürün sayfası veya uygulama ekranı tasarlanır/yeniden tasarlanırken; sayfa 'şablon / AI yapımı' görünüyorsa. · **Ne zaman değil:** Mobil uygulama (mobile-design); var olan tasarım sistemine sıkı bağlı küçük bileşen işleri; Node 22 ve Chrome/Chromium yoksa betikler çalışmaz (yalnız lint.mjs).
@@ -107,7 +107,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 21 KB (SKILL.md 4.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### frontend-design@anthropics  ·  anthropics/skills @ e4bb5d9  ·  puan 89 (A)
+### frontend-design@anthropics  ·  anthropics/skills @ e4bb5d9  ·  puan 85 (A)
 
 - **Ne yapar:** frontend-design'ın anthropics/skills kopyası: içerik claude-code eklentisindekiyle birebir aynı, ayrıca LICENSE.txt içerir.
 - **Ne zaman:** Lisans metninin skill içinde bulunması gerektiğinde tercih sürümü yerine. · **Ne zaman değil:** Normalde (tercih sürümü aynı içeriği taşır).
@@ -129,7 +129,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 9 KB (SKILL.md 9.2 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT. Kısa (9 KB) ve bağlam dostu. anthropics/skills kopyasıyla SKILL.md birebir aynı; bu kopyada SKILL.md'nin andığı LICENSE.txt yok (lisans metni alternatif kopyada). Rol adları id ile eşleştiği için tercih bu kopyada bırakıldı.
 
-### frontend-design@anthropics-3  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### frontend-design@anthropics-3  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
 - **Teknoloji:** css _(otomatik tespit)_
@@ -170,7 +170,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 161 KB (SKILL.md 86.4 KB, yük buyuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Kapsamlı ama 86 KB SKILL.md ile bağlam yükü çok yüksek; taste-skill v1 türevi, kaynağı v2'ye geçti. Kendi yoluna sabit referans içeriyor (yol bağımlılığı).
 
-### hallmark  ·  Nutlope/hallmark @ 04977e1  ·  puan 98 (A)
+### hallmark  ·  Nutlope/hallmark @ 04977e1  ·  puan 94 (A)
 
 - **Ne yapar:** Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`.
 - **Teknoloji:** api-anahtari, css, html, node, tailwind _(otomatik tespit)_
@@ -231,7 +231,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 2213 KB (SKILL.md 12.4 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 5/5 — 2026-11 (v4.8.0, motor 0.1.18): başlatıcı sertleştirildi; indirilen motor ikilisi skill içindeki engine-checksums.txt ile doğrulanıyor, doğrulanamazsa çalıştırılmıyor. Hook belgeleri Cursor'u postToolUse'a taşıdı, Hermes Agent desteği; canlı tarayıcı modu genişledi. Hook motoru sandbox dışında çalışır. Kalite 5 korunur. · Önceki not: 2026-10 güncellemesi: SKILL.md değişmedi; referanslara Arapça alfabesi yerelleştirme kuralları (ZWNJ, Yeh/Kaf varyantları, yerel rakamlar, Hicri/Celali takvim) eklendi. Kalite 5 korunur; Claude ve Codex için ayrı uyarlanmış sürümleri var. · 2026-10-22 (yeniden kurulum): Windows PowerShell çağrısı düzeltildi (`& "…/impeccable.cmd"`); davranış ve kalite değişmedi.
 
-### impeccable@pbakaus  ·  pbakaus/impeccable @ b49177d  ·  puan 100 (A)
+### impeccable@pbakaus  ·  pbakaus/impeccable @ b49177d  ·  puan 99 (A)
 
 - **Ne yapar:** Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge
 - **Teknoloji:** css, node _(otomatik tespit)_
@@ -313,7 +313,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 12 KB (SKILL.md 5.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### research-synthesis  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### research-synthesis  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Synthesize user research into themes, insights, and recommendations. Use when you have interview transcripts, survey results, usability test notes, support tickets, or NPS responses that need to be distilled into patterns, user segments, and prioritized next steps.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -355,7 +355,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 2 KB (SKILL.md 1.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### user-research  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### user-research  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 98 (A)
 
 - **Ne yapar:** Plan, conduct, and synthesize user research. Trigger with "user research plan", "interview guide", "usability test", "survey design", "research questions", or when the user needs help with any aspect of understanding their users through research.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -365,7 +365,7 @@ _Görsel dil, layout, tipografi, renk, 'AI görünümünden kaçış', tasarım 
 - **Boyut:** 2 KB (SKILL.md 1.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### ux-copy  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### ux-copy  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Write or review UX copy — microcopy, error messages, empty states, CTAs. Trigger with "write copy for", "what should this button say?", "review this error message", or when naming a CTA, wording a confirmation dialog, filling an empty state, or writing onboarding text.
 - **Teknoloji:** - _(otomatik tespit)_

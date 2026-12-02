@@ -4,7 +4,7 @@ _Poster/canvas tasarımı, generative art, slayt, GIF_
 
 > `araclar/katalog-uret.py` üretir; elle düzenleme. İnceleme bilgileri `registry.json`'a yazılır (bkz. `rehber/07-kategori-inceleme.md`). İncelenen: **8/23**
 
-### algorithmic-art  ·  anthropics/skills @ e4bb5d9  ·  puan 81 (A)
+### algorithmic-art  ·  anthropics/skills @ e4bb5d9  ·  puan 77 (B)
 
 - **Ne yapar:** Önce bir 'algoritmik felsefe' (manifesto .md) yazdırıp ardından bunu seed'li rastgelelik ve parametre paneliyle p5.js üretken sanatına (akış alanları, parçacık sistemleri) çevirir. Çıktı .md + etkileşimli HTML görüntüleyici + .js algoritmadır; şablon olarak viewer.html ve generator_template.js verilir.
 - **Ne zaman:** Kodla üretken sanat, akış alanı/parçacık görselleri, seed ile tekrarlanabilir etkileşimli sanat parçası istendiğinde. · **Ne zaman değil:** Ürün arayüzü, veri görselleştirme (d3-viz) veya 3D sahne (threejs-*) için değil; statik poster için canvas-design daha uygun. Mevcut bir sanatçının işini taklit etmek için kullanılmaz.
@@ -15,7 +15,7 @@ _Poster/canvas tasarımı, generative art, slayt, GIF_
 - **Boyut:** 58 KB (SKILL.md 19.3 KB, yük orta)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: TUT. Niş ama iyi kurgulanmış; felsefe -> kod iki adımı ve seed'li parametre paneli tutarlı çıktı verir. Dikkat: viewer.html p5.js (cdnjs) ve Google Fonts'u CDN'den çeker, çevrimdışı çalışmaz; lisans alanı 'LICENSE.txt' (Anthropic) ve açık kaynak değil; sanat odaklı olduğundan çoğu ürün projesinde gerekmez.
 
-### canvas-design  ·  anthropics/skills @ e4bb5d9  ·  puan 89 (A)
+### canvas-design  ·  anthropics/skills @ e4bb5d9  ·  puan 85 (A)
 
 - **Ne yapar:** Bir 'tasarım felsefesi' (hareket adı + 4-6 paragraf manifesto) yazdırıp ardından bunu %90 görsel / %10 metin olan özgün PNG veya PDF posterine, sanat parçasına dönüştürür. Yaklaşık 5 MB'lık OFL lisanslı font klasörü (canvas-fonts) ile gelir ve iki geçişli iyileştirme ister.
 - **Ne zaman:** Poster, kapak görseli, statik sanat/tasarım parçası, marka kampanya görseli üretirken (PNG/PDF). · **Ne zaman değil:** Etkileşimli/web arayüzü (frontend-design, design-taste-frontend); çok sayfalı sunum (slides, pptx); veri grafiği (d3-viz).
@@ -148,7 +148,7 @@ _Poster/canvas tasarımı, generative art, slayt, GIF_
 - **Boyut:** 14 KB (SKILL.md 4.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### playground  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### playground  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 99 (A)
 
 - **Ne yapar:** Creates interactive HTML playgrounds — self-contained single-file explorers that let users configure something visually through controls, see a live preview, and copy out a prompt. Use when the user asks to make a playground, explorer, or interactive tool for a topic.
 - **Teknoloji:** css, git, html _(otomatik tespit)_
@@ -188,7 +188,7 @@ _Poster/canvas tasarımı, generative art, slayt, GIF_
 - **Boyut:** 57 KB (SKILL.md 13.8 KB, yük orta)
 - **İnceleme:** otomatik
 
-### slack-gif-creator  ·  anthropics/skills @ e4bb5d9  ·  puan 82 (A)
+### slack-gif-creator  ·  anthropics/skills @ e4bb5d9  ·  puan 78 (B)
 
 - **Ne yapar:** Slack için animasyonlu GIF üretimi: PIL ile kare çizimi, GIFBuilder, easing fonksiyonları, kare birleştirici ve Slack boyut/FPS/renk sınırlarını denetleyen doğrulayıcı. Emoji (128x128) ve mesaj (480x480) GIF'leri için kısa, sade bir araç seti.
 - **Ne zaman:** Slack emoji veya mesaj GIF'i, kısa döngülü basit animasyon isteklerinde. · **Ne zaman değil:** Video/hareketli grafik (hyperframes, motion-graphics); karmaşık sahneler ve gerçek görsel efektler.
@@ -231,7 +231,7 @@ _Poster/canvas tasarımı, generative art, slayt, GIF_
 - **Boyut:** 20 KB (SKILL.md 2.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### web-artifacts-builder  ·  anthropics/skills @ e4bb5d9  ·  puan 90 (A)
+### web-artifacts-builder  ·  anthropics/skills @ e4bb5d9  ·  puan 86 (A)
 
 - **Ne yapar:** React + TypeScript + Vite + Tailwind + shadcn/ui ile çok bileşenli claude.ai HTML artifact'ı kurar ve Parcel/html-inline ile tek dosyalık bundle.html üretir; 'AI slop'tan kaçınma (mor gradient, Inter, aşırı yuvarlak köşe) uyarısı içerir. 40+ shadcn bileşeni hazır tarball olarak gelir.
 - **Ne zaman:** Paylaşılabilir tek HTML dosyası olarak teslim edilecek React tabanlı araç/dashboard/prototip. · **Ne zaman değil:** Üretim uygulaması (Next.js proje kurulumu); basit tek sayfa HTML. Artifact aracının doğrudan HTML yayınladığı durumlarda gerekmez.

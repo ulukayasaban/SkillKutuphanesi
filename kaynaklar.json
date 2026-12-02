@@ -942,7 +942,8 @@
         "^\\.agents/skills/"
       ],
       "haric": [
-        "^\\.agents/skills/rea-"
+        "^\\.agents/skills/rea-",
+        "^\\.cursor-plugin/"
       ],
       "bagimlilik": "REA aracı (repo) kurulu olmalı.",
       "not": "Kullanıcının 2026-10-24 sonrası yıldızları; 'yapımıza uygun ekle' onayıyla 2026-10-31'de eklendi. 'Yapay Zeka araçları' listesinde. reverse-engineer-anything kullanıcıya yönelik; rea-* skilleri repo katkı süreci (hariç).",
@@ -2355,6 +2356,9 @@
       "dahil": [
         "^skills/"
       ],
+      "haric": [
+        "^disabled-skills/"
+      ],
       "tur_gerekce": "29 aktif bağımsız SKILL.md (skills/; 5 disabled-skills/ hariç tutuldu)",
       "eklendi": "2026-11-24",
       "onay": {
@@ -2370,6 +2374,9 @@
       "bolum": "arsiv",
       "dahil": [
         "^skills/"
+      ],
+      "haric": [
+        "^\\.claude/skills/baguette-implement-feature/"
       ],
       "tur_gerekce": "Asıl işi yazılım (iOS simülatör CLI) olan kaynak, kullanıcıları için 2 skil içeriyor (.claude/skills/baguette-implement-feature repo-ici olduğu için hariç)",
       "eklendi": "2026-11-24",
@@ -2447,6 +2454,9 @@
       "bolum": "arsiv",
       "dahil": [
         "^skill/"
+      ],
+      "haric": [
+        "^apps/landing/"
       ],
       "tur_gerekce": "React/Expo/Flutter i18n SDK ürün skili (skill/, MIT)",
       "eklendi": "2026-11-24",

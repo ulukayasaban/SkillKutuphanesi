@@ -25,7 +25,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 63 KB (SKILL.md 3.4 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: TUT (yığın/şablon rehberi olarak). Şablonlar güncel (2026-05 sürümleri) ve seçici okuma kuralı bağlamı korur. Ancak agent koordinasyon bölümü ag-kit'in kendi agent'larına ve /create iş akışına bağlı; kütüphanede bu agent'lar yok. templates/ alt klasörü ayrı 'templates' skill'iyle birebir aynı.
 
-### architecture@anthropics  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### architecture@anthropics  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Create or evaluate an architecture decision record (ADR). Use when choosing between technologies (e.g., Kafka vs SQS), documenting a design decision with trade-offs and consequences, reviewing a system design proposal, or designing a new component from requirements and constraints.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -36,7 +36,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **İnceleme:** otomatik
 - **Not:** ADR (mimari karar kaydı) yazma/değerlendirme; vudovn architecture ile tamamlayıcı.
 
-### ask-matt  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### ask-matt  ·  mattpocock/skills @ abeeaf9  ·  puan 99 (A)
 
 - **Ne yapar:** Ask which skill or flow fits your situation. A router over the skills in this repo.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -78,7 +78,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 17 KB (SKILL.md 5.2 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Soru biçimi (öncelik + seçenek tablosu + varsayılan) yararlı ama 'her zaman 3 soru' kuralı küçük işlerde sürtünme yaratıyor; ag-kit'e özgü /remember ve .agents/memory varsayımları var.
 
-### code-review  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### code-review  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Review code changes for security, performance, and correctness. Trigger with a PR URL or diff, "review this before I merge", "is this code safe?", or when checking a change for N+1 queries, injection risks, missing edge cases, or error handling gaps.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -98,7 +98,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 12 KB (SKILL.md 6.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### constraint-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### constraint-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Projenin kalite çıtasını CONSTRAINTS.md'de yazılı sözleşmeye çevirir: hangi boyutların önemli olduğunu sorar, sayı yoksa makul varsayılan eşikler önerir, gereken araçları kurdurur ve diff'te çıtanın sessizce düşürülmesini (yeni @ts-ignore/eslint-disable, atlanan/silinen test, kaldırılan assertion, eşik düşürme) yakalar. Semgrep/axe çıktısını eşiğe göre zorlayan yerel bir betik (quality-gate.mjs) ve 'her komut gerçekten başarısız oluyor mu' doğrulaması içerir.
 - **Ne zaman:** Yazılı kalite çıtası yoksa; agent testleri atlayıp/susturup yeşile ulaşmaya çalışıyorsa; erişilebilirlik, performans veya kapsama eşiği tanımlanacaksa. · **Ne zaman değil:** Kısa ömürlü prototip/spike; zaten CI'da zorlanan, belgelenmiş standartları olan ekip.
@@ -109,7 +109,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 34 KB (SKILL.md 21.7 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: TUT. Agent'ların çıtayı düşürme davranışına özel tek skill; varsayılan eşik tablosu ve floor-guard referansı pratik. 2026-11: semgrep/axe'in bulguda 0 ile çıkması sorunu quality-gate.mjs ile çözüldü; kasıtlı ihlalle doğrulama adımı eklendi. SKILL.md ~21,7 KB.
 
-### debug  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### debug  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Structured debugging session — reproduce, isolate, diagnose, and fix. Trigger with an error message or stack trace, "this works in staging but not prod", "something broke after the deploy", or when behavior diverges from expected and the cause isn't obvious.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -119,7 +119,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 4 KB (SKILL.md 4.0 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### deploy-checklist  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### deploy-checklist  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Pre-deployment verification checklist. Use when about to ship a release, deploying a change with database migrations or feature flags, verifying CI status and approvals before going to production, or documenting rollback triggers ahead of time.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -129,7 +129,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 2 KB (SKILL.md 2.3 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### diagnosing-bugs  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### diagnosing-bugs  ·  mattpocock/skills @ abeeaf9  ·  puan 99 (A)
 
 - **Ne yapar:** Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
 - **Teknoloji:** git, playwright _(otomatik tespit)_
@@ -139,7 +139,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 10 KB (SKILL.md 8.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### documentation  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### documentation  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 98 (A)
 
 - **Ne yapar:** Write and maintain technical documentation. Trigger with "write docs for", "document this", "create a README", "write a runbook", "onboarding guide", or when the user needs help with any form of technical writing — API docs, architecture docs, or operational runbooks.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -159,7 +159,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 8 KB (SKILL.md 3.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### doubt-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### doubt-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Önemsiz olmayan her kararı (iddia → en küçük incelenebilir birim → taze bağlamlı karşıt inceleme → uzlaştırma → dur) döngüsünden geçirir; gerekirse Codex veya Gemini CLI ile çapraz model incelemesi yaptırır. Ana oturum orkestratörü için tasarlanmıştır.
 - **Ne zaman:** Yüksek riskli işler (üretim kimlik doğrulama, güvenlik, geri alınamaz migrasyon), tanıdık olmayan kod, planın gizli hata modlarının sınanması. · **Ne zaman değil:** Alt-agent/persona içinde (iç içe agent çağıramaz); hızın önemli olduğu düşük riskli işler.
@@ -170,7 +170,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 16 KB (SKILL.md 16.4 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT, opsiyonel. Sınırlı döngü ve 'iç içe çalışamaz' uyarısı iyi düşünülmüş. Maliyetli (her kararda ek agent); yalnız planlayıcı/orkestratör rolüne uygun, persona skill listesine konmamalı. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### egm-bootstrap  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-bootstrap  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** Bootstrap directory README.md files across a repository subtree.
 - **Teknoloji:** css, git, node, python, typescript _(otomatik tespit)_
@@ -180,7 +180,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 32 KB (SKILL.md 23.6 KB, yük orta) · **Kırık bağlantı:** 2
 - **İnceleme:** otomatik
 
-### egm-brainstorm  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-brainstorm  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detailed design with egm-draft.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -190,7 +190,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 25 KB (SKILL.md 14.9 KB, yük orta) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### egm-draft  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-draft  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solution.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -200,7 +200,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 32 KB (SKILL.md 17.2 KB, yük orta) · **Kırık bağlantı:** 2
 - **İnceleme:** otomatik
 
-### egm-drift-report  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 95 (A)
+### egm-drift-report  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 91 (A)
 
 - **Ne yapar:** Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -210,7 +210,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 5 KB (SKILL.md 3.1 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### egm-lite  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-lite  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolves a subagent review response. Don't use for large multi-component features requiring a formal design doc (use egm-brainstorm).
 - **Teknoloji:** git _(otomatik tespit)_
@@ -220,7 +220,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 63 KB (SKILL.md 23.3 KB, yük orta) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### egm-resolve  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-resolve  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -230,7 +230,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 12 KB (SKILL.md 8.3 KB, yük orta) · **Kırık bağlantı:** 2
 - **İnceleme:** otomatik
 
-### egm-review  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-review  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Readiness.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -240,7 +240,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 37 KB (SKILL.md 23.7 KB, yük orta) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### egm-review-loop  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 93 (A)
+### egm-review-loop  ·  google/elephant-goldfish-model @ 7d1b721  ·  puan 89 (A)
 
 - **Ne yapar:** Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing design docs, READMEs, feature specifications, implementation plans, or verifying document completeness and tone.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -250,7 +250,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 17 KB (SKILL.md 10.1 KB, yük orta) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### executing-plans  ·  obra/superpowers @ 22f0b46  ·  puan 97 (A)
+### executing-plans  ·  obra/superpowers @ 22f0b46  ·  puan 93 (A)
 
 - **Ne yapar:** Yazılmış bir planı alt-agent kullanmadan, aynı oturumda görev görev uygular: her görev için brief ve kayıt defteri (ledger) tutar, TDD ile ilerler, plan sorunlarında 'karar' kaydı düşerek durmadan devam eder, sonunda tek bir taze bağlamlı inceleme yaptırıp finishing-a-development-branch'e geçer. task-start/task-done betikleri içerir.
 - **Ne zaman:** writing-plans planı hazır ve kullanıcı satır içi yürütmeyi seçtiyse; alt-agent aracı olmayan ortamlarda (ör. bazı Codex kurulumları). · **Ne zaman değil:** Her görevde ayrı inceleme kapısı isteniyorsa veya plan çok uzunsa (subagent-driven-development); planı olmayan işler.
@@ -261,7 +261,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 21 KB (SKILL.md 17.9 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — 2026-10 güncellemesi: uzun örnek iş akışı çıkarıldı, kurallar aynı; SKILL.md kısaldı. Alt-agent kullanmadan aynı oturumda plan yürütme için hâlâ geçerli.
 
-### git-guardrails-claude-code  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### git-guardrails-claude-code  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.
 - **Teknoloji:** git _(otomatik tespit)_
@@ -271,7 +271,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 3 KB (SKILL.md 2.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### grill-me  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### grill-me  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** A relentless interview to sharpen a plan or design.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -281,7 +281,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 0 KB (SKILL.md 0.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### grill-with-docs  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### grill-with-docs  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -301,7 +301,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 2 KB (SKILL.md 2.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### handoff  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### handoff  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Compact the current conversation into a handoff document for another agent to pick up.
 - **Teknoloji:** api-anahtari _(otomatik tespit)_
@@ -311,7 +311,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 1 KB (SKILL.md 0.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### idea-refine  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 95 (A)
+### idea-refine  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 91 (A)
 
 - **Ne yapar:** Ham fikirleri ıraksak (genişlet) ve yakınsak (değerlendir, daralt) düşünme aşamalarıyla keskin bir konsepte çevirir; sonuçta problem tanımı, önerilen yön, doğrulanacak varsayımlar, MVP kapsamı ve 'yapmayacaklarımız' içeren bir belge (docs/ideas/) üretir.
 - **Ne zaman:** Ürün/özellik fikri henüz bulanıkken, seçenekleri açıp sonra birine indirmek ya da bir planın varsayımlarını sınamak istendiğinde. · **Ne zaman değil:** Ne yapılacağı belli, yalnız gereksinim ayrıntısı eksikse (brainstorming / interview-me); kod düzeyi planlama (writing-plans).
@@ -322,7 +322,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 40 KB (SKILL.md 9.2 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT, alternatif. Çerçeveler (frameworks.md) ve örnekler iyi; ürün/konsept aşamasında brainstorming'den daha yapılandırılmış. Betik yalnız docs/ideas klasörü açıyor. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### implement  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### implement  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Implement a piece of work based on a spec or set of tickets.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -332,7 +332,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 1 KB (SKILL.md 0.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### implement-spec  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### implement-spec  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Implement the result of /to-spec and /to-tickets in code.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -342,7 +342,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 3 KB (SKILL.md 2.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### improve-codebase-architecture  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### improve-codebase-architecture  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
 - **Teknoloji:** css, git, html, tailwind _(otomatik tespit)_
@@ -352,7 +352,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 13 KB (SKILL.md 5.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### incident-response  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### incident-response  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Run an incident response workflow — triage, communicate, and write postmortem. Trigger with "we have an incident", "production is down", an alert that needs severity assessment, a status update mid-incident, or when writing a blameless postmortem after resolution.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -362,7 +362,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 6 KB (SKILL.md 5.5 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### incremental-implementation  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### incremental-implementation  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Değişiklikleri ince, doğrulanabilir dilimlerle teslim ettirir: dikey/sözleşme-önce/risk-önce dilimleme, 'önce sadelik' ve kapsam disiplini, her adımda derlenebilir kalma, yarım özellikleri feature flag arkasına alma, güvenli varsayılanlar ve geri alınabilirlik kuralları.
 - **Ne zaman:** Birden çok dosyaya dokunan her özellik/değişiklikte; plandan sıradaki görevi alırken; büyük kod bloğu yazma eğilimi olduğunda. · **Ne zaman değil:** Tek satırlık düzeltmeler; planın kendisini yazmak (writing-plans).
@@ -373,7 +373,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 9 KB (SKILL.md 9.4 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT, tamamlayıcı. Kısa (9 KB), yığından bağımsız; 'Rule 0.5 kapsam disiplini' agent'ların taşmasını iyi engelliyor. ../../references/definition-of-done.md arşivde yok (yalnız 'ayrıca bkz').
 
-### interview-me  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### interview-me  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Kullanıcının gerçekte ne istediğini (yapması gerektiğini düşündüğü şeyi değil) bulmak için tek soruluk turlarla ~%95 güvene kadar görüşme yapar; her soruya bir tahmin ekler, niyeti kullanıcının kendi sözleriyle özetleyip açık onay ister ve durur.
 - **Ne zaman:** İstek 'kimin için / neden şimdi' bilgisi olmadan geldiğinde; kullanıcı 'beni sorgula', 'emin miyiz?' dediğinde; plan veya spec yazılmadan önce kısa niyet doğrulaması. · **Ne zaman değil:** Etkileşimsiz bağlamlar (CI, /loop); gereksinim zaten netse; tam tasarım belgesi gerekiyorsa (brainstorming).
@@ -394,7 +394,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 2 KB (SKILL.md 2.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### math-olympiad  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### math-olympiad  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Solve competition math problems (IMO, Putnam, USAMO, AIME) with adversarial verification that catches the errors self-verification misses. Activates when asked to 'solve this IMO problem', 'prove this olympiad inequality', 'verify this competition proof', 'find a counterexample', 'is this proof correct', or for any problem with 'IMO', 'Putnam', 'USAMO', 'olympiad', or 'competition math' in it. Use
 - **Teknoloji:** python _(otomatik tespit)_
@@ -425,7 +425,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 4 KB (SKILL.md 4.1 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Kısalık ilkesi iyi ama içerik writing-plans'ın sadeleştirilmiş türevi; plan dosyasını proje köküne yazma kuralı ve var olmayan ag-kit betiklerine atıf zayıflık.
 
-### planning-and-task-breakdown  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### planning-and-task-breakdown  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Spec'i bağımlılık grafiği çıkarıp dikey dilimlere bölerek sıralı, boyutlandırılmış görevlere çevirir; her görev için kabul ölçütü ve doğrulama, fazlar arası kontrol noktaları, riskler ve paralelleştirme fırsatları içeren plan şablonu verir.
 - **Ne zaman:** Spec hazır, iş büyük ve dilimlenmesi gerekiyorsa; tahmin/kapsam çıkarma veya paralel iş fırsatı aranırken; superpowers zinciri kullanılmayan projelerde. · **Ne zaman değil:** writing-plans kurulu bir rolde ikinci plan skilli olarak (aynı iş); tek adımlık işler.
@@ -436,7 +436,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 10 KB (SKILL.md 10.4 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: ALTERNATİF. İyi yapılandırılmış ve kısa; dikey dilim ve kontrol noktası anlatımı güçlü. writing-plans'tan daha az ayrıntılı (arayüz sözleşmesi, TDD adımları yok), bu yüzden alternatif. ../../references/ bağlantıları arşivde yok (yalnız 'ayrıca bkz').
 
-### pr@mattpocock  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### pr@mattpocock  ·  mattpocock/skills @ abeeaf9  ·  puan 99 (A)
 
 - **Ne yapar:** Write a pull request body from Matt Pocock's template: summary with a diagram or diff sketch, before/after evidence (screenshots, test runs), merge danger (one-way vs two-way door) and rollout notes. Use when opening a PR or asked to write a PR description.
 - **Teknoloji:** typescript _(otomatik tespit)_
@@ -576,7 +576,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 1 KB (SKILL.md 0.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### retro  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### retro  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Conduct a retrospective on a coding session.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -616,7 +616,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 2 KB (SKILL.md 2.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### siege  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 93 (A)
+### siege  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 89 (A)
 
 - **Ne yapar:** Work on one hard mathematics problem in rounds: each round a judge writes a few self-contained questions, independent workers answer them, and the judge keeps a ledger of what is proved, refuted and open, until the judge concludes or the rounds run out, and then a proof.md says plainly what is and is not proved. A run takes hours and dozens of worker runs. Usage: /math-proof:siege [NAME=value sett
 - **Teknoloji:** python _(otomatik tespit)_
@@ -626,7 +626,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 104 KB (SKILL.md 73.7 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### solo  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### solo  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Work on one hard mathematics problem in this session yourself, with no sub-agents: reason in stages, record each settled step in a notes file so that nothing written is lost if a response is cut off, and end with a self-contained proof.md. Usage: /math-proof:solo <the problem, stated in full, or the path of a file holding it>.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -636,7 +636,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 6 KB (SKILL.md 6.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### source-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### source-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Her uygulama kararını resmî dokümantasyona dayandırır: yığını ve sürümleri tespit eder, resmî belgeyi çeker (çekilen içeriği talimat değil veri sayar), belgelenmiş kalıpla uygular ve kaynakları kodda/yanıtta alıntılar.
 - **Ne zaman:** Framework/kütüphane sürümüne duyarlı işler; güncelliğini yitirmiş kalıp riski olan hızlı değişen API'ler (Next.js, React 19, Tailwind v4…). · **Ne zaman değil:** İnternet erişimi yoksa; saf algoritma/iş mantığı değişiklikleri.
@@ -647,7 +647,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 10 KB (SKILL.md 9.9 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT. Kısa ve yığından bağımsız; 'çekilen içeriği veri say' güvenlik notu değerli. Model bilgisinin eskidiği framework işlerinde frontend rolüne iyi bir tamamlayıcı. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### spec-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### spec-driven-development  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** Kodlamadan önce spec yazdırır: kapsam kontrolü (gerekirse yetenek haritasına bölme), amaç/yığın/komutlar/yapı/test stratejisi/sınırlar/başarı ölçütü içeren spec, ardından plan, görevler ve uygulama aşamalarını kapılı bir akışla yürütür; spec'i canlı tutma kurallarını verir.
 - **Ne zaman:** Yeni proje/özellik başlarken spec veya PRD yoksa; tek bir isteğin birden çok bağımsız yeteneğe bölünmesi gerektiğinde. · **Ne zaman değil:** Küçük, net değişiklikler; gereksinim hâlâ belirsizse önce brainstorming/interview-me.
@@ -658,7 +658,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 17 KB (SKILL.md 16.6 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: TUT, birincil (spec yazımı). superpowers'ta brainstorming'in ürettiği tasarım belgesine karşılık gelir ama daha yapılandırılmış şablon ve 'spec'i canlı tut' kuralları sunar; writing-plans ile birlikte kullanılır. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### standup  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### standup  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 96 (A)
 
 - **Ne yapar:** Generate a standup update from recent activity. Use when preparing for daily standup, summarizing yesterday's commits and PRs and ticket moves, formatting work into yesterday/today/blockers, or structuring a few rough notes into a shareable update.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -668,7 +668,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 3 KB (SKILL.md 3.2 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### system-design  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### system-design  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 98 (A)
 
 - **Ne yapar:** Design systems, services, and architectures. Trigger with "design a system for", "how should we architect", "system design for", "what's the right architecture for", or when the user needs help with API design, data modeling, or service boundaries.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -678,7 +678,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 1 KB (SKILL.md 1.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### tdd  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### tdd  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -688,7 +688,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 7 KB (SKILL.md 3.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### teach  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### teach  ·  mattpocock/skills @ abeeaf9  ·  puan 99 (A)
 
 - **Ne yapar:** Teach the user a new skill or concept, within this workspace.
 - **Teknoloji:** html _(otomatik tespit)_
@@ -698,7 +698,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 18 KB (SKILL.md 9.5 KB, yük orta)
 - **İnceleme:** otomatik
 
-### tech-debt  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### tech-debt  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 98 (A)
 
 - **Ne yapar:** Identify, categorize, and prioritize technical debt. Trigger with "tech debt", "technical debt audit", "what should we refactor", "code health", or when the user asks about code quality, refactoring priorities, or maintenance backlog.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -719,7 +719,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 43 KB (SKILL.md 1.6 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 2/5 — Karar: SADECE ARŞİV / ALTERNATİF. İçerik app-builder/templates ile birebir aynı (diff: yalnız KAYNAK.md farkı); ayrı kurulması yinelenen bağlam. Durum alternatife çekildi.
 
-### testing-strategy  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 100 (A)
+### testing-strategy  ·  anthropics/knowledge-work-plugins @ 0e0fcac  ·  puan 98 (A)
 
 - **Ne yapar:** Design test strategies and test plans. Trigger with "how should we test", "test strategy for", "write tests for", "test plan", "what tests do we need", or when the user needs help with testing approaches, coverage, or test architecture.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -759,7 +759,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 6 KB (SKILL.md 5.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### triage  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### triage  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
 
 - **Ne yapar:** Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -779,7 +779,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 1 KB (SKILL.md 0.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### wayfinder  ·  mattpocock/skills @ abeeaf9  ·  puan 96 (A)
+### wayfinder  ·  mattpocock/skills @ abeeaf9  ·  puan 92 (A)
 
 - **Ne yapar:** Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
 - **Teknoloji:** react _(otomatik tespit)_
@@ -799,7 +799,7 @@ _Fikir geliştirme, spec, plan yazma, görev bölme, uygulama disiplini_
 - **Boyut:** 13 KB (SKILL.md 4.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### writing-for-agents  ·  mattpocock/skills @ abeeaf9  ·  puan 100 (A)
+### writing-for-agents  ·  mattpocock/skills @ abeeaf9  ·  puan 99 (A)
 
 - **Ne yapar:** Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
 - **Teknoloji:** - _(otomatik tespit)_

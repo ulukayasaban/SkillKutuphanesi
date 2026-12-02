@@ -1,24 +1,23 @@
 # Program Denetimi
 
-> `araclar/program-denetim.py` üretir · 2026-11-25 · salt okuma; güncelleme kullanıcı onayıyla `rehber/11-program-yonetimi.md` adımlarıyla yapılır.
+> `araclar/program-denetim.py` üretir · 2026-12-02 · salt okuma; güncelleme kullanıcı onayıyla `rehber/11-program-yonetimi.md` adımlarıyla yapılır.
 
 | Program | Repo | Kütüphanedeki sürüm | GitHub son sürüm | Durum | Kaynak kopyası |
 |---|---|---|---|---|---|
-| etsyotomasyon | wj-sidiss/etsy-otomasyon-full-full-surum | 0.5.0 | v0.5.0 | güncel | var |
+| etsyotomasyon | wj-sidiss/etsy-otomasyon-full-full-surum | 0.5.0 | v0.7.0 | YENİ SÜRÜM VAR | var |
 
 ## Yerinde izlenen programlar (kaynak kopyası yok)
 
 | Program | Tür | Karttaki | Kurulu | Son | Durum | Yerel değişiklik | Sabit sürümler |
 |---|---|---|---|---|---|---|---|
 | claude-code-video-toolkit | git-checkout | 01e85f4b | - | ? | bu bilgisayarda kurulu değil | - | - |
-| hyperframes | npm-global | 0.9.91 | 0.9.91 | 0.9.91 | güncel | - | - |
-| nlm | uv-tool | 0.16.6 | 0.16.6 | 0.16.6 | güncel | - | - |
-| openmontage | git-checkout | 2e003e65 | 2e003e65 | 2e003e65 | güncel | 7 değişen, 5 izlenmeyen | 11/11 |
+| hyperframes | npm-global | 0.10.7 | 0.10.7 | 0.10.7 | güncel | - | - |
+| nlm | uv-tool | 0.16.6 | 0.16.6 | 0.16.10 | YENİ SÜRÜM VAR | - | - |
+| openmontage | git-checkout | 2e003e65 | 2e003e65 | ba0f204e (1 geride) | YENİ SÜRÜM VAR | 7 değişen, 5 izlenmeyen | 11/11 |
 
 ## Kart şeması
 
 - HATA: hyperframes: KAYNAK.md: KAYNAK.md kartla uyuşmuyor (kayıtlı sürüm/commit metni bulunamadı)
-- HATA: nlm: KAYNAK.md: KAYNAK.md kartla uyuşmuyor (kayıtlı sürüm/commit metni bulunamadı)
 
 ## Ortam anahtarları
 

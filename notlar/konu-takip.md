@@ -4,14 +4,14 @@
 
 ## e-ticaret → `h-is-alanlari/05-e-ticaret-pazaryeri`
 
-Son tarama: 2026-11-22 · eşleşen repo: 1525 · kütüphanede: 23 · değerlendirilmiş: 116 · **odaklı aday: 0** · dolaylı eşleşme: 583 (★10 altı 810 repo gösterilmez) · başarısız sorgu: 0
+Son tarama: 2026-12-02 · eşleşen repo: 1601 · kütüphanede: 24 · değerlendirilmiş: 122 · **odaklı aday: 0** · dolaylı eşleşme: 617 (★10 altı 845 repo gösterilmez) · başarısız sorgu: 0
 
 | Aday repo | ★ | Lisans | Son | Eşleşen SKILL.md | Sorgular | Trend | Açıklama |
 |---|---|---|---|---|---|---|---|
 
 ## mobil → `b-yazilim-gelistirme/08-mobil-uygulama`
 
-Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlendirilmiş: 104 · **odaklı aday: 0** · dolaylı eşleşme: 264 (★20 altı 648 repo gösterilmez) · başarısız sorgu: 0
+Son tarama: 2026-12-02 · eşleşen repo: 1112 · kütüphanede: 29 · değerlendirilmiş: 113 · **odaklı aday: 0** · dolaylı eşleşme: 298 (★20 altı 686 repo gösterilmez) · başarısız sorgu: 0
 
 | Aday repo | ★ | Lisans | Son | Eşleşen SKILL.md | Sorgular | Trend | Açıklama |
 |---|---|---|---|---|---|---|---|
@@ -21,16 +21,21 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | Repo | Tarih | Tekrar bak | Neden |
 |---|---|---|---|
 | PatilShreyas/debroid | 2026-11-24 | 2027-02-22 | Headless debugger araci, skill olgunlasmasi izleniyor |
+| PlugFox/g1455 | 2026-12-02 | 2027-03-02 | Flutter Liquid Glass efekti; Flutter seçilirse bak |
 | Purple-Horizons/printful-mcp | 2026-11-07 | 2027-02-05 | Kullanıcı şu an Printful kullanmıyor ama ileride kullanabilir; kullanmaya başlarsa eklenir (MCP sunucusu gerektirir) |
 | VeryGoodOpenSource/vgv-ai-flutter-plugin | 2026-11-07 | 2027-02-05 | Mobil teknoloji henüz seçilmedi; Flutter seçilirse eklenir |
 | abacusai/simless | 2026-11-24 | 2027-02-22 | Headless SwiftUI render araci, yeni repo takipte |
 | andrzejchm/fdb | 2026-11-24 | 2027-02-22 | Flutter debug bridge CLI, skill paketi izleniyor |
+| btwld/mix | 2026-12-02 | 2027-03-02 | Flutter styling sistemi; Flutter seçilirse bak |
 | echris6/motion-video-kit | 2026-11-17 | 2027-02-15 | düşük öncelik; benzer motion skilleri çok |
 | garrytan/gstack | 2026-11-25 | 2027-02-23 | Garry Tan 138 skill kisisel kurulum seti; durum degisirse incelenecek |
 | howseen-ai/claude-motion-design | 2026-11-17 | 2027-02-15 | Kullanıcı kararı 2026-11-17: kişisel iş klasörü yolu ve motion-design ad çakışması; durum değişirse bak |
 | iart-ai/explainer-video-skills | 2026-11-15 | 2027-02-13 | Tek katkıcı; içerik Haziran'dan beri değişmedi; yardımcı betikler skill klasörü dışında |
 | kangise/ecommerce-ai-skills | 2026-11-25 | 2027-02-23 | CC0-1.0, 3 dilli sinir otesi e-ticaret bilgi tabani; gerekirse yeniden bak |
+| kotest/kotest | 2026-12-02 | 2027-03-02 | Kotlin test framework; Kotlin Multiplatform seçilirse bak |
 | maton-ai/api-gateway-skill | 2026-11-24 | 2027-02-22 | Ucretli/anahtar bagimli gateway servisi |
+| ndgigliotti/shopify-spy | 2026-12-02 | 2027-03-02 | Shopify/WooCommerce scraping CLI; projeler Etsy odaklı, gerekirse bak |
+| sceneview/sceneview | 2026-12-02 | 2027-03-02 | Jetpack Compose 3D/AR; mobil teknoloji seçilirse bak |
 | storytold/pdfcraft | 2026-11-17 | 2027-02-15 | Kullanıcı kararı 2026-11-17: şimdilik değil, durum değişirse bak |
 | thedotmack/claude-mem | 2026-11-25 | 2027-02-23 | Apache-2.0, 47 skill; oturumlar arasi kalici bellek sistemi, gerekirse bak |
 | tugrawork-creator/saas-motion-kit | 2026-11-17 | 2027-02-15 | asıl içerik skill dizini dışında; dosya kapsamı kararı gerekir |
@@ -60,6 +65,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | HDCharts/charts | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
 | HKUDS/Vibe-Trading | reddedildi | 2026-11-25 | Finansal alim-satim ajani; kutuphane alaniyla ilgisiz |
 | Harishwarrior/flutter-claude-skills | eklendi | 2026-10-31 | Flutter test ve OWASP mobil güvenlik denetimi. |
+| ItosEO/COUI-Kit | reddedildi | 2026-12-02 | Çince içerik / ColorOS 17 UI klonu |
 | JayGPTPro/amazon-pro-skills | reddedildi | 2026-10-31 | lisans belirtilmemiş (e-ticaret adayı) |
 | Jonnycatx/apple-full-stack-genius-skill | reddedildi | 2026-11-07 | Ücretli fal.ai kullanıyor; 8 aydır güncellenmiyor |
 | JuneYaooo/rea-video | eklendi | 2026-11-17 | Kullanıcı onayıyla eklendi 2026-11-17 (A3) |
@@ -77,10 +83,12 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | NativeScript/SimDeck | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
 | NerdOutInc/ai-shop-template | reddedildi | 2026-10-22 | Mağaza şablon uygulaması, ilgi çok düşük |
 | NewTurn2017/codex-sangpye-skill | reddedildi | 2026-10-31 | Çince/Korece içerik; kapsam dışı |
+| NhuHuy-79/Algidy | reddedildi | 2026-12-02 | uygulama reposu, genel skill değil |
 | NousResearch/hermes-agent | reddedildi | 2026-11-25 | Kendi basina ajan uygulamasi |
 | Odevio/Odevio-CLI | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
 | ParthJadhav/ios-marketing-capture | eklendi | 2026-10-31 | iOS uygulama mağazası görsellerini çok dilli otomatik üretir. |
 | PrestaShop/PrestaShop | reddedildi | 2026-10-22 | Ürün reposu; içindeki skiller repo-içi geliştirici skilleri |
+| PrestaShopCorp/PrestaShop-Upgrade-Toolbox | reddedildi | 2026-12-02 | PrestaShop geçişine özel; projeler Etsy odaklı |
 | PrestaShopCorp/ps_mbo | reddedildi | 2026-10-31 | skill reposu değil ya da toplama (SDK/uygulama/şablon/liste); mevcut kaynaklarla örtüşüyor |
 | Prisma-Labs-Dev/apple-skills | eklendi | 2026-11-24 | koleksiyon, arsiv (29 aktif SKILL.md, MIT) |
 | QwenLM/qwen-code | reddedildi | 2026-11-25 | Kodlama ajani CLI uygulamasi, kutuphane skilli degil |
@@ -129,6 +137,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | beyondtahir/beyondwords | reddedildi | 2026-11-25 | Amazon KDP kitap uretim araci; Etsy/mevcut hedefle ilgisiz |
 | bigcommerce/catalyst | reddedildi | 2026-10-22 | Repo-içi sürüm/dal skilleri |
 | bigcommerce/stencil-cli | reddedildi | 2026-11-03 | skill değil: eklenti/CLI kodu |
+| blacktop/ipsw | reddedildi | 2026-12-02 | iOS/macOS reverse engineering aracı, genel uygulama geliştirme skilli değil |
 | browser-use/video-use | eklendi | 2026-11-15 | Konuşmayla video kurgu + manim (MIT); 2026-11-15 toplu video ekleme |
 | buluslan/amazon-listing-doctor | reddedildi | 2026-11-03 | ücretli veri servisi zorunlu ya da alakasız pazaryeri (projeler Etsy) |
 | buluslan/bulus-amazon-skill | reddedildi | 2026-11-03 | ücretli veri servisi zorunlu ya da alakasız pazaryeri (projeler Etsy) |
@@ -142,6 +151,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | chrisbanes/skills | eklendi | 2026-11-24 | koleksiyon, arsiv (21 SKILL.md, Apache-2.0) |
 | codeyousef/summon | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
 | cometchat/calls-sdk-ios | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
+| cometchat/cometchat-skills | reddedildi | 2026-12-02 | CometChat ücretli/hesap bağımlı SDK |
 | congminh1254/shopee-sdk | reddedildi | 2026-10-31 | skill reposu değil ya da toplama (SDK/uygulama/şablon/liste); mevcut kaynaklarla örtüşüyor |
 | coolqoo/1click-ecom-detailpage | reddedildi | 2026-11-03 | lisans yok |
 | cosmincraciun97/stonewright-wp-mcp | reddedildi | 2026-11-03 | skill değil: eklenti/CLI kodu |
@@ -150,6 +160,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | darkroomengineering/react-lenis | reddedildi | 2026-10-31 | Kütüphaneden kaldırıldı: Eski sarmalayıcı (v0.0.37); güncel Lenis paketi lenis/react kullanılır; güven 13 D |
 | davepoon/buildwithclaude | reddedildi | 2026-10-31 | skill reposu değil ya da toplama (SDK/uygulama/şablon/liste); mevcut kaynaklarla örtüşüyor |
 | davila7/claude-code-templates | eklendi | 2026-11-24 | dev-koleksiyon fihrist/davila7__claude-code-templates.json olarak eklendi |
+| daymade/claude-code-skills | reddedildi | 2026-12-02 | genel toplama/marketplace; mevcut kaynaklarla örtüşüyor |
 | diegosouzapw/awesome-omni-skill | reddedildi | 2026-10-22 | Toplama/ayna |
 | diegosouzapw/awesome-omni-skills | reddedildi | 2026-10-22 | Toplama/ayna |
 | digitalsamba/claude-code-video-toolkit | eklendi | 2026-11-15 | T2 kaynak olarak eklendi (16 skill, 2 birebir kopya); program olarak da izlenecek |
@@ -184,6 +195,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | hooper-lee/crosspulse | reddedildi | 2026-11-25 | Cince ve Feishu (Lark) bagimli sinir otesi e-ticaret akisi; kapsam disi |
 | huytieu/COG-second-brain | eklendi | 2026-11-24 | dev-koleksiyon fihrist/huytieu__COG-second-brain.json olarak eklendi |
 | ilyautov/marketplaces-mcp-ru | reddedildi | 2026-11-03 | dil (Çince/Rusça) ya da Rus pazaryerleri |
+| internet-court/internet-court-skill | reddedildi | 2026-12-02 | lisans belirtilmemiş (NOASSERTION) |
 | itsncki-design/app-store-submission-auditor | reddedildi | 2026-10-31 | Kütüphaneden kaldırıldı: Lisans yok (GitHub API doğrulandı), ★34, skill puanı 43 (kütüphanedeki en düşük), Mart'tan beri güncellenmedi; hiçbir role/projeye bağlı değil. Kullanıcı onayıyla (silme-adaylari.md #1). |
 | jamesrochabrun/ShaderKit | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
 | jazzychad/ios-code-audit | eklendi | 2026-10-31 | iOS kod tabanı denetimi. |
@@ -250,6 +262,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | sickn33/agentic-awesome-skills | reddedildi | 2026-10-22 | Toplama |
 | sirioberati/YouTube-AI-Video-Editing-System | eklendi | 2026-11-18 | kit; yalnız katalog kaydı (yeni tür süreci) |
 | smyrgeorge/sqlx4k | eklendi | 2026-11-24 | KMP/Android SQL toolkit urun-skil olarak eklendi |
+| southernspark-nfxh/aliexpress-auto-listing-skill | reddedildi | 2026-12-02 | lisans belirtilmemiş (NOASSERTION) |
 | spree/agent-skills | reddedildi | 2026-11-03 | ücretli veri servisi zorunlu ya da alakasız pazaryeri (projeler Etsy) |
 | superagents-lab/xcode27-skills | reddedildi | 2026-11-03 | lisans yok |
 | swiftwasm/Swift-Wasm-Agent-Skill | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
@@ -269,6 +282,7 @@ Son tarama: 2026-11-22 · eşleşen repo: 1027 · kütüphanede: 28 · değerlen
 | ukanhaupa/projx | reddedildi | 2026-11-25 | Proje sablon CLI araci, skill koleksiyonu degil |
 | ultraworkers/claw-code | reddedildi | 2026-11-25 | Rust muze projesi; 2 repo-ici SKILL.md |
 | uni-infiniteai/clawec-agents | reddedildi | 2026-10-22 | Çince, clawEC API'sine bağlı |
+| unionst/swift-chat | reddedildi | 2026-12-02 | lisans belirtilmemiş (NOASSERTION) |
 | unixzii/SimRun | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |
 | usestrix/strix | reddedildi | 2026-11-15 | K-58: yalnız Güvenlik ve Riskli Skiller listesi, kütüphaneye alınmaz |
 | vRallev/app-platform | reddedildi | 2026-11-03 | skill değil: uygulama/kütüphane/araç kodu ya da çok dar |

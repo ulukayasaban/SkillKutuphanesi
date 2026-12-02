@@ -37,7 +37,7 @@ _GSAP, Motion/Framer, anime.js, Lottie, Rive, mikro-etkileşim_
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Kapsamlı ama anime v3 API'si ('anime({targets})', 'import anime from animejs') kullanıyor; güncel v4 API'si farklı. 335 gün önce güncellenmiş. Dikkat: animejs@3 sabitleyin.
 - **Not:** Örnekler Anime.js v3 API'si; v4 için animate()/createTimeline() kullan.
 
-### design-motion-principles  ·  kylezantos/design-motion-principles @ 4a9ca87  ·  puan 73 (B)
+### design-motion-principles  ·  kylezantos/design-motion-principles @ 4a9ca87  ·  puan 68 (B)
 
 - **Ne yapar:** Arayüz hareketi için iki kipli uzman skill: Kur (bileşene amaçlı hareket ekler) ve Denetle (mevcut animasyonları inceler, döngülü demolar içeren HTML rapor üretir). Üç tasarımcının (Emil Kowalski, Jakub Krehel, Jhey Tompkins) yayımlanmış işlerinden damıtılmış bakışları bağlama göre ağırlıklandırır; sıklık çerçevesi, erişilebilirlik ve performans kontrol listeleri içerir.
 - **Ne zaman:** Geçiş, hover, mikro-etkileşim, giriş/çıkış animasyonu kurarken ya da mevcut hareket tasarımını denetletirken (React, Framer Motion/Motion, CSS, HTML). · **Ne zaman değil:** Video, Lottie, Rive ve oyun motoru hareketi için sıklık çerçevesi geçerlidir ama tasarımcıya özgü teknikler taşınmayabilir. Belirli bir kütüphanenin API'si gerekiyorsa gsap-* ya da motion-framer.

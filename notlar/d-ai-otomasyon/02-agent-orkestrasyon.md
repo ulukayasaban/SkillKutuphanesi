@@ -166,7 +166,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 5 KB (SKILL.md 1.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### claude-automation-recommender  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 96 (A)
+### claude-automation-recommender  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 92 (A)
 
 - **Ne yapar:** Analyze a codebase and recommend Claude Code automations (hooks, subagents, skills, plugins, MCP servers). Use when user asks for automation recommendations, wants to optimize their Claude Code setup, mentions improving Claude Code workflows, asks how to first set up Claude Code for a project, or wants to know what Claude Code features they should use.
 - **Teknoloji:** docker, git, next.js, node, playwright, react, typescript, vue _(otomatik tespit)_
@@ -176,7 +176,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 42 KB (SKILL.md 10.7 KB, yük orta)
 - **İnceleme:** otomatik
 
-### claude-md-improver  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### claude-md-improver  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 99 (A)
 
 - **Ne yapar:** Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, then makes targeted updates. Also use when the user mentions "CLAUDE.md maintenance" or "project memory optimization".
 - **Teknoloji:** git, node _(otomatik tespit)_
@@ -249,7 +249,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 3 KB (SKILL.md 2.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### diagnosing-superpowers  ·  obra/superpowers @ 22f0b46  ·  puan 98 (A)
+### diagnosing-superpowers  ·  obra/superpowers @ 22f0b46  ·  puan 94 (A)
 
 - **Ne yapar:** Bir superpowers oturumu kötü gittiğinde (tekrar eden iş, yok sayılan plan, tetiklenmeyen skill, pahalılık) diskteki transkriptleri okuyup kanıta dayalı rapor çıkarır; her bulgu path:line ile alıntılanır. Oturum bulma, gizli veri karartma ve GitHub issue paketi rehberleri içerir.
 - **Ne zaman:** superpowers skill ailesiyle çalışan oturumların neden yanlış gittiğini incelemek, bakımcılara hata raporu hazırlamak. · **Ne zaman değil:** superpowers kullanılmıyorsa; genel kod hata ayıklaması için (systematic-debugging).
@@ -260,7 +260,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 41 KB (SKILL.md 6.8 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT (dar). Kanıt disiplini ve redaksiyon politikası örnek alınacak düzeyde; çok harness'li (Claude Code, Codex vb.) oturum keşfi var. Yalnızca superpowers kullanıcıları için.
 
-### discernment-nudge  ·  anthropics/skills @ e4bb5d9  ·  puan 89 (A)
+### discernment-nudge  ·  anthropics/skills @ e4bb5d9  ·  puan 85 (A)
 
 - **Ne yapar:** Kullanıcının üzerine karar vereceği önemli bir cevap ya da taslaktan sonra, cevaptaki belirli noktalara bağlı 2-3 kısa takip sorusu ekler: önemli olguları doğrulama, varsayımları sorgulama, eksik bağlamı fark etme. Konuşma başına en fazla bir kez; basit sorularda, kodda ve yaratıcı yazıda devreye girmez.
 - **Ne zaman:** Tavsiye, plan, tahmin, veri yorumu gibi kullanıcının harekete geçeceği çıktılar üreten sohbet/asistan agent'ları. · **Ne zaman değil:** Kod yazan agent'larda (skill zaten kapsam dışı sayar); otomatik iş hatlarında (kullanıcı yokken soru eklemek gürültü).
@@ -505,7 +505,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 6 KB (SKILL.md 6.1 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: ALTERNATİF. Güvenlik ve izolasyon bölümleri iyi; Antigravity odaklı olması diğer harness'lerde gürültü yaratıyor.
 
-### project-artifact  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### project-artifact  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Generate and publish a project status artifact — an opinionated, tabbed status page for a project too big for one update (overview & success criteria, the workstream sequence, next steps, plus background, plan, risks & open questions, and decisions/FAQ when they earn a tab) — published with the built-in Artifact tool to a default-private claude.ai page the user can share with teammates. Use when a
 - **Teknoloji:** css, git, html _(otomatik tespit)_
@@ -515,7 +515,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 46 KB (SKILL.md 19.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### receipts  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 100 (A)
+### receipts  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 97 (A)
 
 - **Ne yapar:** Generate a personal Claude Code usage & impact report ("receipts") from this machine's local session transcripts — for justifying Claude Code usage/spend to a manager, self-review, or "what have I been using this for" check-ins. Mines ~/.claude/projects locally (no extra API calls beyond one final write-up), cross-references local git history, and writes a markdown report plus a self-contained HTM
 - **Teknoloji:** git, html, node _(otomatik tespit)_
@@ -535,7 +535,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### session-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 98 (A)
+### session-report  ·  anthropics/claude-plugins-official @ 73c8cf3  ·  puan 94 (A)
 
 - **Ne yapar:** Generate an explorable HTML report of Claude Code session usage (tokens, cache, subagents, skills, expensive prompts) from ~/.claude/projects transcripts.
 - **Teknoloji:** css, html, node _(otomatik tespit)_
@@ -576,7 +576,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 3 KB (SKILL.md 2.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### using-agent-skills  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 98 (A)
+### using-agent-skills  ·  addyosmani/agent-skills @ 8c99fa3  ·  puan 94 (A)
 
 - **Ne yapar:** addyosmani/agent-skills ailesinin meta-skill'i: işin geliştirme aşamasına göre hangi skill'in uygulanacağını gösteren karar ağacı (interview-me, spec, plan, incremental-implementation, test, review, ship…) ve temel çalışma davranışları (varsayımları açığa çıkar, karışıklığı yönet, sadeliği koru, kapsamı koru, doğrula).
 - **Ne zaman:** agent-skills ailesinden birden çok skill kurulu projelerde oturum başında doğru skill'i seçmek. · **Ne zaman değil:** Ailenin skilleri kurulu değilse karar ağacındaki adlar boşa düşer; superpowers ailesi kullanılıyorsa using-superpowers ile birlikte kurma (iki meta-skill çakışır).
@@ -597,7 +597,7 @@ _Alt-agent, paralel agent, bağlam mühendisliği, agent davranış modları_
 - **Boyut:** 20 KB (SKILL.md 17.4 KB, yük orta)
 - **İnceleme:** otomatik
 
-### using-superpowers  ·  obra/superpowers @ 22f0b46  ·  puan 98 (A)
+### using-superpowers  ·  obra/superpowers @ 22f0b46  ·  puan 94 (A)
 
 - **Ne yapar:** superpowers ailesinin meta-skill'i: '%1 ihtimal bile varsa skill'i çağır' kuralı, süreç skillerinin önceliği, rasyonalizasyon kırmızı bayrakları ve Claude Code, Codex, Pi, Antigravity, Gemini, Hermes, Muse için araç eşleme dosyaları.
 - **Ne zaman:** superpowers ailesinin (brainstorming, writing-plans, systematic-debugging, subagent-driven-development…) birlikte kurulduğu projeler. · **Ne zaman değil:** Aile kurulu değilse; agent-skills ailesinin meta-skill'iyle birlikte. Çok agresif tetikleme dili küçük işlerde gereksiz süreç yükü yaratabilir. Codex'te references/codex-tools.md araç eşlemesini kullanır — ek uyarlama gerekmez.

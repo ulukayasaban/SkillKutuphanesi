@@ -2,17 +2,16 @@
 
 > `araclar/kapsam-denetimi.py` üretir · 2026-12-02 · Bağımsız kontrol: her repo için GitHub'daki tam dosya ağacı yeniden çekilip içindeki tüm SKILL.md dosyaları tek tek açıklandı.
 
-**Sonuç: ❌ 1 sorun** · Taranan SKILL.md: 7864 · Arşivdeki skill kaydı: 3070 · Bileşen (komut/agent): 341
+**Sonuç: ✅ Açıklanamayan skill yok** · Taranan SKILL.md: 7866 · Arşivdeki skill kaydı: 3071 · Bileşen (komut/agent): 341
 
 | Karar | Sayı | Anlamı |
 |---|---|---|
 | fihristte | 3462 | fihristte (arşive alınmadı; kurulumda kaynaktan alınır) |
-| secildi | 3018 | arşivde (ana sürüm) |
-| haric | 1183 | bilinçli hariç (test/örnek/şablon) |
+| secildi | 3019 | arşivde (ana sürüm) |
+| haric | 1194 | bilinçli hariç (test/örnek/şablon) |
 | ayna-ayni | 130 | birebir kopya (tek kopya yeter) |
 | ayna-baska-arac | 26 | başka AI aracı (Cursor/Gemini/Kiro…) için kopya |
 | arac-varyanti | 26 | arşivde (Claude/Codex'e özel sürüm) |
-| KARAR_BEKLIYOR | 10 | yeni/kapsam dışı skill: arşive alınmadı, karar bekliyor (kaynaklar.json: dahil'e ekle ya da haric'e yaz) |
 | ayri-surum | 9 | arşivde (aynı adlı farklı içerik, ayrı skill) |
 
 ## Repo bazında
@@ -53,7 +52,7 @@
 | Orchestra-Research/AI-Research-SKILLs | 98 | secildi 98 |
 | Panniantong/Agent-Reach | 1 | secildi 1 |
 | ParthJadhav/ios-marketing-capture | 1 | secildi 1 |
-| Prisma-Labs-Dev/apple-skills | 34 | secildi 29, KARAR_BEKLIYOR 5 |
+| Prisma-Labs-Dev/apple-skills | 34 | secildi 29, haric 5 |
 | RevenueCat/play-billing-skills | 45 | secildi 25, haric 20 |
 | Ryze-AI-Adgent/open-seo-mcp-skills | 8 | secildi 8 |
 | Shopify/agent-skills | 30 | secildi 15, arac-varyanti 15 |
@@ -72,7 +71,7 @@
 | avenoxai/avenox-video-kurgu-notlari | 1 | secildi 1 |
 | avenoxai/higgsfield-studio | 6 | secildi 6 |
 | ayghri/i-have-adhd | 2 | ayna-baska-arac 1, secildi 1 |
-| better-i18n/oss | 4 | KARAR_BEKLIYOR 3, secildi 1 |
+| better-i18n/oss | 4 | haric 3, secildi 1 |
 | blader/humanizer | 1 | secildi 1 |
 | browser-use/video-use | 2 | secildi 2 |
 | cathrynlavery/diagram-design | 1 | secildi 1 |
@@ -82,6 +81,7 @@
 | coreyhaines31/marketingskills | 53 | secildi 53 |
 | czlonkowski/n8n-skills | 15 | secildi 15 |
 | dadederk/iOS-Accessibility-Agent-Skill | 1 | secildi 1 |
+| darkroomengineering/lenis | 1 | secildi 1 |
 | darkroomengineering/satus | 2 | secildi 2 |
 | digitalsamba/claude-code-video-toolkit | 17 | secildi 16, haric 1 |
 | dpconde/claude-android-skill | 1 | secildi 1 |
@@ -120,7 +120,7 @@
 | microsoft/playwright | 11 | secildi 11 |
 | mmiani/kotlin-kmp-claude-agent-skills | 15 | secildi 15 |
 | moiz-za/etsy-seller-seo-system | 1 | secildi 1 |
-| morluto/rea | 6 | haric 4, secildi 1, KARAR_BEKLIYOR 1 |
+| morluto/rea | 7 | haric 6, secildi 1 |
 | motiful/product-shots | 7 | secildi 7 |
 | motiondivision/motion | 2 | secildi 2 |
 | multica-ai/andrej-karpathy-skills | 1 | secildi 1 |
@@ -143,7 +143,7 @@
 | shadcn-labs/snapcn | 17 | haric 10, secildi 7 |
 | smyrgeorge/sqlx4k | 1 | secildi 1 |
 | tanujrajputdev/shopify-theme-audit-skill | 1 | secildi 1 |
-| tddworks/baguette | 3 | secildi 2, KARAR_BEKLIYOR 1 |
+| tddworks/baguette | 3 | secildi 2, haric 1 |
 | teng-lin/notebooklm-py | 1 | secildi 1 |
 | thatrebeccarae/claude-marketing | 56 | secildi 56 |
 | tt-a1i/archify | 5 | secildi 5 |
@@ -206,26 +206,10 @@
 - **expo/skills**: `.claude/skills/expo-skill-eval/SKILL.md` (^\.claude/)
 - **google/skills**: `plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md` (/finding-google-skills/), `plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md` (^plugins/), `plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth/SKILL.md` (^plugins/), `plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md` (^plugins/), `plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md` (^plugins/), `plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md` (/finding-google-skills/), `skills/developers/finding-google-skills/SKILL.md` (/finding-google-skills/)
 - **heygen-com/hyperframes**: `registry/blocks/canopy-part-title/SKILL.md` (^registry/blocks/), `registry/blocks/code-slice-hero/SKILL.md` (^registry/blocks/), `registry/blocks/cuboid-carousel/SKILL.md` (^registry/blocks/), `registry/blocks/frost-sequence-camera-orbit/SKILL.md` (^registry/blocks/), `registry/blocks/glass-shard-title/SKILL.md` (^registry/blocks/), `registry/blocks/orbit-card/SKILL.md` (^registry/blocks/), `registry/blocks/wireframe-portal-title/SKILL.md` (^registry/blocks/), `scripts/fixtures/registry-pinned-command/SKILL.md` (^scripts/fixtures/)
-- **morluto/rea**: `.agents/skills/rea-analysis-optimization/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-changelog-update/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-ci-tests-audit/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-tool-design/SKILL.md` (^\.agents/skills/rea-)
 - **pbakaus/impeccable**: `tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md` ((^|/)tests?/), `tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md` ((^|/)tests?/), `tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md` ((^|/)tests?/), `tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md` ((^|/)tests?/)
 - **anthropics/skills**: `template/SKILL.md` (^template/)
 - **anthropics/claude-plugins-official**: `external_plugins/discord/skills/access/SKILL.md` (^external_plugins/), `external_plugins/discord/skills/configure/SKILL.md` (^external_plugins/), `external_plugins/imessage/skills/access/SKILL.md` (^external_plugins/), `external_plugins/imessage/skills/configure/SKILL.md` (^external_plugins/), `external_plugins/telegram/skills/access/SKILL.md` (^external_plugins/), `external_plugins/telegram/skills/configure/SKILL.md` (^external_plugins/), `plugins/example-plugin/skills/example-command/SKILL.md` (^plugins/example-plugin/), `plugins/example-plugin/skills/example-skill/SKILL.md` (^plugins/example-plugin/)
-
-## Karar bekleyen yeni skiller (10)
-
-Hiçbir kayıt kapsamına girmiyor (upstream sonradan eklemiş olabilir). Almak için `kaynaklar.json` → repo kaydının `dahil` listesine ekle; almamak için `haric`e yaz. Bu skiller arşivde YOK ve güncellemeyi durdurmaz.
-
-- Prisma-Labs-Dev/apple-skills: disabled-skills/guide-swiftui-animations/SKILL.md
-- Prisma-Labs-Dev/apple-skills: disabled-skills/guide-swiftui-ui-patterns/SKILL.md
-- Prisma-Labs-Dev/apple-skills: disabled-skills/guide-swiftui-view-refactor/SKILL.md
-- Prisma-Labs-Dev/apple-skills: disabled-skills/ios-design-consultant/SKILL.md
-- Prisma-Labs-Dev/apple-skills: disabled-skills/ios-ui-craft/SKILL.md
-- better-i18n/oss: apps/landing/.claude/skills/ui-skills/SKILL.md
-- better-i18n/oss: apps/landing/content/agent-skills/better-i18n/SKILL.md
-- better-i18n/oss: apps/landing/public/.well-known/agent-skills/better-i18n/SKILL.md
-- morluto/rea: .cursor-plugin/skills/reverse-engineer-anything/SKILL.md
-- tddworks/baguette: .claude/skills/baguette-implement-feature/SKILL.md
-
-## Sorunlar
-
-- darkroomengineering/lenis: denetim kaydı yok (kaynak-cek çalışmamış)
+- **morluto/rea**: `.agents/skills/rea-analysis-optimization/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-bug-fix/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-changelog-update/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-ci-tests-audit/SKILL.md` (^\.agents/skills/rea-), `.agents/skills/rea-tool-design/SKILL.md` (^\.agents/skills/rea-), `.cursor-plugin/skills/reverse-engineer-anything/SKILL.md` (^\.cursor-plugin/)
+- **Prisma-Labs-Dev/apple-skills**: `disabled-skills/guide-swiftui-animations/SKILL.md` (^disabled-skills/), `disabled-skills/guide-swiftui-ui-patterns/SKILL.md` (^disabled-skills/), `disabled-skills/guide-swiftui-view-refactor/SKILL.md` (^disabled-skills/), `disabled-skills/ios-design-consultant/SKILL.md` (^disabled-skills/), `disabled-skills/ios-ui-craft/SKILL.md` (^disabled-skills/)
+- **tddworks/baguette**: `.claude/skills/baguette-implement-feature/SKILL.md` (^\.claude/skills/baguette-implement-feature/)
+- **better-i18n/oss**: `apps/landing/.claude/skills/ui-skills/SKILL.md` (^apps/landing/), `apps/landing/content/agent-skills/better-i18n/SKILL.md` (^apps/landing/), `apps/landing/public/.well-known/agent-skills/better-i18n/SKILL.md` (^apps/landing/)

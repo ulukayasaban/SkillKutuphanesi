@@ -4,7 +4,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 
 > `araclar/katalog-uret.py` üretir; elle düzenleme. İnceleme bilgileri `registry.json`'a yazılır (bkz. `rehber/07-kategori-inceleme.md`). İncelenen: **40/122**
 
-### accept-web-renderer-prs  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### accept-web-renderer-prs  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Review and merge eligible web-renderer pull requests from alec-watts.
 - **Teknoloji:** git, remotion _(otomatik tespit)_
@@ -14,7 +14,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 1.1 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### add-bug  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### add-bug  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add a new Remotion bug entry to packages/bugs/api/[v].ts. Use when the user describes a bug and affected Remotion versions that should be surfaced through the bugs API.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -24,7 +24,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.8 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### add-cli-option  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### add-cli-option  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add a new Remotion CLI or config option by creating an AnyRemotionOption, registering CLI parsing, wiring config setters, and updating documentation. Use when adding or converting command-line flags or Remotion options.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -34,7 +34,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 6 KB (SKILL.md 6.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### add-effect  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
+### add-effect  ·  remotion-dev/remotion @ 970849f  ·  puan 84 (A)
 
 - **Ne yapar:** Add a new effect to @remotion/effects, including implementation, package exports, docs, demos, preview images, Remotion skill updates, formatting, and builds.
 - **Teknoloji:** canvas, git, react, remotion, typescript, webgl _(otomatik tespit)_
@@ -44,7 +44,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 11 KB (SKILL.md 11.5 KB, yük orta) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### add-expert  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### add-expert  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add a new expert to the Remotion experts page
 - **Teknoloji:** git, remotion, typescript _(otomatik tespit)_
@@ -54,7 +54,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 1.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### add-new-package  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### add-new-package  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add a new package to the Remotion monorepo, including package scaffolding, monorepo registration, documentation, build scripts, and release checklist updates. Use when creating a new @remotion package.
 - **Teknoloji:** node, react, remotion, typescript _(otomatik tespit)_
@@ -64,7 +64,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 3 KB (SKILL.md 3.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### add-sfx  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
+### add-sfx  ·  remotion-dev/remotion @ 970849f  ·  puan 84 (A)
 
 - **Ne yapar:** Add a new sound effect to the @remotion/sfx package in the Remotion monorepo (WAV, CC0, normalized; first added to remotion.media). Use when contributing a new sound effect to Remotion's SFX library.
 - **Teknoloji:** ffmpeg, remotion, typescript _(otomatik tespit)_
@@ -74,7 +74,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 3 KB (SKILL.md 3.2 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### add-webcodecs-bug  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### add-webcodecs-bug  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add a browser WebCodecs bug to the Remotion Mediabunny WebCodecs bugs docs page. Use when given a Chromium, WebKit, or Firefox issue URL that should be tracked in packages/docs/docs/mediabunny/webcodecs-bugs.mdx, especially when needing to look up the issue title, filing date, reporter, and resolution state before editing the MDX table.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -139,7 +139,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 4.1 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. Güvenli adımlar (kullanıcı değişikliklerini koru, boş cherry-pick kontrolü) iyi; genel backport için şablon olarak okunabilir. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### canvas-capture-extension  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### canvas-capture-extension  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Rebuild, install, and reload the private Remotion Canvas Capture unpacked Chrome extension. Use when the extension needs to be restored after a Codex worktree was deleted, rebuilt after source changes, moved to its durable install directory, or reloaded in Chrome or Chrome Canary.
 - **Teknoloji:** canvas, react, remotion _(otomatik tespit)_
@@ -149,7 +149,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 6 KB (SKILL.md 4.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### checkout  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### checkout  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Checkout a requested branch or ref in the Remotion repo, rename the current task to the associated PR title when running in Codex, then install dependencies and build. Use when the user asks to checkout a ref and prepare the workspace.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -214,7 +214,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 2.0 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. Net ve doğru, ama komutların hepsi repoya özel.
 
-### convert  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### convert  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Start the local @remotion/convert app and open it in the Codex browser. Use when the user invokes /convert or $convert, asks to launch convert.remotion.dev locally, or wants to inspect the Convert package UI.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -257,7 +257,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 5 KB (SKILL.md 4.8 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. Yarış durumlarına karşı dikkatli yazılmış; gizli anahtarlı workflow tetiklediği için başka yerde kullanılmamalı.
 
-### deprecate-api  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### deprecate-api  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Reference for how deprecation of public Remotion APIs is represented in TypeScript source and documentation. Use when adding, reviewing, or discussing a deprecation of a function, component, hook, type, prop, option, or other public API that remains available.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -267,7 +267,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 2.1 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### docs  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### docs  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Start the Remotion docs site and open it in the Codex browser. Use when the user invokes /docs or $docs, asks to launch the local documentation site, or wants to preview docs changes in Docusaurus.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -277,7 +277,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 1.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### docs-demo  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### docs-demo  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add an interactive demo to the Remotion documentation. Use when creating a new <Demo> component for docs pages.
 - **Teknoloji:** canvas, react, remotion, typescript _(otomatik tespit)_
@@ -299,7 +299,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT (uyarlanabilir). disable-model-invocation: true (sadece elle çağrılır). Betikli, ölçülebilir kalite kontrollü nadir bir docs-diyagram skili. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 - **Not:** Kendi projende de işe yarar: SVG primitif + Chrome render + ölçüm yaklaşımı kendi docs diyagramlarına uyarlanabilir (tokenları değiştir).
 
-### experts  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### experts  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Maintain Remotion's experts directory and its generated assets. Use when adding, removing, or editing experts; changing experts data or portraits; rendering expert cards; or regenerating the homepage experts animation for Chrome and Safari.
 - **Teknoloji:** ffmpeg, remotion, typescript _(otomatik tespit)_
@@ -331,7 +331,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 3 KB (SKILL.md 2.6 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. Açık tablo ve 'sık hatalar' bölümü iyi; flags ve test skilleriyle birlikte çalışır.
 
-### find-unplanned-issues  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### find-unplanned-issues  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Audit and clean the Remotion GitHub masterplan hierarchy. Use when finding open issues that lack a masterplan ancestor, identifying orphaned issues that need a parent, or recursively removing closed issues from the masterplan rooted at issue #9081.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -341,7 +341,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 16 KB (SKILL.md 2.6 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### fix  ·  motiondivision/motion @ 1b37480  ·  puan 97 (A)
+### fix  ·  motiondivision/motion @ 1b37480  ·  puan 93 (A)
 
 - **Ne yapar:** Motion repo'sunda bir GitHub issue'yu, açık PR'ı ya da plans/ altındaki plan dosyasını birleşmeye hazır PR'a dönüştüren 'yürütücü' skill: önce başarısız test, sonra en küçük düzeltme, repo kapılarıyla doğrulama, PR açma. 'Plan spesifikasyondur' ve 'repro yoksa düzeltme yok' kuralları.
 - **Ne zaman:** Motion'a katkıda; ayrıca improve skill'inin ürettiği plans/ dosyalarını başka bir projede uygulatırken (improve ile çift). · **Ne zaman değil:** Plan/issue olmadan serbest geliştirme. Yarn/Cypress/React 18-19 komutları Motion'a özel, uyarlamak gerekir.
@@ -353,7 +353,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT (improve ile birlikte). Sağlam yürütücü disiplini (TDD, sadık raporlama, main'e commit yok). Doğrulama adımları Motion'a göre yazılmış.
 - **Not:** Kendi projende de işe yarar: improve'un planlarını uygulatan yürütücü olarak; doğrulama komutlarını kendi projene göre değiştir.
 
-### fix-dependabot  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### fix-dependabot  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Fix a Dependabot PR by updating all monorepo instances of the dependency, running bun install, and pushing
 - **Teknoloji:** git _(otomatik tespit)_
@@ -363,7 +363,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 2.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### fix-root-cause  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### fix-root-cause  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.
 - **Teknoloji:** - _(otomatik tespit)_
@@ -406,7 +406,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 3 KB (SKILL.md 2.9 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV (alternatif; 'flags' adının tercihi React sürümü).
 
-### flake  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
+### flake  ·  remotion-dev/remotion @ 970849f  ·  puan 84 (A)
 
 - **Ne yapar:** Track Remotion CI flakes in issue #8375, increment repeated signatures, discover failed PR checks when no PR is given, and rerun flaky GitHub Actions jobs.
 - **Teknoloji:** html, remotion _(otomatik tespit)_
@@ -427,7 +427,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.9 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV.
 
-### formatting  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### formatting  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Run Remotion formatting and style checks until they pass. Use when the user asks to fix formatting or run the formatting command.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -460,7 +460,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **İnceleme:** incelendi · kalite 5/5 — Karar: TUT (genel kullanım). Kaynağı GitHub (metadata author: github); Next.js repo'suna kopyalanmış. Agent'ların TUI'de takılmasını önleyen bayrak tablosu çok değerli.
 - **Not:** Kendi projende de işe yarar: repo-bağımsız, herhangi bir GitHub projesinde stacked PR için.
 
-### gh-stack@remotion-dev  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### gh-stack@remotion-dev  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Manages stacked PRs and splits multi-part work into reviewable branches with gh-stack. Use for stack creation, viewing, edits, push, submit, sync, rebase, merge, or checkout; when asked to split or isolate work for review; whenever a user mentions a stack, branch layers, dependent PRs, or gh stack; or when a stack is checked out.
 - **Teknoloji:** git, three.js _(otomatik tespit)_
@@ -470,7 +470,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 29 KB (SKILL.md 9.3 KB, yük orta)
 - **İnceleme:** otomatik
 
-### homepage-video-assets  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### homepage-video-assets  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Use when rendering or replacing Remotion homepage creator strip videos, especially transparent Chrome WebM and Safari MP4 assets hosted on remotion.media.
 - **Teknoloji:** ffmpeg, git, remotion _(otomatik tespit)_
@@ -480,7 +480,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 3 KB (SKILL.md 2.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### import-canvas-capture  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### import-canvas-capture  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Import a recorded Remotion Canvas Capture into a project without Studio interactions using canvas-capture import. Use when adding a capture file as an editable composition with cursor keyframes.
 - **Teknoloji:** canvas, node, remotion _(otomatik tespit)_
@@ -513,7 +513,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 22 KB (SKILL.md 21.6 KB, yük orta) · **Kırık bağlantı:** 5
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. Çok ayrıntılı ve kaynak-zinciri disiplini iyi, ama tamamen Next.js'e özel ve büyük.
 
-### interactivity-best-practices  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### interactivity-best-practices  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Best practices for writing Remotion animations that stay intuitive for agents and editable in Remotion Studio Visual Mode.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -523,7 +523,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk) · **Kırık bağlantı:** 2
 - **İnceleme:** otomatik
 
-### issue  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### issue  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Create, edit, or comment on Remotion GitHub issues.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -533,7 +533,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 1.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### issue-management  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### issue-management  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Manage GitHub Issues 2.0 relationships with gh CLI: parent issues, sub-issues, blocked-by, and blocking links.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -554,7 +554,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.5 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 2/5 — Karar: SADECE ARŞİV. Kısa komut listesi.
 
-### merge  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### merge  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Wait for a Remotion pull request to become mergeable, handle merge conflicts, distinguish genuine CI failures from flakes, rerun flaky checks through the flake skill, and merge the PR. Use when asked to run /merge, merge a current PR after checks pass, or shepherd a Remotion PR through CI to merge.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -575,7 +575,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 8 KB (SKILL.md 7.9 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. Kapsam sınırı (kök rust-toolchain Turbopack'e ait) açıkça belirtilmiş.
 
-### no-comments  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### no-comments  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Remove code comments that explain or defend Remotion's own code, keeping only comments about external systems we cannot change (browser quirks, codec/FFmpeg behavior, third-party APIs, OS or platform bugs). Use when the user invokes /no-comments or asks to strip unnecessary comments from a diff or files.
 - **Teknoloji:** canvas, css, ffmpeg, git, node, remotion, typescript _(otomatik tespit)_
@@ -585,7 +585,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 3.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### no-pointer  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### no-pointer  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Apply Remotion Studio's pointerless interaction styling to clickable controls. Use when adding or revising Studio buttons or links that should use the default cursor, brighten on hover, and show focus decoration only for keyboard navigation.
 - **Teknoloji:** css, react, remotion, typescript _(otomatik tespit)_
@@ -595,7 +595,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 2.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### nullable-new-params  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### nullable-new-params  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Fix newly added optional parameters, optional React props, and optional type/interface members in Remotion monorepo diffs by converting internal APIs to required nullable values and updating call sites. Use when a PR, review, or user asks to forbid new `foo?: T` / `param?: T` additions except for exported or documented public APIs where requiring the value would be breaking.
 - **Teknoloji:** react, remotion, typescript _(otomatik tespit)_
@@ -605,7 +605,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 7 KB (SKILL.md 4.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### offload-r2  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### offload-r2  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Upload Remotion repository media assets to the Cloudflare R2 bucket behind remotion.media, switch source code to hosted URLs, verify the public objects, and remove repository-local copies.
 - **Teknoloji:** git, remotion _(otomatik tespit)_
@@ -626,7 +626,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 5 KB (SKILL.md 4.9 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. Paralel alt-agent fan-out örneği; analyze-pass-impact agent'ına bağımlı.
 
-### player-example  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### player-example  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Start the @remotion/player example app and open it in the Codex browser. Use when the user invokes /player-example or $player-example, asks to launch the player testbed, or wants to inspect @remotion/player locally.
 - **Teknoloji:** next.js, remotion _(otomatik tespit)_
@@ -656,7 +656,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 6 KB (SKILL.md 5.9 KB, yük kucuk) · **Kırık bağlantı:** 2
 - **İnceleme:** otomatik
 
-### playwright-cherry-pick  ·  microsoft/playwright @ 0492267  ·  puan 90 (A)
+### playwright-cherry-pick  ·  microsoft/playwright @ 0492267  ·  puan 86 (A)
 
 - **Ne yapar:** Playwright'ta bir commit/PR'ı release-<sürüm> dalına cherry-pick edip 'cherry-pick(#pr): başlık' olarak yeniden adlandırır; asla kendiliğinden push etmez.
 - **Ne zaman:** Sadece o repoya (microsoft/playwright) katkı yaparken; kendi projende komut/yol adları tutmaz.. · **Ne zaman değil:** Diğer projeler.
@@ -667,7 +667,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.8 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. Kısa ve güvenli.
 
-### playwright-dev  ·  microsoft/playwright @ 0492267  ·  puan 98 (A)
+### playwright-dev  ·  microsoft/playwright @ 0492267  ·  puan 94 (A)
 
 - **Ne yapar:** Playwright geliştirme rehberine giriş: kütüphane mimarisi, API ekleme, MCP araçları ve CLI komutları, vendored bağımlılıklar, WebKit/WebView, sürümler arası bisect ve dashboard için repo içi rehberlere bağlantı verir.
 - **Ne zaman:** Sadece o repoya (microsoft/playwright) katkı yaparken; kendi projende komut/yol adları tutmaz.. · **Ne zaman değil:** Playwright ile test yazmak (a-tasarim-onyuz/08 ve b-yazilim-gelistirme/03 skilleri).
@@ -678,7 +678,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 95 KB (SKILL.md 1.3 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: SADECE ARŞİV. Hub + 9 ayrıntı dosyası (library, api, tools, vendor, bisect, webview…) arşivde mevcut; yalnızca AGENTS.md bağlantısı repo dışında kalıyor.
 
-### playwright-devops  ·  microsoft/playwright @ 0492267  ·  puan 92 (A)
+### playwright-devops  ·  microsoft/playwright @ 0492267  ·  puan 88 (A)
 
 - **Ne yapar:** Playwright CI başarısızlık analizi ve sürüm operasyonları için repo içi rehberlere (commit-failures.md, fetch-commit-logs.sh) yönlendirir.
 - **Ne zaman:** Sadece o repoya (microsoft/playwright) katkı yaparken; kendi projende komut/yol adları tutmaz.. · **Ne zaman değil:** Diğer projeler.
@@ -689,7 +689,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 6 KB (SKILL.md 0.4 KB, yük kucuk)
 - **İnceleme:** yeniden-incelenecek · kalite 3/5 — Karar: SADECE ARŞİV. SKILL.md ince bir dizin; asıl içerik commit-failures.md ve fetch-commit-logs.sh dosyalarında (arşivde mevcut). · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### playwright-release-notes  ·  microsoft/playwright @ 0492267  ·  puan 89 (A)
+### playwright-release-notes  ·  microsoft/playwright @ 0492267  ·  puan 85 (A)
 
 - **Ne yapar:** Playwright sürüm notlarını yazar: Node.js notları + Python/Java/.NET çevirileri (dile özgü API adları, langs filtreleri), dokümantasyon link makroları ve her dil için GitHub release markdown'ı.
 - **Ne zaman:** Sadece o repoya (microsoft/playwright) katkı yaparken; kendi projende komut/yol adları tutmaz.. · **Ne zaman değil:** Kendi projenin changelog'u (genel sürüm notu skilleri daha uygun).
@@ -700,7 +700,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 13 KB (SKILL.md 13.1 KB, yük orta) · **Kırık bağlantı:** 3
 - **İnceleme:** yeniden-incelenecek · kalite 3/5 — Karar: SADECE ARŞİV. Çok dilli doküman çevirisinin titiz bir örneği; tamamen repoya özel (13 KB).
 
-### playwright-test-results  ·  microsoft/playwright @ 0492267  ·  puan 98 (A)
+### playwright-test-results  ·  microsoft/playwright @ 0492267  ·  puan 94 (A)
 
 - **Ne yapar:** Playwright CI test sonuçlarını toplanmış DuckDB veritabanından SQL ile sorgular: flaky testler, hata oranları, yavaş testler, run/SHA/PR bazında sonuçlar; GitHub API bütçesini korumak için veritabanını silmeme kuralı.
 - **Ne zaman:** Sadece o repoya (microsoft/playwright) katkı yaparken; kendi projende komut/yol adları tutmaz.. · **Ne zaman değil:** Kendi CI'ın (şema ve CLI repoya özel). Fikir — CI sonuçlarını parquet/DuckDB'ye toplamak — uyarlanabilir.
@@ -711,7 +711,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 9 KB (SKILL.md 8.8 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: SADECE ARŞİV. Şema tablosu ve örnek sorgular iyi.
 
-### playwright-triage  ·  microsoft/playwright @ 3b3ac25  ·  puan 90 (A)
+### playwright-triage  ·  microsoft/playwright @ 3b3ac25  ·  puan 86 (A)
 
 - **Ne yapar:** Yalnızca microsoft/playwright deposunun 'Issue triage' GitHub Actions iş akışında gözetimsiz çalışmak için ek yönerge: yayınlanmış sürümü kurup bisect etme, port raporlarını yeniden üretme, tarayıcı kaynaklı hataları playwright-browsers'a rapor etme. Asıl triage yöntemi depodaki triage.md ve AGENTS.md dosyalarında; tek başına çalışmaz.
 - **Ne zaman:** Yalnızca microsoft/playwright deposunun kendi CI triage iş akışı; yöntem fikri (sınıflandır, tip-of-tree'de dene, sürümler arası bisect) referans olarak okunabilir. · **Ne zaman değil:** Kendi projendeki issue'lar için kullanma; başka repoda GitHub issue açma çağrıları tarif ettiği için hiçbir projeye kurma. Başvurduğu kılavuz dosyaları arşivde yok.
@@ -722,7 +722,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 5 KB (SKILL.md 5.2 KB, yük kucuk) · **Kırık bağlantı:** 3
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. 2026-11'de genel triage rehberi kaldırıldı; kalan metin yalnızca playwright CI iş akışına özgü ve dış dosyalara (triage.md, AGENTS.md) bağımlı.
 
-### pr-name  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### pr-name  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Review or correct a Remotion pull request title
 - **Teknoloji:** css, remotion _(otomatik tespit)_
@@ -732,7 +732,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 4.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### pr-ready  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### pr-ready  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Resolve CI failures, merge conflicts, or local branch changes to get a PR ready
 - **Teknoloji:** git _(otomatik tespit)_
@@ -753,7 +753,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 7 KB (SKILL.md 4.0 KB, yük kucuk)
 - **İnceleme:** yeniden-incelenecek · kalite 3/5 — Karar: SADECE ARŞİV. Öncelik sırası genel olarak iyi bir pratik; workflow.md ve local-repro.md arşivde mevcut, pr-status.js betiği repoda.
 
-### pr@remotion-dev  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### pr@remotion-dev  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Open a pull request for the current feature
 - **Teknoloji:** git, remotion, typescript _(otomatik tespit)_
@@ -763,7 +763,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 4.1 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### product-recording  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### product-recording  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Prepare Remotion Studio for a user-recorded product demo with Canvas Capture, then import the downloaded take into packages/brand as an editable composition. Use for recording Studio interactions, timeline demos, and product shots.
 - **Teknoloji:** canvas, css, node, remotion, typescript _(otomatik tespit)_
@@ -773,7 +773,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 5 KB (SKILL.md 5.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### react-scan  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### react-scan  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Capture and analyze Remotion Studio React render profiles through development-only WebMCP tools. Use when diagnosing unnecessary re-renders, slow commits, frame-reactive component trees, or when comparing render performance before and after a change.
 - **Teknoloji:** react, remotion _(otomatik tespit)_
@@ -805,7 +805,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 3.9 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. İç mimariyi anlamak için değerli not.
 
-### release@remotion-dev  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
+### release@remotion-dev  ·  remotion-dev/remotion @ 970849f  ·  puan 84 (A)
 
 - **Ne yapar:** Publish a new Remotion release from the Remotion monorepo: auth checks (gcloud, npm, 1Password), npm token, build and publish steps. Use only when a Remotion maintainer asks to release a new Remotion version.
 - **Teknoloji:** api-anahtari, git, node, remotion, typescript _(otomatik tespit)_
@@ -815,7 +815,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 12 KB (SKILL.md 11.9 KB, yük orta)
 - **İnceleme:** otomatik
 
-### remotion-new-markup  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### remotion-new-markup  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Write or refactor editable Remotion markup with appropriate tracks, shared timing boundaries, and connected compositions.
 - **Teknoloji:** react, remotion _(otomatik tespit)_
@@ -869,7 +869,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 160 KB (SKILL.md 16.2 KB, yük orta)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. İstatistik yaklaşımı (boot = replikasyon birimi) örnek niteliğinde; 16 KB, betikli.
 
-### scaffold-element  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### scaffold-element  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Scaffold a new Remotion Element for development in the docs Remotion Studio.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -879,7 +879,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.8 KB, yük kucuk) · **Kırık bağlantı:** 2
 - **İnceleme:** otomatik
 
-### skill-locations  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### skill-locations  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Document Remotion skill placement. Use when adding, moving, or editing Remotion skills to decide whether a skill belongs in .agents/skills as an internal skill or packages/skills as a public skill.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -889,7 +889,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### studio  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### studio  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Start Remotion Studio from packages/example and open it in the Codex browser. Use when the user invokes /studio or $studio, asks to launch the example Studio, or wants the Remotion Studio dev UI available locally.
 - **Teknoloji:** node, remotion _(otomatik tespit)_
@@ -899,7 +899,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 1.5 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### studio-checklist  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
+### studio-checklist  ·  remotion-dev/remotion @ 970849f  ·  puan 84 (A)
 
 - **Ne yapar:** Develop or review Remotion Studio features and UI. Apply Studio principles for optimistic updates, agent access through code or WebMCP, iframe-safe hover behavior, design consistency, mode availability, and performance verification.
 - **Teknoloji:** css, react, remotion, typescript _(otomatik tespit)_
@@ -909,7 +909,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 11 KB (SKILL.md 10.7 KB, yük orta) · **Kırık bağlantı:** 10
 - **İnceleme:** otomatik
 
-### studio-config-option-lifecycle  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### studio-config-option-lifecycle  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Classify and wire Remotion Studio config options as either startup-fixed or reloadable while preventing mixed lifecycle behavior across consumers. Use when adding, changing, or reviewing a Config setter or CLI option consumed by Studio, its preview server, compiler, HTML bootstrap, public-folder watcher, or render queue.
 - **Teknoloji:** html, remotion, typescript _(otomatik tespit)_
@@ -919,7 +919,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 5 KB (SKILL.md 5.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### studio-css-reset  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### studio-css-reset  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Style Remotion Studio UI inside `.css-reset` containers without relying on inherited reset properties.
 - **Teknoloji:** css, remotion, typescript _(otomatik tespit)_
@@ -929,7 +929,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 1.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### studio-dev  ·  remotion-dev/remotion @ 1e55bdc  ·  puan 88 (A)
+### studio-dev  ·  remotion-dev/remotion @ 1e55bdc  ·  puan 84 (A)
 
 - **Ne yapar:** Develop or review Remotion Studio features and UI. Apply Studio principles for optimistic updates, agent access through code or WebMCP, iframe-safe hover behavior, design consistency, mode availability, and performance verification.
 - **Teknoloji:** api-anahtari, css, react, remotion, typescript _(otomatik tespit)_
@@ -939,7 +939,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 9 KB (SKILL.md 9.5 KB, yük orta) · **Kırık bağlantı:** 10
 - **İnceleme:** otomatik
 
-### studio-diagnostics  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### studio-diagnostics  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Diagnose Remotion Studio playback stalls using buffering traces, resource counters, and WebMCP. Use when asked which layer caused buffering, to reveal a buffering handle, or to investigate audio iterator or Mediabunny sink activity.
 - **Teknoloji:** canvas, react, remotion, typescript _(otomatik tespit)_
@@ -949,7 +949,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 6 KB (SKILL.md 6.2 KB, yük kucuk) · **Kırık bağlantı:** 6
 - **İnceleme:** otomatik
 
-### studio-loop  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### studio-loop  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Continuously improve Remotion Studio by making a video, reproducing real UX and performance issues, fixing them, and verifying the result. Use for ongoing Studio dogfooding and maintenance, including checkpoints that hand one PR over for review while work continues in a stacked PR.
 - **Teknoloji:** css, git, playwright, react, remotion _(otomatik tespit)_
@@ -959,7 +959,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 8 KB (SKILL.md 8.4 KB, yük orta)
 - **İnceleme:** otomatik
 
-### studio-mode  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### studio-mode  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Understand the capabilities and restrictions of each Remotion Studio mode. Use when implementing or reviewing Studio actions, permissions, availability, or UI across interactive, detached, deployed, and browser-based Studios.
 - **Teknoloji:** node, remotion _(otomatik tespit)_
@@ -969,7 +969,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 1.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### studio-perf  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### studio-perf  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Optimize Remotion Studio render performance by minimizing frame-reactive component surfaces, preferring imperative timeline state reads, and memoizing stable render boundaries. Use when code reads the current frame with `useTimelinePosition()` or components unnecessarily render on every frame.
 - **Teknoloji:** react, remotion _(otomatik tespit)_
@@ -990,7 +990,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 2.0 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV.
 
-### timeline-layout-reveal  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### timeline-layout-reveal  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Capture matching 2x Remotion Studio timeline screenshots and make a before/after crop reveal in packages/brand. Use for timeline layout comparison videos, including recapturing a historical layout.
 - **Teknoloji:** css, git, remotion, typescript _(otomatik tespit)_
@@ -1000,7 +1000,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 4.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### triaging-external-prs  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### triaging-external-prs  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Triage pull requests from contributors without write access to remotion-dev/remotion. Decides whether to review, merge, convert to an issue, or close. Use when asked whether an outside PR is worth merging, is speculative, or comes from high-volume automated contribution.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -1021,7 +1021,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 9 KB (SKILL.md 8.8 KB, yük orta)
 - **İnceleme:** yeniden-incelenecek · kalite 4/5 — Karar: SADECE ARŞİV. Vendored kodu upstream'le senkron tutmanın iyi belgelenmiş örneği. · 2026-11 yeniden incelendi: küçük düzeltmeler, değerlendirme değişmedi.
 
-### update-chrome-binaries-test-region  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### update-chrome-binaries-test-region  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Publish Remotion Lambda Chrome binaries to the eu-central-1 test region and update hosted layer and Chrome version references. Use when updating Chrome binaries before full regional rollout.
 - **Teknoloji:** canvas, docker, html, playwright, remotion, three.js, typescript, webgl _(otomatik tespit)_
@@ -1031,7 +1031,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 5 KB (SKILL.md 5.2 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### update-codex-plugin  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### update-codex-plugin  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Update Remotion's published Codex and ChatGPT directory plugin to a released Remotion version. Prepare the ZIP from the official Codex plugin repository, preserve its listing metadata, and upload and publish through OpenAI Platform.
 - **Teknoloji:** python, remotion, typescript _(otomatik tespit)_
@@ -1052,7 +1052,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 21 KB (SKILL.md 7.4 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 4/5 — Karar: SADECE ARŞİV. references/ klasörüyle birlikte eksiksiz.
 
-### update-ffmpeg  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### update-ffmpeg  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Update the monorepo FFmpeg archives, regenerate bindings, rebuild compositor binaries, and validate a single Remotion pull request. Use after the seven-platform FFmpeg build completes.
 - **Teknoloji:** ffmpeg, git, node, remotion, typescript _(otomatik tespit)_
@@ -1062,7 +1062,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 3 KB (SKILL.md 3.0 KB, yük kucuk) · **Kırık bağlantı:** 1
 - **İnceleme:** otomatik
 
-### update-from-upstream-main  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### update-from-upstream-main  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Update the current Remotion branch with the latest canonical main branch. Use when asked to update or sync from upstream main, merge the latest main into a feature branch, fast-forward local main, or bring a pull request branch up to date without rewriting published history.
 - **Teknoloji:** git, remotion _(otomatik tespit)_
@@ -1072,7 +1072,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 4 KB (SKILL.md 3.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### update-legal-pdfs  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### update-legal-pdfs  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Regenerate the downloadable PDF copies of Remotion's Terms, Privacy Policy, DPA Statement, and DPIA Statement after editing their docs pages.
 - **Teknoloji:** python, remotion, typescript _(otomatik tespit)_
@@ -1082,7 +1082,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 8 KB (SKILL.md 1.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### update-stars  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### update-stars  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Update Remotion homepage GitHub star counts. Use when asked to refresh the displayed GitHub star count and push the change to main.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -1103,7 +1103,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 9 KB (SKILL.md 9.2 KB, yük orta)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. Çok kişiye özel (Paul Irish'in fork'u, yerel yollar).
 
-### update-version  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### update-version  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Update `AvailableFrom` in a PR to the next Remotion patch version (`main` + `0.0.1`).
 - **Teknoloji:** git, remotion, typescript _(otomatik tespit)_
@@ -1113,7 +1113,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### upgrade-caniuse  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### upgrade-caniuse  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Upgrade the caniuse-lite override in the Remotion repo. Use when asked to update caniuse-lite to the latest npm version.
 - **Teknoloji:** node, remotion _(otomatik tespit)_
@@ -1123,7 +1123,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 0 KB (SKILL.md 0.4 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### upgrade-mediabunny  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### upgrade-mediabunny  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Upgrade Mediabunny and related @mediabunny packages across the Remotion repo. Use when asked to update Mediabunny to the latest version.
 - **Teknoloji:** node, remotion, typescript _(otomatik tespit)_
@@ -1133,7 +1133,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 1.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### upload-element-previews  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### upload-element-previews  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Upload a Remotion Element's preview assets to remotion.media and replace local preview URLs. Use when given an Element slug, or when exactly one Element's preview assets are present in the current worktree.
 - **Teknoloji:** remotion _(otomatik tespit)_
@@ -1143,7 +1143,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 1.0 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### upload-r2  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### upload-r2  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Upload large Remotion repository assets to the Cloudflare R2 bucket behind remotion.media and replace local public/ assets with hosted URLs. Use when a file is too large for Git or when a PR should avoid committing media binaries by hosting them on remotion.media.
 - **Teknoloji:** git, remotion _(otomatik tespit)_
@@ -1153,7 +1153,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 2.1 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### v5-breaking-changes  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### v5-breaking-changes  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Implement or review a Remotion 5 breaking change while the v4 and v5 release lines still share code. Use when v4 behavior and public types must remain compatible on main, but flipping the central v5 flag should activate a new runtime behavior, default, or TypeScript API.
 - **Teknoloji:** react, remotion, typescript _(otomatik tespit)_
@@ -1175,7 +1175,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **İnceleme:** incelendi · kalite 4/5 — Karar: TUT (genel kullanım). İçerik %90 genel V8 bilgisi; yalnızca örnek bağlamı Next.js. 14 KB, bağlam yükü orta.
 - **Not:** Kendi projende de işe yarar: Node/JS sıcak yol performans incelemesi için genel V8 rehberi.
 
-### vercel  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### vercel  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Set up a Codex monitor for Vercel deployments and preview URLs. Use when the user invokes /vercel or $vercel, asks Codex to watch or monitor a Vercel deployment, waits for a Vercel preview or PR preview to become ready, or wants to be notified with both the deployment URL and preview URL once Vercel is READY.
 - **Teknoloji:** python, remotion _(otomatik tespit)_
@@ -1196,7 +1196,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 1 KB (SKILL.md 0.7 KB, yük kucuk)
 - **İnceleme:** incelendi · kalite 3/5 — Karar: SADECE ARŞİV. flow ve test skillerine bağlı.
 
-### version  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### version  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** The version of Remotion we are working on.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -1206,7 +1206,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 0 KB (SKILL.md 0.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### video-report  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### video-report  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Reproduce a user-reported broken video in the Remotion monorepo by putting its URL in packages/example NewVideo.tsx and rendering with verbose logs. Use when someone reports that a video does not work in Remotion.
 - **Teknoloji:** remotion, typescript _(otomatik tespit)_
@@ -1216,7 +1216,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 0 KB (SKILL.md 0.3 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### visual-mode  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### visual-mode  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Guidance for working on Remotion Studio Visual Mode, sequence identity, node paths, symbolicated stacks, override IDs, and hot reload behavior. Use when implementing or debugging visual editing of Sequences.
 - **Teknoloji:** node, remotion _(otomatik tespit)_
@@ -1226,7 +1226,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 2 KB (SKILL.md 1.9 KB, yük kucuk)
 - **İnceleme:** otomatik
 
-### web-renderer-test  ·  remotion-dev/remotion @ 970849f  ·  puan 92 (A)
+### web-renderer-test  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
 
 - **Ne yapar:** Add explicitly requested web renderer tests or update existing ones for implementation changes.
 - **Teknoloji:** react, remotion, typescript _(otomatik tespit)_
@@ -1260,7 +1260,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **İnceleme:** incelendi · kalite 5/5 — Karar: TUT (genel kullanım). Next.js docs ekibinin yazım ilkeleri; 'sürtünme anında kavramı adlandır' döngüsü her teknik rehbere uygulanabilir.
 - **Not:** Kendi projende de işe yarar: teknik rehber/tutorial yazımı (Next.js docs tarzı). Docs yazarı rolüne aday.
 
-### writing-docs  ·  remotion-dev/remotion @ 970849f  ·  puan 88 (A)
+### writing-docs  ·  remotion-dev/remotion @ 970849f  ·  puan 84 (A)
 
 - **Ne yapar:** Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files in packages/docs, or writing documentation content.
 - **Teknoloji:** node, remotion, typescript _(otomatik tespit)_
@@ -1270,7 +1270,7 @@ _Next.js, React, Playwright, Lighthouse, Motion repolarına KATKI yapanlar için
 - **Boyut:** 10 KB (SKILL.md 9.8 KB, yük orta) · **Kırık bağlantı:** 4
 - **İnceleme:** otomatik
 
-### writing-tests  ·  remotion-dev/remotion @ 970849f  ·  puan 90 (A)
+### writing-tests  ·  remotion-dev/remotion @ 970849f  ·  puan 86 (A)
 
 - **Ne yapar:** Guidance for explicitly requested new tests and for updating or reviewing existing tests in the Remotion repository.
 - **Teknoloji:** css, playwright, remotion, typescript _(otomatik tespit)_

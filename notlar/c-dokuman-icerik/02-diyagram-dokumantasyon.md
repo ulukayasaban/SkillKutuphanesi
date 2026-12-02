@@ -57,7 +57,7 @@ _Diyagram, teknik dokümantasyon, ADR, ortak yazım_
 - **Boyut:** 5720 KB (SKILL.md 32.1 KB, yük buyuk)
 - **İnceleme:** otomatik
 
-### doc-coauthoring  ·  anthropics/skills @ e4bb5d9  ·  puan 97 (A)
+### doc-coauthoring  ·  anthropics/skills @ e4bb5d9  ·  puan 93 (A)
 
 - **Ne yapar:** Kullanıcıyla birlikte doküman (spec, öneri, karar dokümanı, PRD, RFC) yazmak için üç aşamalı bir süreç yürütür: bağlam toplama, bölüm bölüm yapılandırma/iyileştirme ve bağlamsız bir alt-agent ile 'okuyucu testi'. Format değil içerik ve okunabilirlik odaklı.
 - **Ne zaman:** Önemli bir teknik/iş dokümanı yazılırken; okuyucunun soru işaretlerini önceden yakalamak için. · **Ne zaman değil:** Kısa not, README ya da ADR şablonu yeterliyse (documentation-and-adrs); dosya formatı üretimi için (docx/pptx/pdf).
