@@ -1,13 +1,13 @@
 # Kapsam Denetimi
 
-> `araclar/kapsam-denetimi.py` üretir · 2026-11-24 · Bağımsız kontrol: her repo için GitHub'daki tam dosya ağacı yeniden çekilip içindeki tüm SKILL.md dosyaları tek tek açıklandı.
+> `araclar/kapsam-denetimi.py` üretir · 2026-12-02 · Bağımsız kontrol: her repo için GitHub'daki tam dosya ağacı yeniden çekilip içindeki tüm SKILL.md dosyaları tek tek açıklandı.
 
-**Sonuç: ✅ Açıklanamayan skill yok** · Taranan SKILL.md: 7857 · Arşivdeki skill kaydı: 3063 · Bileşen (komut/agent): 341
+**Sonuç: ❌ 1 sorun** · Taranan SKILL.md: 7864 · Arşivdeki skill kaydı: 3070 · Bileşen (komut/agent): 341
 
 | Karar | Sayı | Anlamı |
 |---|---|---|
 | fihristte | 3462 | fihristte (arşive alınmadı; kurulumda kaynaktan alınır) |
-| secildi | 3011 | arşivde (ana sürüm) |
+| secildi | 3018 | arşivde (ana sürüm) |
 | haric | 1183 | bilinçli hariç (test/örnek/şablon) |
 | ayna-ayni | 130 | birebir kopya (tek kopya yeter) |
 | ayna-baska-arac | 26 | başka AI aracı (Cursor/Gemini/Kiro…) için kopya |
@@ -121,6 +121,7 @@
 | mmiani/kotlin-kmp-claude-agent-skills | 15 | secildi 15 |
 | moiz-za/etsy-seller-seo-system | 1 | secildi 1 |
 | morluto/rea | 6 | haric 4, secildi 1, KARAR_BEKLIYOR 1 |
+| motiful/product-shots | 7 | secildi 7 |
 | motiondivision/motion | 2 | secildi 2 |
 | multica-ai/andrej-karpathy-skills | 1 | secildi 1 |
 | namedtoaster/The-Last-Mile | 21 | secildi 21 |
@@ -169,11 +170,11 @@
 
 ## Referans repoları (T5/T6)
 
-46 repo tarandı; içlerinde skill yok.
+45 repo tarandı; içlerinde skill yok.
 
 ## Arşive çekilmeyen kaynaklar (bolum fihrist/katalog)
 
-11 repo bilerek arşiv dışı; içlerindeki SKILL.md dosyaları sorun sayılmaz: davila7/claude-code-templates, garrytan/gbrain, huytieu/COG-second-brain, jacob-bd/gemini-notebook-mcp-cli, openai/plugins, ruvnet/ruflo, sirioberati/YouTube-AI-Video-Editing-System, tradermonty/claude-trading-skills, wj-sidiss/etsy-otomasyon-full-full-surum, wondelai/skills, xjli360/sealeap-amazon-skills
+12 repo bilerek arşiv dışı; içlerindeki SKILL.md dosyaları sorun sayılmaz: affaan-m/ECC, davila7/claude-code-templates, garrytan/gbrain, huytieu/COG-second-brain, jacob-bd/gemini-notebook-mcp-cli, openai/plugins, ruvnet/ruflo, sirioberati/YouTube-AI-Video-Editing-System, tradermonty/claude-trading-skills, wj-sidiss/etsy-otomasyon-full-full-surum, wondelai/skills, xjli360/sealeap-amazon-skills
 
 ## KAYIP kaynaklar (GitHub'da yok; arşiv kopyası korunuyor, sorgulanmadı)
 
@@ -224,3 +225,7 @@ Hiçbir kayıt kapsamına girmiyor (upstream sonradan eklemiş olabilir). Almak 
 - better-i18n/oss: apps/landing/public/.well-known/agent-skills/better-i18n/SKILL.md
 - morluto/rea: .cursor-plugin/skills/reverse-engineer-anything/SKILL.md
 - tddworks/baguette: .claude/skills/baguette-implement-feature/SKILL.md
+
+## Sorunlar
+
+- darkroomengineering/lenis: denetim kaydı yok (kaynak-cek çalışmamış)

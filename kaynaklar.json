@@ -363,10 +363,9 @@
     },
     {
       "repo": "darkroomengineering/lenis",
-      "tur": "referans",
-      "bolum": "not",
-      "tur_gerekce": "T6: skilsiz tasarım teknolojisi kaynağı (arşivde 0 skil).",
-      "alt_tur": "tasarim_teknolojisi"
+      "tur": "urun-skil",
+      "bolum": "arsiv",
+      "tur_gerekce": "T3/urun-skil: skills/lenis/SKILL.md eklendi."
     },
     {
       "repo": "airbnb/lottie-web",
@@ -518,8 +517,11 @@
       "repo": "nevertoday/350-layout-compositions",
       "tur": "referans",
       "bolum": "not",
-      "tur_gerekce": "T6: skilsiz tasarım teknolojisi kaynağı, arşivde skil bulunmuyor.",
-      "alt_tur": "tasarim_teknolojisi"
+      "tur_gerekce": "T6: skilsiz tasarım teknolojisi kaynağı; .claude/skills/verify-layout-site/ yalnızca bu reponun kendi sitesini doğrulama skilli.",
+      "alt_tur": "tasarim_teknolojisi",
+      "haric": [
+        "^\\.claude/skills/verify-layout-site/"
+      ]
     },
     {
       "repo": "zhuyansen/awesome-claude-video-skills",
