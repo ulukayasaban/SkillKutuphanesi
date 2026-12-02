@@ -12,12 +12,13 @@
 |---|---|---|---|---|---|---|---|
 | claude-code-video-toolkit | git-checkout | 01e85f4b | - | ? | bu bilgisayarda kurulu değil | - | - |
 | hyperframes | npm-global | 0.10.7 | 0.10.7 | 0.10.7 | güncel | - | - |
-| nlm | uv-tool | 0.16.6 | 0.16.6 | 0.16.10 | YENİ SÜRÜM VAR | - | - |
-| openmontage | git-checkout | 2e003e65 | 2e003e65 | ba0f204e (1 geride) | YENİ SÜRÜM VAR | 7 değişen, 5 izlenmeyen | 11/11 |
+| nlm | uv-tool | 0.16.10 | 0.16.10 | 0.16.10 | güncel | - | - |
+| openmontage | git-checkout | ba0f204e | ba0f204e | ba0f204e | güncel | 7 değişen, 5 izlenmeyen | 11/11 |
 
 ## Kart şeması
 
-- HATA: hyperframes: KAYNAK.md: KAYNAK.md kartla uyuşmuyor (kayıtlı sürüm/commit metni bulunamadı)
+- UYARI: nlm: skill_koku: bu bilgisayarda yok (program kurulu mu?)
+- UYARI: openmontage: tedarik_dogrulama.ozet.deger: kutuphane_commit ile aynı olmalı
 
 ## Ortam anahtarları
 
@@ -26,6 +27,10 @@
 - hyperframes · HYPERFRAMES_NO_UPDATE_CHECK · 3/3
 - hyperframes · HYPERFRAMES_NO_TELEMETRY · 3/3
 - openmontage · HYPERFRAMES_SKIP_SKILLS · 3/3
+
+## Dikkat
+
+- nlm · bağ kırık: IstatistikYoutube/nlm-skill (program kurulu değilse ya da güncelleme sonrasıysa: skill-ekle.py <proje> --yenile)
 
 ## Programla gelen skiller (bağlar)
 
@@ -36,7 +41,7 @@
 | hyperframes | Akil Disi Youtube Kanali | media-use | evet | 0.9.35 |
 | hyperframes | IstatistikYoutube | hyperframes | evet | 0.9.35 |
 | hyperframes | IstatistikYoutube | hyperframes-cli | evet | 0.9.35 |
-| nlm | IstatistikYoutube | nlm-skill | evet | 0.15.8 |
+| nlm | IstatistikYoutube | nlm-skill | HAYIR | 0.15.8 |
 | openmontage | Akil Disi Youtube Kanali | d3-viz | evet | fecb9a1e |
 | openmontage | Akil Disi Youtube Kanali | manim-composer | evet | fecb9a1e |
 | openmontage | Akil Disi Youtube Kanali | manimce-best-practices | evet | fecb9a1e |

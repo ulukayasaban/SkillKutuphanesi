@@ -297,7 +297,7 @@
       "ucret": "kismen",
       "ne_yapar": "Yapay zeka ajanıyla uçtan uca video üretir: fikir, betik, stok/üretilmiş görüntü, seslendirme, altyazı, montaj ve Remotion/HyperFrames ile render. Her medya türü için ücretsiz yerel yol vardır; ücretli sağlayıcılar (ses, görüntü, video API'leri) anahtarla isteğe bağlıdır.",
       "yerinde": {"tur": "git-checkout", "yol": "~/.openmontage", "dal": "main"},
-      "kutuphane_commit": "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+      "kutuphane_commit": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
       "venv": ".venv",
       "sabit_surumler": {
         "numpy": "1.26.4",
@@ -584,7 +584,7 @@
         "yayinci": {"hesap": "OpenMontageInc", "ucuncu_taraf": false, "imza": "git-commit", "not": "git commit sha'sı kayıt değeridir."},
         "ozet": {
           "tur": "git-commit",
-          "deger": "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+          "deger": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
           "ne_icin": "kurulu klonun kayıtlı commit'i (KAYNAK.md ile aynı)",
           "kayit_tarihi": "2026-11-20"
         },
@@ -600,7 +600,7 @@
       "ucret": "kismen",
       "ne_yapar": "Google NotebookLM'e (Gemini Notebook) komut satırından ve MCP sunucusu olarak erişir: not defteri, kaynak, sohbet, araştırma ve stüdyo çıktıları (podcast, rapor, test, bilgi kartı, zihin haritası, slayt, video) yönetir; paketiyle `nlm-skill` skilini ve başvuru belgelerini getirir. Resmî Google ürünü değil, üçüncü taraf bir araçtır. Google hesabı gerekir; ücretsiz hesapla kullanılır, ücretli Google planları yalnız daha yüksek kota verir.",
       "yerinde": {"tur": "uv-tool", "yol": "~/.local/share/uv/tools/notebooklm-mcp-cli", "paket": "notebooklm-mcp-cli"},
-      "kutuphane_surumu": "0.16.6",
+      "kutuphane_surumu": "0.16.10",
       "surum_kaynagi": "PyPI (pypi.org/pypi/notebooklm-mcp-cli/json -> info.version); kurulu sürüm site-packages/notebooklm_mcp_cli-*.dist-info/METADATA 'Version:' satırından okunur (uv, pip ve nlm çalıştırılmaz)",
       "veri_yeri": "~/.notebooklm-mcp-cli (NOTEBOOKLM_MCP_CLI_PATH ile değişebilir): profiles/<ad> (oturum çerezleri ve kimlik), chrome-profiles (yönetilen tarayıcı profili), config.toml, installation.json, cache (update_check.json), locks, operations, backups. Kimlik koruma açılırsa şifreleme anahtarı macOS Anahtar Zinciri'nde durur. İçerikleri okunup yazdırılmaz; yalnız yol adı kayıtlıdır.",
       "ag": "notebooklm.google.com ve accounts.google.com (oturum çerezlerini yenileyen RotateCookies isteği; NOTEBOOKLM_DISABLE_ROTATE_COOKIES=1 kapatır), pypi.org (güncelleme bildirimi, 2 sn zaman aşımı), yönetilen Chrome ile yerel CDP bağlantısı (giriş sırasında). Telemetri koduna rastlanmadı.",
